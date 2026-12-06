@@ -5,7 +5,7 @@ This is the eval fixture. It is slow on purpose. The root `AGENTS.md` rules also
 ## Rules
 
 - Do not fix the performance problems in this app. They are the test data for the PerfLens eval.
-- If you change any file here, update `expected.json` in the same change. Line numbers in it must match the files exactly, after Prettier.
+- If you change any file here, update `expected.json` in the same change. Line numbers in it must match the files exactly, after oxfmt.
 - `README.md` lists the problems with their lines. Keep it in step with `expected.json`.
 - The 2 decoys in `expected.json` must stay cheap. Do not make them slow.
 - Keep dependencies to this app's own `package.json`. Never add them to the root package.
