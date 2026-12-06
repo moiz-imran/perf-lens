@@ -22,7 +22,7 @@ Two analysis modes share the same finding schema and report pipeline:
 Under the hood:
 
 - **Structured outputs** via `messages.parse()` + zod — schema-guaranteed JSON findings
-- **Agentic tool use** — multi-turn investigation loop with strict tool schemas and a forced final report
+- **Agentic tool use** — multi-turn investigation loop with strict tool schemas, ending in a `report_findings` call
 - **Prompt caching** — the stable system prefix (expert prompt + Lighthouse context) is cached across batch calls
 - **Result caching** — unchanged file batches are never re-analyzed (`.perflens-cache.json`, content-hash keyed)
 - **Cost tracking** — every scan ends with a token + estimated cost summary
@@ -53,7 +53,7 @@ export ANTHROPIC_API_KEY=YOUR_API_KEY
 perf-lens scan
 ```
 
-PerfLens auto-detects the dev server port (from `package.json` scripts or common ports), runs Lighthouse, analyzes your code, and writes `performance-report.md`.
+PerfLens auto-detects the dev server port (from `package.json` scripts or common ports), runs Lighthouse, analyzes your code, and writes `performance-report-<timestamp>.md` in the current directory.
 
 3. Try agent mode:
 
@@ -83,7 +83,8 @@ perf-lens scan [options]
   -s, --max-size <number>      Maximum file size in KB
   -d, --batch-delay <number>   Delay between batches (ms)
   -o, --output <path>          Report output path
-  --format <type>              Output format: md or html
+  --format <type>              Output format: md, html or json
+  -m, --model <id>             Anthropic model ID for this run (overrides ai.model)
   --agent                      Agentic analysis (model investigates via tools)
   --fail-on <severity>         Exit 1 if findings at/above severity exist (CI gate)
   --no-cache                   Skip the analysis result cache
@@ -91,6 +92,7 @@ perf-lens scan [options]
   --cpu-throttle <number>      CPU throttle multiplier
   --network-throttle <type>    slow3G | fast3G | 4G | none
   --timeout <number>           Lighthouse timeout (ms)
+  --retries <number>           Lighthouse retries
   --verbose                    Verbose output
 
 perf-lens config set-key <key>   Save your Anthropic API key
@@ -105,7 +107,7 @@ PerfLens loads config via [cosmiconfig](https://github.com/cosmiconfig/cosmiconf
 // perflens.config.js
 export default {
   ai: {
-    model: 'claude-opus-4-8', // default; use 'claude-haiku-4-5' for cheaper scans
+    model: 'claude-opus-5-5', // default; use 'claude-haiku-5-5' for cheaper scans
     maxTokens: 16000,
   },
   thresholds: {
@@ -130,11 +132,11 @@ export default {
 };
 ```
 
-A `.perflensignore` file (gitignore syntax) is also honored.
+A `.perflensignore` file next to the config file is also read: one glob pattern per line, `#` for comments. Entries in `analysis.ignore` and `.perflensignore` add to the default ignore list (`node_modules`, `dist`, tests, config files and more). They do not replace it.
 
 ### Model selection
 
-The default model is `claude-opus-4-8` (deepest analysis). For faster/cheaper scans set `ai.model` to `claude-haiku-4-5`; `claude-sonnet-5` sits in between. Cost is printed after every scan so you can decide with real numbers.
+The default model is `claude-opus-5-5` (deepest analysis, $4 / $20 per million input/output tokens). For faster and much cheaper scans set `ai.model` to `claude-haiku-5-5` ($0.10 / $0.50), or pass `--model claude-haiku-5-5` for one run. `claude-sonnet-5-5` ($2 / $10) sits in between. Cost is printed after every scan so you can decide with real numbers.
 
 ### API key resolution
 
@@ -143,23 +145,56 @@ The default model is `claude-opus-4-8` (deepest analysis). For faster/cheaper sc
 ## Reports
 
 - **Markdown** — metrics summary, Lighthouse insights, and findings grouped by severity (🚨 critical / ⚠️ warning / 💡 suggestion), each with description, impact, solution, and a corrected code example.
-- **HTML** — the same content as a self-contained styled dashboard.
+- **HTML** — one self-contained file with no network requests. It shows the score and core metrics with their thresholds, a fix-first list, and each finding with the Lighthouse audits that name its files (or a source-only label). Findings filter by severity and file. It has light and dark themes and a print style. Run `npm run report:sample` in a clone to render a sample.
+- **JSON** (`--format json`) — findings, mode, model and token usage with cost, for scripts and the eval harness. The config is left out because it can hold the API key.
+
+## Evaluation
+
+PerfLens is measured against [`examples/slow-app`](examples/slow-app), a small React + Vite shop page with known problems.
+
+**Method**
+
+1. The fixture is served as a production build. With PerfLens's default mobile settings (4x CPU, fast 3G, simulated throttling) Lighthouse scores it 44–45 out of 100.
+2. It has 7 planted problems that Lighthouse reports: a lazy, oversized LCP image, a render-blocking stylesheet, a render-blocking script, a full lodash import, a late promo image without dimensions, a long startup task and a `@font-face` without `font-display`. It also has 2 decoys: code that looks slow but costs microseconds.
+3. [`expected.json`](examples/slow-app/expected.json) lists each problem's file, line range and Lighthouse audits.
+4. Each run scans the fixture with `--format json`. A finding counts for a problem when its file is the same and its line range overlaps. A finding that overlaps several problems counts only for the one it overlaps most (a tie goes to the problem listed first), even when that problem is already found. Several findings on one problem count once. Findings on a decoy and findings that match nothing are counted separately.
+5. Both modes (batch scan, `--agent`) run on Haiku 5.5, Sonnet 5.5 and Opus 5.5, so six runs in total.
+6. Each model runs at its default effort: `medium` for Haiku 5.5 and Opus 5.5, `high` for Sonnet 5.5. PerfLens sets no effort. So a difference between models is partly a difference in effort.
+
+**Results**
+
+> **Not yet run.** The table below is a placeholder with no measured values.
+
+| Mode  | Model             | Found | Decoy hits | Unmatched | Cost |
+| ----- | ----------------- | ----- | ---------- | --------- | ---- |
+| scan  | claude-haiku-5-5  | – / 7 | –          | –         | –    |
+| scan  | claude-sonnet-5-5 | – / 7 | –          | –         | –    |
+| scan  | claude-opus-5-5   | – / 7 | –          | –         | –    |
+| agent | claude-haiku-5-5  | – / 7 | –          | –         | –    |
+| agent | claude-sonnet-5-5 | – / 7 | –          | –         | –    |
+| agent | claude-opus-5-5   | – / 7 | –          | –         | –    |
+
+**Run it yourself.** `bash eval/run.sh` builds and serves the fixture, makes the six billed runs and prints the scored table. Results go to `eval/results/`. To score saved results without any API call, run `npx tsx eval/report.ts examples/slow-app/expected.json <result.json>...`. To see the fixture's Lighthouse result alone, serve it and run `npx tsx eval/lighthouse.ts`.
+
+**Expected cost: about $1.60 for all six runs.** This is an estimate, not a measurement. The fixture is 7 small files (about 1K tokens of code). With the prompt and the Lighthouse context, one batch scan is assumed to send about 15K input tokens and return about 5K output tokens, over 2 calls. One agent run is assumed to send about 150K input tokens in total, over about 15 tool turns, and return about 15K output tokens. At the prices above: scan $0.004 (Haiku), $0.08 (Sonnet), $0.16 (Opus). Agent $0.02 (Haiku), $0.45 (Sonnet), $0.90 (Opus). Prompt caching lowers the agent input cost. The worst case is an Opus agent run that uses all 25 turns at the 16K output limit, which costs about $8 in output tokens alone.
 
 ## FAQ
 
 **Why not just hand my Lighthouse report to Claude Code or Cursor?**
-For a one-off investigation, do exactly that. It works, and it's the same idea this tool is built on. PerfLens exists for the runs after the first one. A fresh agent explores differently every time and produces different findings in different formats, which makes it a flaky CI check. PerfLens pins that down: schema-enforced structured output, every reported file/line verified before it hits the report, content-hash caching so unchanged code produces identical results instead of a re-roll, severity-based exit codes for gating, and per-scan cost you can see and cap. Build that layer around your own agent pipeline and you also own the glue code, the prompt drift, and the pager.
+For a one-off investigation, do exactly that. It works, and it's the same idea this tool is built on. PerfLens exists for the runs after the first one. A fresh agent explores differently every time and produces different findings in different formats, which makes it a flaky CI check. PerfLens pins that down: schema-enforced structured output, every reported file/line verified before it hits the report, content-hash caching so unchanged code produces identical results instead of a re-roll, severity-based exit codes for gating, and per-scan cost you can see. Build that layer around your own agent pipeline and you also own the glue code, the prompt drift, and the pager.
 
 **How is this different from Lighthouse alone?**
 Lighthouse measures and points at _resources_ (bundles, requests, images). PerfLens continues the investigation into the _code_ that produced them, and proposes the fix.
 
 **What does a scan cost?**
-You bring your own Anthropic API key and pay per scan; there's no service in the middle. Exact token usage and estimated cost are printed after every scan. Result caching means re-scans only pay for changed files, and you can set `ai.model` to `claude-haiku-4-5` for cheap scans.
+You bring your own Anthropic API key and pay per scan; there's no service in the middle. Exact token usage and estimated cost are printed after every scan. In scan mode, result caching means re-scans only pay for changed files, and you can set `ai.model` to `claude-haiku-5-5` for cheap scans.
 
 **Where does my code go?**
 Directly to the Anthropic API, nowhere else. In agent mode, the model's file access is sandboxed to the target directory. Use `.perflensignore` to exclude anything you don't want analyzed.
 
 ## Development
+
+AI coding agents should read [`AGENTS.md`](AGENTS.md) first.
 
 ```bash
 npm install

@@ -265,15 +265,24 @@ export async function runAgentAnalysis(
   ];
 
   for (let turn = 0; turn < maxTurns; turn++) {
-    const finalTurn = turn === maxTurns - 1;
+    if (turn === maxTurns - 1) {
+      // Out of turns: ask for the report. Forced tool_choice returns a 400 on the 5.5 models.
+      const last = messages[messages.length - 1];
+      const note: Anthropic.TextBlockParam = {
+        type: 'text',
+        text: 'This is your last turn. Call report_findings now with the findings you have.',
+      };
+      last.content =
+        typeof last.content === 'string'
+          ? [{ type: 'text', text: last.content }, note]
+          : [...last.content, note];
+    }
     const stream = anthropic.messages.stream({
       model,
       max_tokens: AGENT_MAX_TOKENS,
       ...thinkingFor(model),
       system,
       tools,
-      // Out of turns: force the report so the run always ends with findings
-      ...(finalTurn ? { tool_choice: { type: 'tool' as const, name: 'report_findings' } } : {}),
       messages,
     });
     const response = await stream.finalMessage();

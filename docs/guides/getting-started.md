@@ -2,12 +2,10 @@
 
 ## Prerequisites
 
-- Node.js >= 18
+- Node.js 20 or later
+- Chrome, which Lighthouse uses
 - A running development server
-- An API key from one of the supported AI providers:
-  - OpenAI
-  - Anthropic
-  - Google (Gemini)
+- An Anthropic API key. PerfLens supports only Anthropic.
 
 ## Installation
 
@@ -33,19 +31,19 @@ Add scripts to your `package.json`:
 }
 ```
 
-2. Configure your AI provider:
+Set your Anthropic API key:
 
 ```bash
-# Using environment variables
+# Using an environment variable
 export PERF_LENS_ANTHROPIC_API_KEY=your_key_here
 
-# Or using the CLI
-perf-lens config set-key YOUR_API_KEY --provider anthropic
+# Or save it with the CLI (written to ~/.perf-lens/config.json)
+perf-lens config set-key YOUR_API_KEY
 ```
 
 ## Basic Usage
 
-1. Navigate to your project:
+1. Go to your project:
 
 ```bash
 cd your-project
@@ -65,17 +63,16 @@ perf-lens scan
 
 PerfLens will:
 
-1. Detect your development server
-2. Run Lighthouse performance audits
-3. Analyze your codebase
-4. Generate a comprehensive report
+1. Find your development server port (from `package.json` scripts or common ports), or ask for it
+2. Run a Lighthouse performance audit
+3. Send your code and the Lighthouse results to Claude
+4. Write a report
 
 ## Configuration
 
-Create a basic configuration file:
+Create a configuration file:
 
 ```bash
-# Create a config file
 touch perflens.config.js
 ```
 
@@ -110,8 +107,9 @@ Generate an HTML report:
 perf-lens scan --output report.html --format html
 ```
 
+By default the file name gets a timestamp, for example `report-2026-12-06T10-00-00-000Z.md`. Set `output.includeTimestamp` to `false` to keep the exact name.
+
 ## Next Steps
 
 - [Configuration Reference](../configuration/README.md)
 - [API Documentation](../api/README.md)
-- [Advanced Usage](./advanced-usage.md)

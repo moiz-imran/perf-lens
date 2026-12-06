@@ -20,15 +20,14 @@
     "filename": "react-app-performance",
     "includeTimestamp": true
   },
-  "ignore": ["node_modules/**", "dist/**", "build/**", "**/*.test.ts", "**/*.test.tsx"],
   "bundleThresholds": {
-    "maxInitialSize": 500000,
-    "maxChunkSize": 244000
+    "maxInitialSize": "500kb",
+    "maxChunkSize": "244kb"
   },
   "thresholds": {
-    "firstContentfulPaint": 1800,
-    "largestContentfulPaint": 2500,
-    "cumulativeLayoutShift": 0.1,
-    "totalBlockingTime": 300
+    "fcp": 1800,
+    "lcp": 2500,
+    "cls": 0.1,
+    "tbt": 300
   }
 }

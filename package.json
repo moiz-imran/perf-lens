@@ -7,24 +7,25 @@
   "types": "dist/index.d.ts",
   "type": "module",
   "bin": {
-    "perf-lens": "dist/index.js"
+    "perf-lens": "dist/cli.js"
   },
   "scripts": {
     "clean": "rm -rf dist",
     "copy-templates": "cp -r src/prompts/templates dist/prompts/",
     "build": "npm run clean && tsc && npm run copy-templates",
-    "start": "tsx src/index.ts",
+    "start": "tsx src/cli.ts",
     "prepublishOnly": "npm run clean && npm run build",
     "dev": "tsc -w",
     "lint": "eslint . --ext .ts",
     "lint:fix": "eslint . --ext .ts --fix",
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
     "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p eval/tsconfig.json",
     "prepare": "husky",
     "semantic-release": "semantic-release",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "report:sample": "tsx scripts/render-sample-report.ts"
   },
   "files": [
     "dist",
@@ -156,17 +157,7 @@
       "@semantic-release/release-notes-generator",
       "@semantic-release/changelog",
       "@semantic-release/npm",
-      [
-        "@semantic-release/github",
-        {
-          "assets": [
-            {
-              "path": "dist/index.js",
-              "label": "Distribution file"
-            }
-          ]
-        }
-      ],
+      "@semantic-release/github",
       [
         "@semantic-release/git",
         {

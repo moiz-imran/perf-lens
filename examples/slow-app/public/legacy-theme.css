@@ -1,0 +1,1202 @@
+/* Legacy theme from the previous site. Almost none of these classes are used. */
+body { margin: 0; }
+.legacy-card-0 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #000000; color: #000000; box-shadow: 0 0px 0px rgba(0,0,0,.1); }
+.legacy-card-0:hover .legacy-title-0 { text-decoration: underline; font-size: 12px; }
+.legacy-card-1 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #3779b1; color: #009e37; box-shadow: 0 1px 1px rgba(0,0,0,.2); }
+.legacy-card-1:hover .legacy-title-1 { text-decoration: underline; font-size: 13px; }
+.legacy-card-2 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #6ef362; color: #013c6e; box-shadow: 0 2px 2px rgba(0,0,0,.3); }
+.legacy-card-2:hover .legacy-title-2 { text-decoration: underline; font-size: 14px; }
+.legacy-card-3 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #a66d13; color: #01daa5; box-shadow: 0 3px 3px rgba(0,0,0,.4); }
+.legacy-card-3:hover .legacy-title-3 { text-decoration: underline; font-size: 15px; }
+.legacy-card-4 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #dde6c4; color: #0278dc; box-shadow: 0 4px 4px rgba(0,0,0,.5); }
+.legacy-card-4:hover .legacy-title-4 { text-decoration: underline; font-size: 16px; }
+.legacy-card-5 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #156075; color: #031713; box-shadow: 0 5px 5px rgba(0,0,0,.6); }
+.legacy-card-5:hover .legacy-title-5 { text-decoration: underline; font-size: 17px; }
+.legacy-card-6 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #4cda26; color: #03b54a; box-shadow: 0 6px 6px rgba(0,0,0,.7); }
+.legacy-card-6:hover .legacy-title-6 { text-decoration: underline; font-size: 18px; }
+.legacy-card-7 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #8453d7; color: #045381; box-shadow: 0 7px 7px rgba(0,0,0,.8); }
+.legacy-card-7:hover .legacy-title-7 { text-decoration: underline; font-size: 19px; }
+.legacy-card-8 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #bbcd88; color: #04f1b8; box-shadow: 0 0px 8px rgba(0,0,0,.9); }
+.legacy-card-8:hover .legacy-title-8 { text-decoration: underline; font-size: 20px; }
+.legacy-card-9 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #f34739; color: #058fef; box-shadow: 0 1px 9px rgba(0,0,0,.1); }
+.legacy-card-9:hover .legacy-title-9 { text-decoration: underline; font-size: 21px; }
+.legacy-card-10 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #2ac0ea; color: #062e26; box-shadow: 0 2px 10px rgba(0,0,0,.2); }
+.legacy-card-10:hover .legacy-title-10 { text-decoration: underline; font-size: 12px; }
+.legacy-card-11 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #623a9b; color: #06cc5d; box-shadow: 0 3px 11px rgba(0,0,0,.3); }
+.legacy-card-11:hover .legacy-title-11 { text-decoration: underline; font-size: 13px; }
+.legacy-card-12 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #99b44c; color: #076a94; box-shadow: 0 4px 12px rgba(0,0,0,.4); }
+.legacy-card-12:hover .legacy-title-12 { text-decoration: underline; font-size: 14px; }
+.legacy-card-13 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #d12dfd; color: #0808cb; box-shadow: 0 5px 13px rgba(0,0,0,.5); }
+.legacy-card-13:hover .legacy-title-13 { text-decoration: underline; font-size: 15px; }
+.legacy-card-14 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #08a7ae; color: #08a702; box-shadow: 0 6px 14px rgba(0,0,0,.6); }
+.legacy-card-14:hover .legacy-title-14 { text-decoration: underline; font-size: 16px; }
+.legacy-card-15 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #40215f; color: #094539; box-shadow: 0 7px 15px rgba(0,0,0,.7); }
+.legacy-card-15:hover .legacy-title-15 { text-decoration: underline; font-size: 17px; }
+.legacy-card-16 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #779b10; color: #09e370; box-shadow: 0 0px 16px rgba(0,0,0,.8); }
+.legacy-card-16:hover .legacy-title-16 { text-decoration: underline; font-size: 18px; }
+.legacy-card-17 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #af14c1; color: #0a81a7; box-shadow: 0 1px 17px rgba(0,0,0,.9); }
+.legacy-card-17:hover .legacy-title-17 { text-decoration: underline; font-size: 19px; }
+.legacy-card-18 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #e68e72; color: #0b1fde; box-shadow: 0 2px 18px rgba(0,0,0,.1); }
+.legacy-card-18:hover .legacy-title-18 { text-decoration: underline; font-size: 20px; }
+.legacy-card-19 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #1e0823; color: #0bbe15; box-shadow: 0 3px 19px rgba(0,0,0,.2); }
+.legacy-card-19:hover .legacy-title-19 { text-decoration: underline; font-size: 21px; }
+.legacy-card-20 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #5581d4; color: #0c5c4c; box-shadow: 0 4px 0px rgba(0,0,0,.3); }
+.legacy-card-20:hover .legacy-title-20 { text-decoration: underline; font-size: 12px; }
+.legacy-card-21 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #8cfb85; color: #0cfa83; box-shadow: 0 5px 1px rgba(0,0,0,.4); }
+.legacy-card-21:hover .legacy-title-21 { text-decoration: underline; font-size: 13px; }
+.legacy-card-22 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #c47536; color: #0d98ba; box-shadow: 0 6px 2px rgba(0,0,0,.5); }
+.legacy-card-22:hover .legacy-title-22 { text-decoration: underline; font-size: 14px; }
+.legacy-card-23 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #fbeee7; color: #0e36f1; box-shadow: 0 7px 3px rgba(0,0,0,.6); }
+.legacy-card-23:hover .legacy-title-23 { text-decoration: underline; font-size: 15px; }
+.legacy-card-24 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #336898; color: #0ed528; box-shadow: 0 0px 4px rgba(0,0,0,.7); }
+.legacy-card-24:hover .legacy-title-24 { text-decoration: underline; font-size: 16px; }
+.legacy-card-25 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #6ae249; color: #0f735f; box-shadow: 0 1px 5px rgba(0,0,0,.8); }
+.legacy-card-25:hover .legacy-title-25 { text-decoration: underline; font-size: 17px; }
+.legacy-card-26 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #a25bfa; color: #101196; box-shadow: 0 2px 6px rgba(0,0,0,.9); }
+.legacy-card-26:hover .legacy-title-26 { text-decoration: underline; font-size: 18px; }
+.legacy-card-27 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #d9d5ab; color: #10afcd; box-shadow: 0 3px 7px rgba(0,0,0,.1); }
+.legacy-card-27:hover .legacy-title-27 { text-decoration: underline; font-size: 19px; }
+.legacy-card-28 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #114f5c; color: #114e04; box-shadow: 0 4px 8px rgba(0,0,0,.2); }
+.legacy-card-28:hover .legacy-title-28 { text-decoration: underline; font-size: 20px; }
+.legacy-card-29 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #48c90d; color: #11ec3b; box-shadow: 0 5px 9px rgba(0,0,0,.3); }
+.legacy-card-29:hover .legacy-title-29 { text-decoration: underline; font-size: 21px; }
+.legacy-card-30 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #8042be; color: #128a72; box-shadow: 0 6px 10px rgba(0,0,0,.4); }
+.legacy-card-30:hover .legacy-title-30 { text-decoration: underline; font-size: 12px; }
+.legacy-card-31 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #b7bc6f; color: #1328a9; box-shadow: 0 7px 11px rgba(0,0,0,.5); }
+.legacy-card-31:hover .legacy-title-31 { text-decoration: underline; font-size: 13px; }
+.legacy-card-32 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #ef3620; color: #13c6e0; box-shadow: 0 0px 12px rgba(0,0,0,.6); }
+.legacy-card-32:hover .legacy-title-32 { text-decoration: underline; font-size: 14px; }
+.legacy-card-33 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #26afd1; color: #146517; box-shadow: 0 1px 13px rgba(0,0,0,.7); }
+.legacy-card-33:hover .legacy-title-33 { text-decoration: underline; font-size: 15px; }
+.legacy-card-34 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #5e2982; color: #15034e; box-shadow: 0 2px 14px rgba(0,0,0,.8); }
+.legacy-card-34:hover .legacy-title-34 { text-decoration: underline; font-size: 16px; }
+.legacy-card-35 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #95a333; color: #15a185; box-shadow: 0 3px 15px rgba(0,0,0,.9); }
+.legacy-card-35:hover .legacy-title-35 { text-decoration: underline; font-size: 17px; }
+.legacy-card-36 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #cd1ce4; color: #163fbc; box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+.legacy-card-36:hover .legacy-title-36 { text-decoration: underline; font-size: 18px; }
+.legacy-card-37 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #049695; color: #16ddf3; box-shadow: 0 5px 17px rgba(0,0,0,.2); }
+.legacy-card-37:hover .legacy-title-37 { text-decoration: underline; font-size: 19px; }
+.legacy-card-38 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #3c1046; color: #177c2a; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.legacy-card-38:hover .legacy-title-38 { text-decoration: underline; font-size: 20px; }
+.legacy-card-39 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #7389f7; color: #181a61; box-shadow: 0 7px 19px rgba(0,0,0,.4); }
+.legacy-card-39:hover .legacy-title-39 { text-decoration: underline; font-size: 21px; }
+.legacy-card-40 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #ab03a8; color: #18b898; box-shadow: 0 0px 0px rgba(0,0,0,.5); }
+.legacy-card-40:hover .legacy-title-40 { text-decoration: underline; font-size: 12px; }
+.legacy-card-41 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #e27d59; color: #1956cf; box-shadow: 0 1px 1px rgba(0,0,0,.6); }
+.legacy-card-41:hover .legacy-title-41 { text-decoration: underline; font-size: 13px; }
+.legacy-card-42 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #19f70a; color: #19f506; box-shadow: 0 2px 2px rgba(0,0,0,.7); }
+.legacy-card-42:hover .legacy-title-42 { text-decoration: underline; font-size: 14px; }
+.legacy-card-43 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #5170bb; color: #1a933d; box-shadow: 0 3px 3px rgba(0,0,0,.8); }
+.legacy-card-43:hover .legacy-title-43 { text-decoration: underline; font-size: 15px; }
+.legacy-card-44 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #88ea6c; color: #1b3174; box-shadow: 0 4px 4px rgba(0,0,0,.9); }
+.legacy-card-44:hover .legacy-title-44 { text-decoration: underline; font-size: 16px; }
+.legacy-card-45 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #c0641d; color: #1bcfab; box-shadow: 0 5px 5px rgba(0,0,0,.1); }
+.legacy-card-45:hover .legacy-title-45 { text-decoration: underline; font-size: 17px; }
+.legacy-card-46 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #f7ddce; color: #1c6de2; box-shadow: 0 6px 6px rgba(0,0,0,.2); }
+.legacy-card-46:hover .legacy-title-46 { text-decoration: underline; font-size: 18px; }
+.legacy-card-47 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #2f577f; color: #1d0c19; box-shadow: 0 7px 7px rgba(0,0,0,.3); }
+.legacy-card-47:hover .legacy-title-47 { text-decoration: underline; font-size: 19px; }
+.legacy-card-48 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #66d130; color: #1daa50; box-shadow: 0 0px 8px rgba(0,0,0,.4); }
+.legacy-card-48:hover .legacy-title-48 { text-decoration: underline; font-size: 20px; }
+.legacy-card-49 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #9e4ae1; color: #1e4887; box-shadow: 0 1px 9px rgba(0,0,0,.5); }
+.legacy-card-49:hover .legacy-title-49 { text-decoration: underline; font-size: 21px; }
+.legacy-card-50 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #d5c492; color: #1ee6be; box-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.legacy-card-50:hover .legacy-title-50 { text-decoration: underline; font-size: 12px; }
+.legacy-card-51 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #0d3e43; color: #1f84f5; box-shadow: 0 3px 11px rgba(0,0,0,.7); }
+.legacy-card-51:hover .legacy-title-51 { text-decoration: underline; font-size: 13px; }
+.legacy-card-52 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #44b7f4; color: #20232c; box-shadow: 0 4px 12px rgba(0,0,0,.8); }
+.legacy-card-52:hover .legacy-title-52 { text-decoration: underline; font-size: 14px; }
+.legacy-card-53 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #7c31a5; color: #20c163; box-shadow: 0 5px 13px rgba(0,0,0,.9); }
+.legacy-card-53:hover .legacy-title-53 { text-decoration: underline; font-size: 15px; }
+.legacy-card-54 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #b3ab56; color: #215f9a; box-shadow: 0 6px 14px rgba(0,0,0,.1); }
+.legacy-card-54:hover .legacy-title-54 { text-decoration: underline; font-size: 16px; }
+.legacy-card-55 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #eb2507; color: #21fdd1; box-shadow: 0 7px 15px rgba(0,0,0,.2); }
+.legacy-card-55:hover .legacy-title-55 { text-decoration: underline; font-size: 17px; }
+.legacy-card-56 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #229eb8; color: #229c08; box-shadow: 0 0px 16px rgba(0,0,0,.3); }
+.legacy-card-56:hover .legacy-title-56 { text-decoration: underline; font-size: 18px; }
+.legacy-card-57 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #5a1869; color: #233a3f; box-shadow: 0 1px 17px rgba(0,0,0,.4); }
+.legacy-card-57:hover .legacy-title-57 { text-decoration: underline; font-size: 19px; }
+.legacy-card-58 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #91921a; color: #23d876; box-shadow: 0 2px 18px rgba(0,0,0,.5); }
+.legacy-card-58:hover .legacy-title-58 { text-decoration: underline; font-size: 20px; }
+.legacy-card-59 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #c90bcb; color: #2476ad; box-shadow: 0 3px 19px rgba(0,0,0,.6); }
+.legacy-card-59:hover .legacy-title-59 { text-decoration: underline; font-size: 21px; }
+.legacy-card-60 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #00857c; color: #2514e4; box-shadow: 0 4px 0px rgba(0,0,0,.7); }
+.legacy-card-60:hover .legacy-title-60 { text-decoration: underline; font-size: 12px; }
+.legacy-card-61 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #37ff2d; color: #25b31b; box-shadow: 0 5px 1px rgba(0,0,0,.8); }
+.legacy-card-61:hover .legacy-title-61 { text-decoration: underline; font-size: 13px; }
+.legacy-card-62 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #6f78de; color: #265152; box-shadow: 0 6px 2px rgba(0,0,0,.9); }
+.legacy-card-62:hover .legacy-title-62 { text-decoration: underline; font-size: 14px; }
+.legacy-card-63 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #a6f28f; color: #26ef89; box-shadow: 0 7px 3px rgba(0,0,0,.1); }
+.legacy-card-63:hover .legacy-title-63 { text-decoration: underline; font-size: 15px; }
+.legacy-card-64 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #de6c40; color: #278dc0; box-shadow: 0 0px 4px rgba(0,0,0,.2); }
+.legacy-card-64:hover .legacy-title-64 { text-decoration: underline; font-size: 16px; }
+.legacy-card-65 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #15e5f1; color: #282bf7; box-shadow: 0 1px 5px rgba(0,0,0,.3); }
+.legacy-card-65:hover .legacy-title-65 { text-decoration: underline; font-size: 17px; }
+.legacy-card-66 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #4d5fa2; color: #28ca2e; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.legacy-card-66:hover .legacy-title-66 { text-decoration: underline; font-size: 18px; }
+.legacy-card-67 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #84d953; color: #296865; box-shadow: 0 3px 7px rgba(0,0,0,.5); }
+.legacy-card-67:hover .legacy-title-67 { text-decoration: underline; font-size: 19px; }
+.legacy-card-68 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #bc5304; color: #2a069c; box-shadow: 0 4px 8px rgba(0,0,0,.6); }
+.legacy-card-68:hover .legacy-title-68 { text-decoration: underline; font-size: 20px; }
+.legacy-card-69 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #f3ccb5; color: #2aa4d3; box-shadow: 0 5px 9px rgba(0,0,0,.7); }
+.legacy-card-69:hover .legacy-title-69 { text-decoration: underline; font-size: 21px; }
+.legacy-card-70 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #2b4666; color: #2b430a; box-shadow: 0 6px 10px rgba(0,0,0,.8); }
+.legacy-card-70:hover .legacy-title-70 { text-decoration: underline; font-size: 12px; }
+.legacy-card-71 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #62c017; color: #2be141; box-shadow: 0 7px 11px rgba(0,0,0,.9); }
+.legacy-card-71:hover .legacy-title-71 { text-decoration: underline; font-size: 13px; }
+.legacy-card-72 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #9a39c8; color: #2c7f78; box-shadow: 0 0px 12px rgba(0,0,0,.1); }
+.legacy-card-72:hover .legacy-title-72 { text-decoration: underline; font-size: 14px; }
+.legacy-card-73 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #d1b379; color: #2d1daf; box-shadow: 0 1px 13px rgba(0,0,0,.2); }
+.legacy-card-73:hover .legacy-title-73 { text-decoration: underline; font-size: 15px; }
+.legacy-card-74 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #092d2a; color: #2dbbe6; box-shadow: 0 2px 14px rgba(0,0,0,.3); }
+.legacy-card-74:hover .legacy-title-74 { text-decoration: underline; font-size: 16px; }
+.legacy-card-75 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #40a6db; color: #2e5a1d; box-shadow: 0 3px 15px rgba(0,0,0,.4); }
+.legacy-card-75:hover .legacy-title-75 { text-decoration: underline; font-size: 17px; }
+.legacy-card-76 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #78208c; color: #2ef854; box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+.legacy-card-76:hover .legacy-title-76 { text-decoration: underline; font-size: 18px; }
+.legacy-card-77 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #af9a3d; color: #2f968b; box-shadow: 0 5px 17px rgba(0,0,0,.6); }
+.legacy-card-77:hover .legacy-title-77 { text-decoration: underline; font-size: 19px; }
+.legacy-card-78 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #e713ee; color: #3034c2; box-shadow: 0 6px 18px rgba(0,0,0,.7); }
+.legacy-card-78:hover .legacy-title-78 { text-decoration: underline; font-size: 20px; }
+.legacy-card-79 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #1e8d9f; color: #30d2f9; box-shadow: 0 7px 19px rgba(0,0,0,.8); }
+.legacy-card-79:hover .legacy-title-79 { text-decoration: underline; font-size: 21px; }
+.legacy-card-80 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #560750; color: #317130; box-shadow: 0 0px 0px rgba(0,0,0,.9); }
+.legacy-card-80:hover .legacy-title-80 { text-decoration: underline; font-size: 12px; }
+.legacy-card-81 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #8d8101; color: #320f67; box-shadow: 0 1px 1px rgba(0,0,0,.1); }
+.legacy-card-81:hover .legacy-title-81 { text-decoration: underline; font-size: 13px; }
+.legacy-card-82 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #c4fab2; color: #32ad9e; box-shadow: 0 2px 2px rgba(0,0,0,.2); }
+.legacy-card-82:hover .legacy-title-82 { text-decoration: underline; font-size: 14px; }
+.legacy-card-83 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #fc7463; color: #334bd5; box-shadow: 0 3px 3px rgba(0,0,0,.3); }
+.legacy-card-83:hover .legacy-title-83 { text-decoration: underline; font-size: 15px; }
+.legacy-card-84 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #33ee14; color: #33ea0c; box-shadow: 0 4px 4px rgba(0,0,0,.4); }
+.legacy-card-84:hover .legacy-title-84 { text-decoration: underline; font-size: 16px; }
+.legacy-card-85 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #6b67c5; color: #348843; box-shadow: 0 5px 5px rgba(0,0,0,.5); }
+.legacy-card-85:hover .legacy-title-85 { text-decoration: underline; font-size: 17px; }
+.legacy-card-86 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #a2e176; color: #35267a; box-shadow: 0 6px 6px rgba(0,0,0,.6); }
+.legacy-card-86:hover .legacy-title-86 { text-decoration: underline; font-size: 18px; }
+.legacy-card-87 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #da5b27; color: #35c4b1; box-shadow: 0 7px 7px rgba(0,0,0,.7); }
+.legacy-card-87:hover .legacy-title-87 { text-decoration: underline; font-size: 19px; }
+.legacy-card-88 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #11d4d8; color: #3662e8; box-shadow: 0 0px 8px rgba(0,0,0,.8); }
+.legacy-card-88:hover .legacy-title-88 { text-decoration: underline; font-size: 20px; }
+.legacy-card-89 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #494e89; color: #37011f; box-shadow: 0 1px 9px rgba(0,0,0,.9); }
+.legacy-card-89:hover .legacy-title-89 { text-decoration: underline; font-size: 21px; }
+.legacy-card-90 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #80c83a; color: #379f56; box-shadow: 0 2px 10px rgba(0,0,0,.1); }
+.legacy-card-90:hover .legacy-title-90 { text-decoration: underline; font-size: 12px; }
+.legacy-card-91 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #b841eb; color: #383d8d; box-shadow: 0 3px 11px rgba(0,0,0,.2); }
+.legacy-card-91:hover .legacy-title-91 { text-decoration: underline; font-size: 13px; }
+.legacy-card-92 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #efbb9c; color: #38dbc4; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
+.legacy-card-92:hover .legacy-title-92 { text-decoration: underline; font-size: 14px; }
+.legacy-card-93 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #27354d; color: #3979fb; box-shadow: 0 5px 13px rgba(0,0,0,.4); }
+.legacy-card-93:hover .legacy-title-93 { text-decoration: underline; font-size: 15px; }
+.legacy-card-94 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #5eaefe; color: #3a1832; box-shadow: 0 6px 14px rgba(0,0,0,.5); }
+.legacy-card-94:hover .legacy-title-94 { text-decoration: underline; font-size: 16px; }
+.legacy-card-95 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #9628af; color: #3ab669; box-shadow: 0 7px 15px rgba(0,0,0,.6); }
+.legacy-card-95:hover .legacy-title-95 { text-decoration: underline; font-size: 17px; }
+.legacy-card-96 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #cda260; color: #3b54a0; box-shadow: 0 0px 16px rgba(0,0,0,.7); }
+.legacy-card-96:hover .legacy-title-96 { text-decoration: underline; font-size: 18px; }
+.legacy-card-97 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #051c11; color: #3bf2d7; box-shadow: 0 1px 17px rgba(0,0,0,.8); }
+.legacy-card-97:hover .legacy-title-97 { text-decoration: underline; font-size: 19px; }
+.legacy-card-98 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #3c95c2; color: #3c910e; box-shadow: 0 2px 18px rgba(0,0,0,.9); }
+.legacy-card-98:hover .legacy-title-98 { text-decoration: underline; font-size: 20px; }
+.legacy-card-99 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #740f73; color: #3d2f45; box-shadow: 0 3px 19px rgba(0,0,0,.1); }
+.legacy-card-99:hover .legacy-title-99 { text-decoration: underline; font-size: 21px; }
+.legacy-card-100 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #ab8924; color: #3dcd7c; box-shadow: 0 4px 0px rgba(0,0,0,.2); }
+.legacy-card-100:hover .legacy-title-100 { text-decoration: underline; font-size: 12px; }
+.legacy-card-101 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #e302d5; color: #3e6bb3; box-shadow: 0 5px 1px rgba(0,0,0,.3); }
+.legacy-card-101:hover .legacy-title-101 { text-decoration: underline; font-size: 13px; }
+.legacy-card-102 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #1a7c86; color: #3f09ea; box-shadow: 0 6px 2px rgba(0,0,0,.4); }
+.legacy-card-102:hover .legacy-title-102 { text-decoration: underline; font-size: 14px; }
+.legacy-card-103 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #51f637; color: #3fa821; box-shadow: 0 7px 3px rgba(0,0,0,.5); }
+.legacy-card-103:hover .legacy-title-103 { text-decoration: underline; font-size: 15px; }
+.legacy-card-104 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #896fe8; color: #404658; box-shadow: 0 0px 4px rgba(0,0,0,.6); }
+.legacy-card-104:hover .legacy-title-104 { text-decoration: underline; font-size: 16px; }
+.legacy-card-105 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #c0e999; color: #40e48f; box-shadow: 0 1px 5px rgba(0,0,0,.7); }
+.legacy-card-105:hover .legacy-title-105 { text-decoration: underline; font-size: 17px; }
+.legacy-card-106 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #f8634a; color: #4182c6; box-shadow: 0 2px 6px rgba(0,0,0,.8); }
+.legacy-card-106:hover .legacy-title-106 { text-decoration: underline; font-size: 18px; }
+.legacy-card-107 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #2fdcfb; color: #4220fd; box-shadow: 0 3px 7px rgba(0,0,0,.9); }
+.legacy-card-107:hover .legacy-title-107 { text-decoration: underline; font-size: 19px; }
+.legacy-card-108 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #6756ac; color: #42bf34; box-shadow: 0 4px 8px rgba(0,0,0,.1); }
+.legacy-card-108:hover .legacy-title-108 { text-decoration: underline; font-size: 20px; }
+.legacy-card-109 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #9ed05d; color: #435d6b; box-shadow: 0 5px 9px rgba(0,0,0,.2); }
+.legacy-card-109:hover .legacy-title-109 { text-decoration: underline; font-size: 21px; }
+.legacy-card-110 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #d64a0e; color: #43fba2; box-shadow: 0 6px 10px rgba(0,0,0,.3); }
+.legacy-card-110:hover .legacy-title-110 { text-decoration: underline; font-size: 12px; }
+.legacy-card-111 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #0dc3bf; color: #4499d9; box-shadow: 0 7px 11px rgba(0,0,0,.4); }
+.legacy-card-111:hover .legacy-title-111 { text-decoration: underline; font-size: 13px; }
+.legacy-card-112 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #453d70; color: #453810; box-shadow: 0 0px 12px rgba(0,0,0,.5); }
+.legacy-card-112:hover .legacy-title-112 { text-decoration: underline; font-size: 14px; }
+.legacy-card-113 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #7cb721; color: #45d647; box-shadow: 0 1px 13px rgba(0,0,0,.6); }
+.legacy-card-113:hover .legacy-title-113 { text-decoration: underline; font-size: 15px; }
+.legacy-card-114 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #b430d2; color: #46747e; box-shadow: 0 2px 14px rgba(0,0,0,.7); }
+.legacy-card-114:hover .legacy-title-114 { text-decoration: underline; font-size: 16px; }
+.legacy-card-115 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #ebaa83; color: #4712b5; box-shadow: 0 3px 15px rgba(0,0,0,.8); }
+.legacy-card-115:hover .legacy-title-115 { text-decoration: underline; font-size: 17px; }
+.legacy-card-116 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #232434; color: #47b0ec; box-shadow: 0 4px 16px rgba(0,0,0,.9); }
+.legacy-card-116:hover .legacy-title-116 { text-decoration: underline; font-size: 18px; }
+.legacy-card-117 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #5a9de5; color: #484f23; box-shadow: 0 5px 17px rgba(0,0,0,.1); }
+.legacy-card-117:hover .legacy-title-117 { text-decoration: underline; font-size: 19px; }
+.legacy-card-118 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #921796; color: #48ed5a; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+.legacy-card-118:hover .legacy-title-118 { text-decoration: underline; font-size: 20px; }
+.legacy-card-119 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #c99147; color: #498b91; box-shadow: 0 7px 19px rgba(0,0,0,.3); }
+.legacy-card-119:hover .legacy-title-119 { text-decoration: underline; font-size: 21px; }
+.legacy-card-120 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #010af8; color: #4a29c8; box-shadow: 0 0px 0px rgba(0,0,0,.4); }
+.legacy-card-120:hover .legacy-title-120 { text-decoration: underline; font-size: 12px; }
+.legacy-card-121 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #3884a9; color: #4ac7ff; box-shadow: 0 1px 1px rgba(0,0,0,.5); }
+.legacy-card-121:hover .legacy-title-121 { text-decoration: underline; font-size: 13px; }
+.legacy-card-122 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #6ffe5a; color: #4b6636; box-shadow: 0 2px 2px rgba(0,0,0,.6); }
+.legacy-card-122:hover .legacy-title-122 { text-decoration: underline; font-size: 14px; }
+.legacy-card-123 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #a7780b; color: #4c046d; box-shadow: 0 3px 3px rgba(0,0,0,.7); }
+.legacy-card-123:hover .legacy-title-123 { text-decoration: underline; font-size: 15px; }
+.legacy-card-124 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #def1bc; color: #4ca2a4; box-shadow: 0 4px 4px rgba(0,0,0,.8); }
+.legacy-card-124:hover .legacy-title-124 { text-decoration: underline; font-size: 16px; }
+.legacy-card-125 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #166b6d; color: #4d40db; box-shadow: 0 5px 5px rgba(0,0,0,.9); }
+.legacy-card-125:hover .legacy-title-125 { text-decoration: underline; font-size: 17px; }
+.legacy-card-126 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #4de51e; color: #4ddf12; box-shadow: 0 6px 6px rgba(0,0,0,.1); }
+.legacy-card-126:hover .legacy-title-126 { text-decoration: underline; font-size: 18px; }
+.legacy-card-127 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #855ecf; color: #4e7d49; box-shadow: 0 7px 7px rgba(0,0,0,.2); }
+.legacy-card-127:hover .legacy-title-127 { text-decoration: underline; font-size: 19px; }
+.legacy-card-128 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #bcd880; color: #4f1b80; box-shadow: 0 0px 8px rgba(0,0,0,.3); }
+.legacy-card-128:hover .legacy-title-128 { text-decoration: underline; font-size: 20px; }
+.legacy-card-129 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #f45231; color: #4fb9b7; box-shadow: 0 1px 9px rgba(0,0,0,.4); }
+.legacy-card-129:hover .legacy-title-129 { text-decoration: underline; font-size: 21px; }
+.legacy-card-130 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #2bcbe2; color: #5057ee; box-shadow: 0 2px 10px rgba(0,0,0,.5); }
+.legacy-card-130:hover .legacy-title-130 { text-decoration: underline; font-size: 12px; }
+.legacy-card-131 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #634593; color: #50f625; box-shadow: 0 3px 11px rgba(0,0,0,.6); }
+.legacy-card-131:hover .legacy-title-131 { text-decoration: underline; font-size: 13px; }
+.legacy-card-132 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #9abf44; color: #51945c; box-shadow: 0 4px 12px rgba(0,0,0,.7); }
+.legacy-card-132:hover .legacy-title-132 { text-decoration: underline; font-size: 14px; }
+.legacy-card-133 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #d238f5; color: #523293; box-shadow: 0 5px 13px rgba(0,0,0,.8); }
+.legacy-card-133:hover .legacy-title-133 { text-decoration: underline; font-size: 15px; }
+.legacy-card-134 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #09b2a6; color: #52d0ca; box-shadow: 0 6px 14px rgba(0,0,0,.9); }
+.legacy-card-134:hover .legacy-title-134 { text-decoration: underline; font-size: 16px; }
+.legacy-card-135 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #412c57; color: #536f01; box-shadow: 0 7px 15px rgba(0,0,0,.1); }
+.legacy-card-135:hover .legacy-title-135 { text-decoration: underline; font-size: 17px; }
+.legacy-card-136 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #78a608; color: #540d38; box-shadow: 0 0px 16px rgba(0,0,0,.2); }
+.legacy-card-136:hover .legacy-title-136 { text-decoration: underline; font-size: 18px; }
+.legacy-card-137 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #b01fb9; color: #54ab6f; box-shadow: 0 1px 17px rgba(0,0,0,.3); }
+.legacy-card-137:hover .legacy-title-137 { text-decoration: underline; font-size: 19px; }
+.legacy-card-138 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #e7996a; color: #5549a6; box-shadow: 0 2px 18px rgba(0,0,0,.4); }
+.legacy-card-138:hover .legacy-title-138 { text-decoration: underline; font-size: 20px; }
+.legacy-card-139 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #1f131b; color: #55e7dd; box-shadow: 0 3px 19px rgba(0,0,0,.5); }
+.legacy-card-139:hover .legacy-title-139 { text-decoration: underline; font-size: 21px; }
+.legacy-card-140 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #568ccc; color: #568614; box-shadow: 0 4px 0px rgba(0,0,0,.6); }
+.legacy-card-140:hover .legacy-title-140 { text-decoration: underline; font-size: 12px; }
+.legacy-card-141 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #8e067d; color: #57244b; box-shadow: 0 5px 1px rgba(0,0,0,.7); }
+.legacy-card-141:hover .legacy-title-141 { text-decoration: underline; font-size: 13px; }
+.legacy-card-142 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #c5802e; color: #57c282; box-shadow: 0 6px 2px rgba(0,0,0,.8); }
+.legacy-card-142:hover .legacy-title-142 { text-decoration: underline; font-size: 14px; }
+.legacy-card-143 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #fcf9df; color: #5860b9; box-shadow: 0 7px 3px rgba(0,0,0,.9); }
+.legacy-card-143:hover .legacy-title-143 { text-decoration: underline; font-size: 15px; }
+.legacy-card-144 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #347390; color: #58fef0; box-shadow: 0 0px 4px rgba(0,0,0,.1); }
+.legacy-card-144:hover .legacy-title-144 { text-decoration: underline; font-size: 16px; }
+.legacy-card-145 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #6bed41; color: #599d27; box-shadow: 0 1px 5px rgba(0,0,0,.2); }
+.legacy-card-145:hover .legacy-title-145 { text-decoration: underline; font-size: 17px; }
+.legacy-card-146 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #a366f2; color: #5a3b5e; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.legacy-card-146:hover .legacy-title-146 { text-decoration: underline; font-size: 18px; }
+.legacy-card-147 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #dae0a3; color: #5ad995; box-shadow: 0 3px 7px rgba(0,0,0,.4); }
+.legacy-card-147:hover .legacy-title-147 { text-decoration: underline; font-size: 19px; }
+.legacy-card-148 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #125a54; color: #5b77cc; box-shadow: 0 4px 8px rgba(0,0,0,.5); }
+.legacy-card-148:hover .legacy-title-148 { text-decoration: underline; font-size: 20px; }
+.legacy-card-149 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #49d405; color: #5c1603; box-shadow: 0 5px 9px rgba(0,0,0,.6); }
+.legacy-card-149:hover .legacy-title-149 { text-decoration: underline; font-size: 21px; }
+.legacy-card-150 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #814db6; color: #5cb43a; box-shadow: 0 6px 10px rgba(0,0,0,.7); }
+.legacy-card-150:hover .legacy-title-150 { text-decoration: underline; font-size: 12px; }
+.legacy-card-151 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #b8c767; color: #5d5271; box-shadow: 0 7px 11px rgba(0,0,0,.8); }
+.legacy-card-151:hover .legacy-title-151 { text-decoration: underline; font-size: 13px; }
+.legacy-card-152 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #f04118; color: #5df0a8; box-shadow: 0 0px 12px rgba(0,0,0,.9); }
+.legacy-card-152:hover .legacy-title-152 { text-decoration: underline; font-size: 14px; }
+.legacy-card-153 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #27bac9; color: #5e8edf; box-shadow: 0 1px 13px rgba(0,0,0,.1); }
+.legacy-card-153:hover .legacy-title-153 { text-decoration: underline; font-size: 15px; }
+.legacy-card-154 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #5f347a; color: #5f2d16; box-shadow: 0 2px 14px rgba(0,0,0,.2); }
+.legacy-card-154:hover .legacy-title-154 { text-decoration: underline; font-size: 16px; }
+.legacy-card-155 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #96ae2b; color: #5fcb4d; box-shadow: 0 3px 15px rgba(0,0,0,.3); }
+.legacy-card-155:hover .legacy-title-155 { text-decoration: underline; font-size: 17px; }
+.legacy-card-156 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #ce27dc; color: #606984; box-shadow: 0 4px 16px rgba(0,0,0,.4); }
+.legacy-card-156:hover .legacy-title-156 { text-decoration: underline; font-size: 18px; }
+.legacy-card-157 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #05a18d; color: #6107bb; box-shadow: 0 5px 17px rgba(0,0,0,.5); }
+.legacy-card-157:hover .legacy-title-157 { text-decoration: underline; font-size: 19px; }
+.legacy-card-158 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #3d1b3e; color: #61a5f2; box-shadow: 0 6px 18px rgba(0,0,0,.6); }
+.legacy-card-158:hover .legacy-title-158 { text-decoration: underline; font-size: 20px; }
+.legacy-card-159 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #7494ef; color: #624429; box-shadow: 0 7px 19px rgba(0,0,0,.7); }
+.legacy-card-159:hover .legacy-title-159 { text-decoration: underline; font-size: 21px; }
+.legacy-card-160 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #ac0ea0; color: #62e260; box-shadow: 0 0px 0px rgba(0,0,0,.8); }
+.legacy-card-160:hover .legacy-title-160 { text-decoration: underline; font-size: 12px; }
+.legacy-card-161 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #e38851; color: #638097; box-shadow: 0 1px 1px rgba(0,0,0,.9); }
+.legacy-card-161:hover .legacy-title-161 { text-decoration: underline; font-size: 13px; }
+.legacy-card-162 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #1b0202; color: #641ece; box-shadow: 0 2px 2px rgba(0,0,0,.1); }
+.legacy-card-162:hover .legacy-title-162 { text-decoration: underline; font-size: 14px; }
+.legacy-card-163 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #527bb3; color: #64bd05; box-shadow: 0 3px 3px rgba(0,0,0,.2); }
+.legacy-card-163:hover .legacy-title-163 { text-decoration: underline; font-size: 15px; }
+.legacy-card-164 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #89f564; color: #655b3c; box-shadow: 0 4px 4px rgba(0,0,0,.3); }
+.legacy-card-164:hover .legacy-title-164 { text-decoration: underline; font-size: 16px; }
+.legacy-card-165 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #c16f15; color: #65f973; box-shadow: 0 5px 5px rgba(0,0,0,.4); }
+.legacy-card-165:hover .legacy-title-165 { text-decoration: underline; font-size: 17px; }
+.legacy-card-166 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #f8e8c6; color: #6697aa; box-shadow: 0 6px 6px rgba(0,0,0,.5); }
+.legacy-card-166:hover .legacy-title-166 { text-decoration: underline; font-size: 18px; }
+.legacy-card-167 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #306277; color: #6735e1; box-shadow: 0 7px 7px rgba(0,0,0,.6); }
+.legacy-card-167:hover .legacy-title-167 { text-decoration: underline; font-size: 19px; }
+.legacy-card-168 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #67dc28; color: #67d418; box-shadow: 0 0px 8px rgba(0,0,0,.7); }
+.legacy-card-168:hover .legacy-title-168 { text-decoration: underline; font-size: 20px; }
+.legacy-card-169 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #9f55d9; color: #68724f; box-shadow: 0 1px 9px rgba(0,0,0,.8); }
+.legacy-card-169:hover .legacy-title-169 { text-decoration: underline; font-size: 21px; }
+.legacy-card-170 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #d6cf8a; color: #691086; box-shadow: 0 2px 10px rgba(0,0,0,.9); }
+.legacy-card-170:hover .legacy-title-170 { text-decoration: underline; font-size: 12px; }
+.legacy-card-171 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #0e493b; color: #69aebd; box-shadow: 0 3px 11px rgba(0,0,0,.1); }
+.legacy-card-171:hover .legacy-title-171 { text-decoration: underline; font-size: 13px; }
+.legacy-card-172 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #45c2ec; color: #6a4cf4; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+.legacy-card-172:hover .legacy-title-172 { text-decoration: underline; font-size: 14px; }
+.legacy-card-173 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #7d3c9d; color: #6aeb2b; box-shadow: 0 5px 13px rgba(0,0,0,.3); }
+.legacy-card-173:hover .legacy-title-173 { text-decoration: underline; font-size: 15px; }
+.legacy-card-174 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #b4b64e; color: #6b8962; box-shadow: 0 6px 14px rgba(0,0,0,.4); }
+.legacy-card-174:hover .legacy-title-174 { text-decoration: underline; font-size: 16px; }
+.legacy-card-175 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #ec2fff; color: #6c2799; box-shadow: 0 7px 15px rgba(0,0,0,.5); }
+.legacy-card-175:hover .legacy-title-175 { text-decoration: underline; font-size: 17px; }
+.legacy-card-176 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #23a9b0; color: #6cc5d0; box-shadow: 0 0px 16px rgba(0,0,0,.6); }
+.legacy-card-176:hover .legacy-title-176 { text-decoration: underline; font-size: 18px; }
+.legacy-card-177 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #5b2361; color: #6d6407; box-shadow: 0 1px 17px rgba(0,0,0,.7); }
+.legacy-card-177:hover .legacy-title-177 { text-decoration: underline; font-size: 19px; }
+.legacy-card-178 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #929d12; color: #6e023e; box-shadow: 0 2px 18px rgba(0,0,0,.8); }
+.legacy-card-178:hover .legacy-title-178 { text-decoration: underline; font-size: 20px; }
+.legacy-card-179 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #ca16c3; color: #6ea075; box-shadow: 0 3px 19px rgba(0,0,0,.9); }
+.legacy-card-179:hover .legacy-title-179 { text-decoration: underline; font-size: 21px; }
+.legacy-card-180 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #019074; color: #6f3eac; box-shadow: 0 4px 0px rgba(0,0,0,.1); }
+.legacy-card-180:hover .legacy-title-180 { text-decoration: underline; font-size: 12px; }
+.legacy-card-181 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #390a25; color: #6fdce3; box-shadow: 0 5px 1px rgba(0,0,0,.2); }
+.legacy-card-181:hover .legacy-title-181 { text-decoration: underline; font-size: 13px; }
+.legacy-card-182 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #7083d6; color: #707b1a; box-shadow: 0 6px 2px rgba(0,0,0,.3); }
+.legacy-card-182:hover .legacy-title-182 { text-decoration: underline; font-size: 14px; }
+.legacy-card-183 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #a7fd87; color: #711951; box-shadow: 0 7px 3px rgba(0,0,0,.4); }
+.legacy-card-183:hover .legacy-title-183 { text-decoration: underline; font-size: 15px; }
+.legacy-card-184 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #df7738; color: #71b788; box-shadow: 0 0px 4px rgba(0,0,0,.5); }
+.legacy-card-184:hover .legacy-title-184 { text-decoration: underline; font-size: 16px; }
+.legacy-card-185 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #16f0e9; color: #7255bf; box-shadow: 0 1px 5px rgba(0,0,0,.6); }
+.legacy-card-185:hover .legacy-title-185 { text-decoration: underline; font-size: 17px; }
+.legacy-card-186 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #4e6a9a; color: #72f3f6; box-shadow: 0 2px 6px rgba(0,0,0,.7); }
+.legacy-card-186:hover .legacy-title-186 { text-decoration: underline; font-size: 18px; }
+.legacy-card-187 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #85e44b; color: #73922d; box-shadow: 0 3px 7px rgba(0,0,0,.8); }
+.legacy-card-187:hover .legacy-title-187 { text-decoration: underline; font-size: 19px; }
+.legacy-card-188 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #bd5dfc; color: #743064; box-shadow: 0 4px 8px rgba(0,0,0,.9); }
+.legacy-card-188:hover .legacy-title-188 { text-decoration: underline; font-size: 20px; }
+.legacy-card-189 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #f4d7ad; color: #74ce9b; box-shadow: 0 5px 9px rgba(0,0,0,.1); }
+.legacy-card-189:hover .legacy-title-189 { text-decoration: underline; font-size: 21px; }
+.legacy-card-190 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #2c515e; color: #756cd2; box-shadow: 0 6px 10px rgba(0,0,0,.2); }
+.legacy-card-190:hover .legacy-title-190 { text-decoration: underline; font-size: 12px; }
+.legacy-card-191 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #63cb0f; color: #760b09; box-shadow: 0 7px 11px rgba(0,0,0,.3); }
+.legacy-card-191:hover .legacy-title-191 { text-decoration: underline; font-size: 13px; }
+.legacy-card-192 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #9b44c0; color: #76a940; box-shadow: 0 0px 12px rgba(0,0,0,.4); }
+.legacy-card-192:hover .legacy-title-192 { text-decoration: underline; font-size: 14px; }
+.legacy-card-193 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #d2be71; color: #774777; box-shadow: 0 1px 13px rgba(0,0,0,.5); }
+.legacy-card-193:hover .legacy-title-193 { text-decoration: underline; font-size: 15px; }
+.legacy-card-194 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #0a3822; color: #77e5ae; box-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.legacy-card-194:hover .legacy-title-194 { text-decoration: underline; font-size: 16px; }
+.legacy-card-195 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #41b1d3; color: #7883e5; box-shadow: 0 3px 15px rgba(0,0,0,.7); }
+.legacy-card-195:hover .legacy-title-195 { text-decoration: underline; font-size: 17px; }
+.legacy-card-196 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #792b84; color: #79221c; box-shadow: 0 4px 16px rgba(0,0,0,.8); }
+.legacy-card-196:hover .legacy-title-196 { text-decoration: underline; font-size: 18px; }
+.legacy-card-197 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #b0a535; color: #79c053; box-shadow: 0 5px 17px rgba(0,0,0,.9); }
+.legacy-card-197:hover .legacy-title-197 { text-decoration: underline; font-size: 19px; }
+.legacy-card-198 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #e81ee6; color: #7a5e8a; box-shadow: 0 6px 18px rgba(0,0,0,.1); }
+.legacy-card-198:hover .legacy-title-198 { text-decoration: underline; font-size: 20px; }
+.legacy-card-199 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #1f9897; color: #7afcc1; box-shadow: 0 7px 19px rgba(0,0,0,.2); }
+.legacy-card-199:hover .legacy-title-199 { text-decoration: underline; font-size: 21px; }
+.legacy-card-200 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #571248; color: #7b9af8; box-shadow: 0 0px 0px rgba(0,0,0,.3); }
+.legacy-card-200:hover .legacy-title-200 { text-decoration: underline; font-size: 12px; }
+.legacy-card-201 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #8e8bf9; color: #7c392f; box-shadow: 0 1px 1px rgba(0,0,0,.4); }
+.legacy-card-201:hover .legacy-title-201 { text-decoration: underline; font-size: 13px; }
+.legacy-card-202 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #c605aa; color: #7cd766; box-shadow: 0 2px 2px rgba(0,0,0,.5); }
+.legacy-card-202:hover .legacy-title-202 { text-decoration: underline; font-size: 14px; }
+.legacy-card-203 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #fd7f5b; color: #7d759d; box-shadow: 0 3px 3px rgba(0,0,0,.6); }
+.legacy-card-203:hover .legacy-title-203 { text-decoration: underline; font-size: 15px; }
+.legacy-card-204 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #34f90c; color: #7e13d4; box-shadow: 0 4px 4px rgba(0,0,0,.7); }
+.legacy-card-204:hover .legacy-title-204 { text-decoration: underline; font-size: 16px; }
+.legacy-card-205 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #6c72bd; color: #7eb20b; box-shadow: 0 5px 5px rgba(0,0,0,.8); }
+.legacy-card-205:hover .legacy-title-205 { text-decoration: underline; font-size: 17px; }
+.legacy-card-206 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #a3ec6e; color: #7f5042; box-shadow: 0 6px 6px rgba(0,0,0,.9); }
+.legacy-card-206:hover .legacy-title-206 { text-decoration: underline; font-size: 18px; }
+.legacy-card-207 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #db661f; color: #7fee79; box-shadow: 0 7px 7px rgba(0,0,0,.1); }
+.legacy-card-207:hover .legacy-title-207 { text-decoration: underline; font-size: 19px; }
+.legacy-card-208 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #12dfd0; color: #808cb0; box-shadow: 0 0px 8px rgba(0,0,0,.2); }
+.legacy-card-208:hover .legacy-title-208 { text-decoration: underline; font-size: 20px; }
+.legacy-card-209 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #4a5981; color: #812ae7; box-shadow: 0 1px 9px rgba(0,0,0,.3); }
+.legacy-card-209:hover .legacy-title-209 { text-decoration: underline; font-size: 21px; }
+.legacy-card-210 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #81d332; color: #81c91e; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+.legacy-card-210:hover .legacy-title-210 { text-decoration: underline; font-size: 12px; }
+.legacy-card-211 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #b94ce3; color: #826755; box-shadow: 0 3px 11px rgba(0,0,0,.5); }
+.legacy-card-211:hover .legacy-title-211 { text-decoration: underline; font-size: 13px; }
+.legacy-card-212 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #f0c694; color: #83058c; box-shadow: 0 4px 12px rgba(0,0,0,.6); }
+.legacy-card-212:hover .legacy-title-212 { text-decoration: underline; font-size: 14px; }
+.legacy-card-213 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #284045; color: #83a3c3; box-shadow: 0 5px 13px rgba(0,0,0,.7); }
+.legacy-card-213:hover .legacy-title-213 { text-decoration: underline; font-size: 15px; }
+.legacy-card-214 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #5fb9f6; color: #8441fa; box-shadow: 0 6px 14px rgba(0,0,0,.8); }
+.legacy-card-214:hover .legacy-title-214 { text-decoration: underline; font-size: 16px; }
+.legacy-card-215 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #9733a7; color: #84e031; box-shadow: 0 7px 15px rgba(0,0,0,.9); }
+.legacy-card-215:hover .legacy-title-215 { text-decoration: underline; font-size: 17px; }
+.legacy-card-216 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #cead58; color: #857e68; box-shadow: 0 0px 16px rgba(0,0,0,.1); }
+.legacy-card-216:hover .legacy-title-216 { text-decoration: underline; font-size: 18px; }
+.legacy-card-217 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #062709; color: #861c9f; box-shadow: 0 1px 17px rgba(0,0,0,.2); }
+.legacy-card-217:hover .legacy-title-217 { text-decoration: underline; font-size: 19px; }
+.legacy-card-218 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #3da0ba; color: #86bad6; box-shadow: 0 2px 18px rgba(0,0,0,.3); }
+.legacy-card-218:hover .legacy-title-218 { text-decoration: underline; font-size: 20px; }
+.legacy-card-219 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #751a6b; color: #87590d; box-shadow: 0 3px 19px rgba(0,0,0,.4); }
+.legacy-card-219:hover .legacy-title-219 { text-decoration: underline; font-size: 21px; }
+.legacy-card-220 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #ac941c; color: #87f744; box-shadow: 0 4px 0px rgba(0,0,0,.5); }
+.legacy-card-220:hover .legacy-title-220 { text-decoration: underline; font-size: 12px; }
+.legacy-card-221 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #e40dcd; color: #88957b; box-shadow: 0 5px 1px rgba(0,0,0,.6); }
+.legacy-card-221:hover .legacy-title-221 { text-decoration: underline; font-size: 13px; }
+.legacy-card-222 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #1b877e; color: #8933b2; box-shadow: 0 6px 2px rgba(0,0,0,.7); }
+.legacy-card-222:hover .legacy-title-222 { text-decoration: underline; font-size: 14px; }
+.legacy-card-223 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #53012f; color: #89d1e9; box-shadow: 0 7px 3px rgba(0,0,0,.8); }
+.legacy-card-223:hover .legacy-title-223 { text-decoration: underline; font-size: 15px; }
+.legacy-card-224 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #8a7ae0; color: #8a7020; box-shadow: 0 0px 4px rgba(0,0,0,.9); }
+.legacy-card-224:hover .legacy-title-224 { text-decoration: underline; font-size: 16px; }
+.legacy-card-225 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #c1f491; color: #8b0e57; box-shadow: 0 1px 5px rgba(0,0,0,.1); }
+.legacy-card-225:hover .legacy-title-225 { text-decoration: underline; font-size: 17px; }
+.legacy-card-226 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #f96e42; color: #8bac8e; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+.legacy-card-226:hover .legacy-title-226 { text-decoration: underline; font-size: 18px; }
+.legacy-card-227 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #30e7f3; color: #8c4ac5; box-shadow: 0 3px 7px rgba(0,0,0,.3); }
+.legacy-card-227:hover .legacy-title-227 { text-decoration: underline; font-size: 19px; }
+.legacy-card-228 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #6861a4; color: #8ce8fc; box-shadow: 0 4px 8px rgba(0,0,0,.4); }
+.legacy-card-228:hover .legacy-title-228 { text-decoration: underline; font-size: 20px; }
+.legacy-card-229 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #9fdb55; color: #8d8733; box-shadow: 0 5px 9px rgba(0,0,0,.5); }
+.legacy-card-229:hover .legacy-title-229 { text-decoration: underline; font-size: 21px; }
+.legacy-card-230 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #d75506; color: #8e256a; box-shadow: 0 6px 10px rgba(0,0,0,.6); }
+.legacy-card-230:hover .legacy-title-230 { text-decoration: underline; font-size: 12px; }
+.legacy-card-231 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #0eceb7; color: #8ec3a1; box-shadow: 0 7px 11px rgba(0,0,0,.7); }
+.legacy-card-231:hover .legacy-title-231 { text-decoration: underline; font-size: 13px; }
+.legacy-card-232 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #464868; color: #8f61d8; box-shadow: 0 0px 12px rgba(0,0,0,.8); }
+.legacy-card-232:hover .legacy-title-232 { text-decoration: underline; font-size: 14px; }
+.legacy-card-233 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #7dc219; color: #90000f; box-shadow: 0 1px 13px rgba(0,0,0,.9); }
+.legacy-card-233:hover .legacy-title-233 { text-decoration: underline; font-size: 15px; }
+.legacy-card-234 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #b53bca; color: #909e46; box-shadow: 0 2px 14px rgba(0,0,0,.1); }
+.legacy-card-234:hover .legacy-title-234 { text-decoration: underline; font-size: 16px; }
+.legacy-card-235 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #ecb57b; color: #913c7d; box-shadow: 0 3px 15px rgba(0,0,0,.2); }
+.legacy-card-235:hover .legacy-title-235 { text-decoration: underline; font-size: 17px; }
+.legacy-card-236 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #242f2c; color: #91dab4; box-shadow: 0 4px 16px rgba(0,0,0,.3); }
+.legacy-card-236:hover .legacy-title-236 { text-decoration: underline; font-size: 18px; }
+.legacy-card-237 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #5ba8dd; color: #9278eb; box-shadow: 0 5px 17px rgba(0,0,0,.4); }
+.legacy-card-237:hover .legacy-title-237 { text-decoration: underline; font-size: 19px; }
+.legacy-card-238 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #93228e; color: #931722; box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+.legacy-card-238:hover .legacy-title-238 { text-decoration: underline; font-size: 20px; }
+.legacy-card-239 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #ca9c3f; color: #93b559; box-shadow: 0 7px 19px rgba(0,0,0,.6); }
+.legacy-card-239:hover .legacy-title-239 { text-decoration: underline; font-size: 21px; }
+.legacy-card-240 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #0215f0; color: #945390; box-shadow: 0 0px 0px rgba(0,0,0,.7); }
+.legacy-card-240:hover .legacy-title-240 { text-decoration: underline; font-size: 12px; }
+.legacy-card-241 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #398fa1; color: #94f1c7; box-shadow: 0 1px 1px rgba(0,0,0,.8); }
+.legacy-card-241:hover .legacy-title-241 { text-decoration: underline; font-size: 13px; }
+.legacy-card-242 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #710952; color: #958ffe; box-shadow: 0 2px 2px rgba(0,0,0,.9); }
+.legacy-card-242:hover .legacy-title-242 { text-decoration: underline; font-size: 14px; }
+.legacy-card-243 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #a88303; color: #962e35; box-shadow: 0 3px 3px rgba(0,0,0,.1); }
+.legacy-card-243:hover .legacy-title-243 { text-decoration: underline; font-size: 15px; }
+.legacy-card-244 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #dffcb4; color: #96cc6c; box-shadow: 0 4px 4px rgba(0,0,0,.2); }
+.legacy-card-244:hover .legacy-title-244 { text-decoration: underline; font-size: 16px; }
+.legacy-card-245 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #177665; color: #976aa3; box-shadow: 0 5px 5px rgba(0,0,0,.3); }
+.legacy-card-245:hover .legacy-title-245 { text-decoration: underline; font-size: 17px; }
+.legacy-card-246 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #4ef016; color: #9808da; box-shadow: 0 6px 6px rgba(0,0,0,.4); }
+.legacy-card-246:hover .legacy-title-246 { text-decoration: underline; font-size: 18px; }
+.legacy-card-247 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #8669c7; color: #98a711; box-shadow: 0 7px 7px rgba(0,0,0,.5); }
+.legacy-card-247:hover .legacy-title-247 { text-decoration: underline; font-size: 19px; }
+.legacy-card-248 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #bde378; color: #994548; box-shadow: 0 0px 8px rgba(0,0,0,.6); }
+.legacy-card-248:hover .legacy-title-248 { text-decoration: underline; font-size: 20px; }
+.legacy-card-249 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #f55d29; color: #99e37f; box-shadow: 0 1px 9px rgba(0,0,0,.7); }
+.legacy-card-249:hover .legacy-title-249 { text-decoration: underline; font-size: 21px; }
+.legacy-card-250 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #2cd6da; color: #9a81b6; box-shadow: 0 2px 10px rgba(0,0,0,.8); }
+.legacy-card-250:hover .legacy-title-250 { text-decoration: underline; font-size: 12px; }
+.legacy-card-251 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #64508b; color: #9b1fed; box-shadow: 0 3px 11px rgba(0,0,0,.9); }
+.legacy-card-251:hover .legacy-title-251 { text-decoration: underline; font-size: 13px; }
+.legacy-card-252 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #9bca3c; color: #9bbe24; box-shadow: 0 4px 12px rgba(0,0,0,.1); }
+.legacy-card-252:hover .legacy-title-252 { text-decoration: underline; font-size: 14px; }
+.legacy-card-253 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #d343ed; color: #9c5c5b; box-shadow: 0 5px 13px rgba(0,0,0,.2); }
+.legacy-card-253:hover .legacy-title-253 { text-decoration: underline; font-size: 15px; }
+.legacy-card-254 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #0abd9e; color: #9cfa92; box-shadow: 0 6px 14px rgba(0,0,0,.3); }
+.legacy-card-254:hover .legacy-title-254 { text-decoration: underline; font-size: 16px; }
+.legacy-card-255 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #42374f; color: #9d98c9; box-shadow: 0 7px 15px rgba(0,0,0,.4); }
+.legacy-card-255:hover .legacy-title-255 { text-decoration: underline; font-size: 17px; }
+.legacy-card-256 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #79b100; color: #9e3700; box-shadow: 0 0px 16px rgba(0,0,0,.5); }
+.legacy-card-256:hover .legacy-title-256 { text-decoration: underline; font-size: 18px; }
+.legacy-card-257 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #b12ab1; color: #9ed537; box-shadow: 0 1px 17px rgba(0,0,0,.6); }
+.legacy-card-257:hover .legacy-title-257 { text-decoration: underline; font-size: 19px; }
+.legacy-card-258 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #e8a462; color: #9f736e; box-shadow: 0 2px 18px rgba(0,0,0,.7); }
+.legacy-card-258:hover .legacy-title-258 { text-decoration: underline; font-size: 20px; }
+.legacy-card-259 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #201e13; color: #a011a5; box-shadow: 0 3px 19px rgba(0,0,0,.8); }
+.legacy-card-259:hover .legacy-title-259 { text-decoration: underline; font-size: 21px; }
+.legacy-card-260 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #5797c4; color: #a0afdc; box-shadow: 0 4px 0px rgba(0,0,0,.9); }
+.legacy-card-260:hover .legacy-title-260 { text-decoration: underline; font-size: 12px; }
+.legacy-card-261 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #8f1175; color: #a14e13; box-shadow: 0 5px 1px rgba(0,0,0,.1); }
+.legacy-card-261:hover .legacy-title-261 { text-decoration: underline; font-size: 13px; }
+.legacy-card-262 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #c68b26; color: #a1ec4a; box-shadow: 0 6px 2px rgba(0,0,0,.2); }
+.legacy-card-262:hover .legacy-title-262 { text-decoration: underline; font-size: 14px; }
+.legacy-card-263 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #fe04d7; color: #a28a81; box-shadow: 0 7px 3px rgba(0,0,0,.3); }
+.legacy-card-263:hover .legacy-title-263 { text-decoration: underline; font-size: 15px; }
+.legacy-card-264 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #357e88; color: #a328b8; box-shadow: 0 0px 4px rgba(0,0,0,.4); }
+.legacy-card-264:hover .legacy-title-264 { text-decoration: underline; font-size: 16px; }
+.legacy-card-265 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #6cf839; color: #a3c6ef; box-shadow: 0 1px 5px rgba(0,0,0,.5); }
+.legacy-card-265:hover .legacy-title-265 { text-decoration: underline; font-size: 17px; }
+.legacy-card-266 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #a471ea; color: #a46526; box-shadow: 0 2px 6px rgba(0,0,0,.6); }
+.legacy-card-266:hover .legacy-title-266 { text-decoration: underline; font-size: 18px; }
+.legacy-card-267 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #dbeb9b; color: #a5035d; box-shadow: 0 3px 7px rgba(0,0,0,.7); }
+.legacy-card-267:hover .legacy-title-267 { text-decoration: underline; font-size: 19px; }
+.legacy-card-268 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #13654c; color: #a5a194; box-shadow: 0 4px 8px rgba(0,0,0,.8); }
+.legacy-card-268:hover .legacy-title-268 { text-decoration: underline; font-size: 20px; }
+.legacy-card-269 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #4adefd; color: #a63fcb; box-shadow: 0 5px 9px rgba(0,0,0,.9); }
+.legacy-card-269:hover .legacy-title-269 { text-decoration: underline; font-size: 21px; }
+.legacy-card-270 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #8258ae; color: #a6de02; box-shadow: 0 6px 10px rgba(0,0,0,.1); }
+.legacy-card-270:hover .legacy-title-270 { text-decoration: underline; font-size: 12px; }
+.legacy-card-271 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #b9d25f; color: #a77c39; box-shadow: 0 7px 11px rgba(0,0,0,.2); }
+.legacy-card-271:hover .legacy-title-271 { text-decoration: underline; font-size: 13px; }
+.legacy-card-272 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #f14c10; color: #a81a70; box-shadow: 0 0px 12px rgba(0,0,0,.3); }
+.legacy-card-272:hover .legacy-title-272 { text-decoration: underline; font-size: 14px; }
+.legacy-card-273 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #28c5c1; color: #a8b8a7; box-shadow: 0 1px 13px rgba(0,0,0,.4); }
+.legacy-card-273:hover .legacy-title-273 { text-decoration: underline; font-size: 15px; }
+.legacy-card-274 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #603f72; color: #a956de; box-shadow: 0 2px 14px rgba(0,0,0,.5); }
+.legacy-card-274:hover .legacy-title-274 { text-decoration: underline; font-size: 16px; }
+.legacy-card-275 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #97b923; color: #a9f515; box-shadow: 0 3px 15px rgba(0,0,0,.6); }
+.legacy-card-275:hover .legacy-title-275 { text-decoration: underline; font-size: 17px; }
+.legacy-card-276 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #cf32d4; color: #aa934c; box-shadow: 0 4px 16px rgba(0,0,0,.7); }
+.legacy-card-276:hover .legacy-title-276 { text-decoration: underline; font-size: 18px; }
+.legacy-card-277 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #06ac85; color: #ab3183; box-shadow: 0 5px 17px rgba(0,0,0,.8); }
+.legacy-card-277:hover .legacy-title-277 { text-decoration: underline; font-size: 19px; }
+.legacy-card-278 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #3e2636; color: #abcfba; box-shadow: 0 6px 18px rgba(0,0,0,.9); }
+.legacy-card-278:hover .legacy-title-278 { text-decoration: underline; font-size: 20px; }
+.legacy-card-279 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #759fe7; color: #ac6df1; box-shadow: 0 7px 19px rgba(0,0,0,.1); }
+.legacy-card-279:hover .legacy-title-279 { text-decoration: underline; font-size: 21px; }
+.legacy-card-280 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #ad1998; color: #ad0c28; box-shadow: 0 0px 0px rgba(0,0,0,.2); }
+.legacy-card-280:hover .legacy-title-280 { text-decoration: underline; font-size: 12px; }
+.legacy-card-281 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #e49349; color: #adaa5f; box-shadow: 0 1px 1px rgba(0,0,0,.3); }
+.legacy-card-281:hover .legacy-title-281 { text-decoration: underline; font-size: 13px; }
+.legacy-card-282 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #1c0cfa; color: #ae4896; box-shadow: 0 2px 2px rgba(0,0,0,.4); }
+.legacy-card-282:hover .legacy-title-282 { text-decoration: underline; font-size: 14px; }
+.legacy-card-283 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #5386ab; color: #aee6cd; box-shadow: 0 3px 3px rgba(0,0,0,.5); }
+.legacy-card-283:hover .legacy-title-283 { text-decoration: underline; font-size: 15px; }
+.legacy-card-284 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #8b005c; color: #af8504; box-shadow: 0 4px 4px rgba(0,0,0,.6); }
+.legacy-card-284:hover .legacy-title-284 { text-decoration: underline; font-size: 16px; }
+.legacy-card-285 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #c27a0d; color: #b0233b; box-shadow: 0 5px 5px rgba(0,0,0,.7); }
+.legacy-card-285:hover .legacy-title-285 { text-decoration: underline; font-size: 17px; }
+.legacy-card-286 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #f9f3be; color: #b0c172; box-shadow: 0 6px 6px rgba(0,0,0,.8); }
+.legacy-card-286:hover .legacy-title-286 { text-decoration: underline; font-size: 18px; }
+.legacy-card-287 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #316d6f; color: #b15fa9; box-shadow: 0 7px 7px rgba(0,0,0,.9); }
+.legacy-card-287:hover .legacy-title-287 { text-decoration: underline; font-size: 19px; }
+.legacy-card-288 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #68e720; color: #b1fde0; box-shadow: 0 0px 8px rgba(0,0,0,.1); }
+.legacy-card-288:hover .legacy-title-288 { text-decoration: underline; font-size: 20px; }
+.legacy-card-289 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #a060d1; color: #b29c17; box-shadow: 0 1px 9px rgba(0,0,0,.2); }
+.legacy-card-289:hover .legacy-title-289 { text-decoration: underline; font-size: 21px; }
+.legacy-card-290 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #d7da82; color: #b33a4e; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+.legacy-card-290:hover .legacy-title-290 { text-decoration: underline; font-size: 12px; }
+.legacy-card-291 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #0f5433; color: #b3d885; box-shadow: 0 3px 11px rgba(0,0,0,.4); }
+.legacy-card-291:hover .legacy-title-291 { text-decoration: underline; font-size: 13px; }
+.legacy-card-292 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #46cde4; color: #b476bc; box-shadow: 0 4px 12px rgba(0,0,0,.5); }
+.legacy-card-292:hover .legacy-title-292 { text-decoration: underline; font-size: 14px; }
+.legacy-card-293 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #7e4795; color: #b514f3; box-shadow: 0 5px 13px rgba(0,0,0,.6); }
+.legacy-card-293:hover .legacy-title-293 { text-decoration: underline; font-size: 15px; }
+.legacy-card-294 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #b5c146; color: #b5b32a; box-shadow: 0 6px 14px rgba(0,0,0,.7); }
+.legacy-card-294:hover .legacy-title-294 { text-decoration: underline; font-size: 16px; }
+.legacy-card-295 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #ed3af7; color: #b65161; box-shadow: 0 7px 15px rgba(0,0,0,.8); }
+.legacy-card-295:hover .legacy-title-295 { text-decoration: underline; font-size: 17px; }
+.legacy-card-296 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #24b4a8; color: #b6ef98; box-shadow: 0 0px 16px rgba(0,0,0,.9); }
+.legacy-card-296:hover .legacy-title-296 { text-decoration: underline; font-size: 18px; }
+.legacy-card-297 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #5c2e59; color: #b78dcf; box-shadow: 0 1px 17px rgba(0,0,0,.1); }
+.legacy-card-297:hover .legacy-title-297 { text-decoration: underline; font-size: 19px; }
+.legacy-card-298 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #93a80a; color: #b82c06; box-shadow: 0 2px 18px rgba(0,0,0,.2); }
+.legacy-card-298:hover .legacy-title-298 { text-decoration: underline; font-size: 20px; }
+.legacy-card-299 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #cb21bb; color: #b8ca3d; box-shadow: 0 3px 19px rgba(0,0,0,.3); }
+.legacy-card-299:hover .legacy-title-299 { text-decoration: underline; font-size: 21px; }
+.legacy-card-300 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #029b6c; color: #b96874; box-shadow: 0 4px 0px rgba(0,0,0,.4); }
+.legacy-card-300:hover .legacy-title-300 { text-decoration: underline; font-size: 12px; }
+.legacy-card-301 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #3a151d; color: #ba06ab; box-shadow: 0 5px 1px rgba(0,0,0,.5); }
+.legacy-card-301:hover .legacy-title-301 { text-decoration: underline; font-size: 13px; }
+.legacy-card-302 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #718ece; color: #baa4e2; box-shadow: 0 6px 2px rgba(0,0,0,.6); }
+.legacy-card-302:hover .legacy-title-302 { text-decoration: underline; font-size: 14px; }
+.legacy-card-303 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #a9087f; color: #bb4319; box-shadow: 0 7px 3px rgba(0,0,0,.7); }
+.legacy-card-303:hover .legacy-title-303 { text-decoration: underline; font-size: 15px; }
+.legacy-card-304 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #e08230; color: #bbe150; box-shadow: 0 0px 4px rgba(0,0,0,.8); }
+.legacy-card-304:hover .legacy-title-304 { text-decoration: underline; font-size: 16px; }
+.legacy-card-305 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #17fbe1; color: #bc7f87; box-shadow: 0 1px 5px rgba(0,0,0,.9); }
+.legacy-card-305:hover .legacy-title-305 { text-decoration: underline; font-size: 17px; }
+.legacy-card-306 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #4f7592; color: #bd1dbe; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+.legacy-card-306:hover .legacy-title-306 { text-decoration: underline; font-size: 18px; }
+.legacy-card-307 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #86ef43; color: #bdbbf5; box-shadow: 0 3px 7px rgba(0,0,0,.2); }
+.legacy-card-307:hover .legacy-title-307 { text-decoration: underline; font-size: 19px; }
+.legacy-card-308 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #be68f4; color: #be5a2c; box-shadow: 0 4px 8px rgba(0,0,0,.3); }
+.legacy-card-308:hover .legacy-title-308 { text-decoration: underline; font-size: 20px; }
+.legacy-card-309 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #f5e2a5; color: #bef863; box-shadow: 0 5px 9px rgba(0,0,0,.4); }
+.legacy-card-309:hover .legacy-title-309 { text-decoration: underline; font-size: 21px; }
+.legacy-card-310 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #2d5c56; color: #bf969a; box-shadow: 0 6px 10px rgba(0,0,0,.5); }
+.legacy-card-310:hover .legacy-title-310 { text-decoration: underline; font-size: 12px; }
+.legacy-card-311 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #64d607; color: #c034d1; box-shadow: 0 7px 11px rgba(0,0,0,.6); }
+.legacy-card-311:hover .legacy-title-311 { text-decoration: underline; font-size: 13px; }
+.legacy-card-312 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #9c4fb8; color: #c0d308; box-shadow: 0 0px 12px rgba(0,0,0,.7); }
+.legacy-card-312:hover .legacy-title-312 { text-decoration: underline; font-size: 14px; }
+.legacy-card-313 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #d3c969; color: #c1713f; box-shadow: 0 1px 13px rgba(0,0,0,.8); }
+.legacy-card-313:hover .legacy-title-313 { text-decoration: underline; font-size: 15px; }
+.legacy-card-314 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #0b431a; color: #c20f76; box-shadow: 0 2px 14px rgba(0,0,0,.9); }
+.legacy-card-314:hover .legacy-title-314 { text-decoration: underline; font-size: 16px; }
+.legacy-card-315 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #42bccb; color: #c2adad; box-shadow: 0 3px 15px rgba(0,0,0,.1); }
+.legacy-card-315:hover .legacy-title-315 { text-decoration: underline; font-size: 17px; }
+.legacy-card-316 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #7a367c; color: #c34be4; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
+.legacy-card-316:hover .legacy-title-316 { text-decoration: underline; font-size: 18px; }
+.legacy-card-317 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #b1b02d; color: #c3ea1b; box-shadow: 0 5px 17px rgba(0,0,0,.3); }
+.legacy-card-317:hover .legacy-title-317 { text-decoration: underline; font-size: 19px; }
+.legacy-card-318 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #e929de; color: #c48852; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+.legacy-card-318:hover .legacy-title-318 { text-decoration: underline; font-size: 20px; }
+.legacy-card-319 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #20a38f; color: #c52689; box-shadow: 0 7px 19px rgba(0,0,0,.5); }
+.legacy-card-319:hover .legacy-title-319 { text-decoration: underline; font-size: 21px; }
+.legacy-card-320 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #581d40; color: #c5c4c0; box-shadow: 0 0px 0px rgba(0,0,0,.6); }
+.legacy-card-320:hover .legacy-title-320 { text-decoration: underline; font-size: 12px; }
+.legacy-card-321 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #8f96f1; color: #c662f7; box-shadow: 0 1px 1px rgba(0,0,0,.7); }
+.legacy-card-321:hover .legacy-title-321 { text-decoration: underline; font-size: 13px; }
+.legacy-card-322 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #c710a2; color: #c7012e; box-shadow: 0 2px 2px rgba(0,0,0,.8); }
+.legacy-card-322:hover .legacy-title-322 { text-decoration: underline; font-size: 14px; }
+.legacy-card-323 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #fe8a53; color: #c79f65; box-shadow: 0 3px 3px rgba(0,0,0,.9); }
+.legacy-card-323:hover .legacy-title-323 { text-decoration: underline; font-size: 15px; }
+.legacy-card-324 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #360404; color: #c83d9c; box-shadow: 0 4px 4px rgba(0,0,0,.1); }
+.legacy-card-324:hover .legacy-title-324 { text-decoration: underline; font-size: 16px; }
+.legacy-card-325 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #6d7db5; color: #c8dbd3; box-shadow: 0 5px 5px rgba(0,0,0,.2); }
+.legacy-card-325:hover .legacy-title-325 { text-decoration: underline; font-size: 17px; }
+.legacy-card-326 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #a4f766; color: #c97a0a; box-shadow: 0 6px 6px rgba(0,0,0,.3); }
+.legacy-card-326:hover .legacy-title-326 { text-decoration: underline; font-size: 18px; }
+.legacy-card-327 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #dc7117; color: #ca1841; box-shadow: 0 7px 7px rgba(0,0,0,.4); }
+.legacy-card-327:hover .legacy-title-327 { text-decoration: underline; font-size: 19px; }
+.legacy-card-328 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #13eac8; color: #cab678; box-shadow: 0 0px 8px rgba(0,0,0,.5); }
+.legacy-card-328:hover .legacy-title-328 { text-decoration: underline; font-size: 20px; }
+.legacy-card-329 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #4b6479; color: #cb54af; box-shadow: 0 1px 9px rgba(0,0,0,.6); }
+.legacy-card-329:hover .legacy-title-329 { text-decoration: underline; font-size: 21px; }
+.legacy-card-330 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #82de2a; color: #cbf2e6; box-shadow: 0 2px 10px rgba(0,0,0,.7); }
+.legacy-card-330:hover .legacy-title-330 { text-decoration: underline; font-size: 12px; }
+.legacy-card-331 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #ba57db; color: #cc911d; box-shadow: 0 3px 11px rgba(0,0,0,.8); }
+.legacy-card-331:hover .legacy-title-331 { text-decoration: underline; font-size: 13px; }
+.legacy-card-332 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #f1d18c; color: #cd2f54; box-shadow: 0 4px 12px rgba(0,0,0,.9); }
+.legacy-card-332:hover .legacy-title-332 { text-decoration: underline; font-size: 14px; }
+.legacy-card-333 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #294b3d; color: #cdcd8b; box-shadow: 0 5px 13px rgba(0,0,0,.1); }
+.legacy-card-333:hover .legacy-title-333 { text-decoration: underline; font-size: 15px; }
+.legacy-card-334 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #60c4ee; color: #ce6bc2; box-shadow: 0 6px 14px rgba(0,0,0,.2); }
+.legacy-card-334:hover .legacy-title-334 { text-decoration: underline; font-size: 16px; }
+.legacy-card-335 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #983e9f; color: #cf09f9; box-shadow: 0 7px 15px rgba(0,0,0,.3); }
+.legacy-card-335:hover .legacy-title-335 { text-decoration: underline; font-size: 17px; }
+.legacy-card-336 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #cfb850; color: #cfa830; box-shadow: 0 0px 16px rgba(0,0,0,.4); }
+.legacy-card-336:hover .legacy-title-336 { text-decoration: underline; font-size: 18px; }
+.legacy-card-337 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #073201; color: #d04667; box-shadow: 0 1px 17px rgba(0,0,0,.5); }
+.legacy-card-337:hover .legacy-title-337 { text-decoration: underline; font-size: 19px; }
+.legacy-card-338 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #3eabb2; color: #d0e49e; box-shadow: 0 2px 18px rgba(0,0,0,.6); }
+.legacy-card-338:hover .legacy-title-338 { text-decoration: underline; font-size: 20px; }
+.legacy-card-339 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #762563; color: #d182d5; box-shadow: 0 3px 19px rgba(0,0,0,.7); }
+.legacy-card-339:hover .legacy-title-339 { text-decoration: underline; font-size: 21px; }
+.legacy-card-340 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #ad9f14; color: #d2210c; box-shadow: 0 4px 0px rgba(0,0,0,.8); }
+.legacy-card-340:hover .legacy-title-340 { text-decoration: underline; font-size: 12px; }
+.legacy-card-341 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #e518c5; color: #d2bf43; box-shadow: 0 5px 1px rgba(0,0,0,.9); }
+.legacy-card-341:hover .legacy-title-341 { text-decoration: underline; font-size: 13px; }
+.legacy-card-342 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #1c9276; color: #d35d7a; box-shadow: 0 6px 2px rgba(0,0,0,.1); }
+.legacy-card-342:hover .legacy-title-342 { text-decoration: underline; font-size: 14px; }
+.legacy-card-343 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #540c27; color: #d3fbb1; box-shadow: 0 7px 3px rgba(0,0,0,.2); }
+.legacy-card-343:hover .legacy-title-343 { text-decoration: underline; font-size: 15px; }
+.legacy-card-344 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #8b85d8; color: #d499e8; box-shadow: 0 0px 4px rgba(0,0,0,.3); }
+.legacy-card-344:hover .legacy-title-344 { text-decoration: underline; font-size: 16px; }
+.legacy-card-345 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #c2ff89; color: #d5381f; box-shadow: 0 1px 5px rgba(0,0,0,.4); }
+.legacy-card-345:hover .legacy-title-345 { text-decoration: underline; font-size: 17px; }
+.legacy-card-346 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #fa793a; color: #d5d656; box-shadow: 0 2px 6px rgba(0,0,0,.5); }
+.legacy-card-346:hover .legacy-title-346 { text-decoration: underline; font-size: 18px; }
+.legacy-card-347 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #31f2eb; color: #d6748d; box-shadow: 0 3px 7px rgba(0,0,0,.6); }
+.legacy-card-347:hover .legacy-title-347 { text-decoration: underline; font-size: 19px; }
+.legacy-card-348 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #696c9c; color: #d712c4; box-shadow: 0 4px 8px rgba(0,0,0,.7); }
+.legacy-card-348:hover .legacy-title-348 { text-decoration: underline; font-size: 20px; }
+.legacy-card-349 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #a0e64d; color: #d7b0fb; box-shadow: 0 5px 9px rgba(0,0,0,.8); }
+.legacy-card-349:hover .legacy-title-349 { text-decoration: underline; font-size: 21px; }
+.legacy-card-350 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #d85ffe; color: #d84f32; box-shadow: 0 6px 10px rgba(0,0,0,.9); }
+.legacy-card-350:hover .legacy-title-350 { text-decoration: underline; font-size: 12px; }
+.legacy-card-351 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #0fd9af; color: #d8ed69; box-shadow: 0 7px 11px rgba(0,0,0,.1); }
+.legacy-card-351:hover .legacy-title-351 { text-decoration: underline; font-size: 13px; }
+.legacy-card-352 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #475360; color: #d98ba0; box-shadow: 0 0px 12px rgba(0,0,0,.2); }
+.legacy-card-352:hover .legacy-title-352 { text-decoration: underline; font-size: 14px; }
+.legacy-card-353 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #7ecd11; color: #da29d7; box-shadow: 0 1px 13px rgba(0,0,0,.3); }
+.legacy-card-353:hover .legacy-title-353 { text-decoration: underline; font-size: 15px; }
+.legacy-card-354 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #b646c2; color: #dac80e; box-shadow: 0 2px 14px rgba(0,0,0,.4); }
+.legacy-card-354:hover .legacy-title-354 { text-decoration: underline; font-size: 16px; }
+.legacy-card-355 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #edc073; color: #db6645; box-shadow: 0 3px 15px rgba(0,0,0,.5); }
+.legacy-card-355:hover .legacy-title-355 { text-decoration: underline; font-size: 17px; }
+.legacy-card-356 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #253a24; color: #dc047c; box-shadow: 0 4px 16px rgba(0,0,0,.6); }
+.legacy-card-356:hover .legacy-title-356 { text-decoration: underline; font-size: 18px; }
+.legacy-card-357 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #5cb3d5; color: #dca2b3; box-shadow: 0 5px 17px rgba(0,0,0,.7); }
+.legacy-card-357:hover .legacy-title-357 { text-decoration: underline; font-size: 19px; }
+.legacy-card-358 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #942d86; color: #dd40ea; box-shadow: 0 6px 18px rgba(0,0,0,.8); }
+.legacy-card-358:hover .legacy-title-358 { text-decoration: underline; font-size: 20px; }
+.legacy-card-359 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #cba737; color: #dddf21; box-shadow: 0 7px 19px rgba(0,0,0,.9); }
+.legacy-card-359:hover .legacy-title-359 { text-decoration: underline; font-size: 21px; }
+.legacy-card-360 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #0320e8; color: #de7d58; box-shadow: 0 0px 0px rgba(0,0,0,.1); }
+.legacy-card-360:hover .legacy-title-360 { text-decoration: underline; font-size: 12px; }
+.legacy-card-361 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #3a9a99; color: #df1b8f; box-shadow: 0 1px 1px rgba(0,0,0,.2); }
+.legacy-card-361:hover .legacy-title-361 { text-decoration: underline; font-size: 13px; }
+.legacy-card-362 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #72144a; color: #dfb9c6; box-shadow: 0 2px 2px rgba(0,0,0,.3); }
+.legacy-card-362:hover .legacy-title-362 { text-decoration: underline; font-size: 14px; }
+.legacy-card-363 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #a98dfb; color: #e057fd; box-shadow: 0 3px 3px rgba(0,0,0,.4); }
+.legacy-card-363:hover .legacy-title-363 { text-decoration: underline; font-size: 15px; }
+.legacy-card-364 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #e107ac; color: #e0f634; box-shadow: 0 4px 4px rgba(0,0,0,.5); }
+.legacy-card-364:hover .legacy-title-364 { text-decoration: underline; font-size: 16px; }
+.legacy-card-365 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #18815d; color: #e1946b; box-shadow: 0 5px 5px rgba(0,0,0,.6); }
+.legacy-card-365:hover .legacy-title-365 { text-decoration: underline; font-size: 17px; }
+.legacy-card-366 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #4ffb0e; color: #e232a2; box-shadow: 0 6px 6px rgba(0,0,0,.7); }
+.legacy-card-366:hover .legacy-title-366 { text-decoration: underline; font-size: 18px; }
+.legacy-card-367 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #8774bf; color: #e2d0d9; box-shadow: 0 7px 7px rgba(0,0,0,.8); }
+.legacy-card-367:hover .legacy-title-367 { text-decoration: underline; font-size: 19px; }
+.legacy-card-368 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #beee70; color: #e36f10; box-shadow: 0 0px 8px rgba(0,0,0,.9); }
+.legacy-card-368:hover .legacy-title-368 { text-decoration: underline; font-size: 20px; }
+.legacy-card-369 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #f66821; color: #e40d47; box-shadow: 0 1px 9px rgba(0,0,0,.1); }
+.legacy-card-369:hover .legacy-title-369 { text-decoration: underline; font-size: 21px; }
+.legacy-card-370 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #2de1d2; color: #e4ab7e; box-shadow: 0 2px 10px rgba(0,0,0,.2); }
+.legacy-card-370:hover .legacy-title-370 { text-decoration: underline; font-size: 12px; }
+.legacy-card-371 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #655b83; color: #e549b5; box-shadow: 0 3px 11px rgba(0,0,0,.3); }
+.legacy-card-371:hover .legacy-title-371 { text-decoration: underline; font-size: 13px; }
+.legacy-card-372 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #9cd534; color: #e5e7ec; box-shadow: 0 4px 12px rgba(0,0,0,.4); }
+.legacy-card-372:hover .legacy-title-372 { text-decoration: underline; font-size: 14px; }
+.legacy-card-373 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #d44ee5; color: #e68623; box-shadow: 0 5px 13px rgba(0,0,0,.5); }
+.legacy-card-373:hover .legacy-title-373 { text-decoration: underline; font-size: 15px; }
+.legacy-card-374 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #0bc896; color: #e7245a; box-shadow: 0 6px 14px rgba(0,0,0,.6); }
+.legacy-card-374:hover .legacy-title-374 { text-decoration: underline; font-size: 16px; }
+.legacy-card-375 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #434247; color: #e7c291; box-shadow: 0 7px 15px rgba(0,0,0,.7); }
+.legacy-card-375:hover .legacy-title-375 { text-decoration: underline; font-size: 17px; }
+.legacy-card-376 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #7abbf8; color: #e860c8; box-shadow: 0 0px 16px rgba(0,0,0,.8); }
+.legacy-card-376:hover .legacy-title-376 { text-decoration: underline; font-size: 18px; }
+.legacy-card-377 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #b235a9; color: #e8feff; box-shadow: 0 1px 17px rgba(0,0,0,.9); }
+.legacy-card-377:hover .legacy-title-377 { text-decoration: underline; font-size: 19px; }
+.legacy-card-378 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #e9af5a; color: #e99d36; box-shadow: 0 2px 18px rgba(0,0,0,.1); }
+.legacy-card-378:hover .legacy-title-378 { text-decoration: underline; font-size: 20px; }
+.legacy-card-379 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #21290b; color: #ea3b6d; box-shadow: 0 3px 19px rgba(0,0,0,.2); }
+.legacy-card-379:hover .legacy-title-379 { text-decoration: underline; font-size: 21px; }
+.legacy-card-380 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #58a2bc; color: #ead9a4; box-shadow: 0 4px 0px rgba(0,0,0,.3); }
+.legacy-card-380:hover .legacy-title-380 { text-decoration: underline; font-size: 12px; }
+.legacy-card-381 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #901c6d; color: #eb77db; box-shadow: 0 5px 1px rgba(0,0,0,.4); }
+.legacy-card-381:hover .legacy-title-381 { text-decoration: underline; font-size: 13px; }
+.legacy-card-382 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #c7961e; color: #ec1612; box-shadow: 0 6px 2px rgba(0,0,0,.5); }
+.legacy-card-382:hover .legacy-title-382 { text-decoration: underline; font-size: 14px; }
+.legacy-card-383 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #ff0fcf; color: #ecb449; box-shadow: 0 7px 3px rgba(0,0,0,.6); }
+.legacy-card-383:hover .legacy-title-383 { text-decoration: underline; font-size: 15px; }
+.legacy-card-384 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #368980; color: #ed5280; box-shadow: 0 0px 4px rgba(0,0,0,.7); }
+.legacy-card-384:hover .legacy-title-384 { text-decoration: underline; font-size: 16px; }
+.legacy-card-385 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #6e0331; color: #edf0b7; box-shadow: 0 1px 5px rgba(0,0,0,.8); }
+.legacy-card-385:hover .legacy-title-385 { text-decoration: underline; font-size: 17px; }
+.legacy-card-386 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #a57ce2; color: #ee8eee; box-shadow: 0 2px 6px rgba(0,0,0,.9); }
+.legacy-card-386:hover .legacy-title-386 { text-decoration: underline; font-size: 18px; }
+.legacy-card-387 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #dcf693; color: #ef2d25; box-shadow: 0 3px 7px rgba(0,0,0,.1); }
+.legacy-card-387:hover .legacy-title-387 { text-decoration: underline; font-size: 19px; }
+.legacy-card-388 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #147044; color: #efcb5c; box-shadow: 0 4px 8px rgba(0,0,0,.2); }
+.legacy-card-388:hover .legacy-title-388 { text-decoration: underline; font-size: 20px; }
+.legacy-card-389 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #4be9f5; color: #f06993; box-shadow: 0 5px 9px rgba(0,0,0,.3); }
+.legacy-card-389:hover .legacy-title-389 { text-decoration: underline; font-size: 21px; }
+.legacy-card-390 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #8363a6; color: #f107ca; box-shadow: 0 6px 10px rgba(0,0,0,.4); }
+.legacy-card-390:hover .legacy-title-390 { text-decoration: underline; font-size: 12px; }
+.legacy-card-391 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #badd57; color: #f1a601; box-shadow: 0 7px 11px rgba(0,0,0,.5); }
+.legacy-card-391:hover .legacy-title-391 { text-decoration: underline; font-size: 13px; }
+.legacy-card-392 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #f25708; color: #f24438; box-shadow: 0 0px 12px rgba(0,0,0,.6); }
+.legacy-card-392:hover .legacy-title-392 { text-decoration: underline; font-size: 14px; }
+.legacy-card-393 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #29d0b9; color: #f2e26f; box-shadow: 0 1px 13px rgba(0,0,0,.7); }
+.legacy-card-393:hover .legacy-title-393 { text-decoration: underline; font-size: 15px; }
+.legacy-card-394 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #614a6a; color: #f380a6; box-shadow: 0 2px 14px rgba(0,0,0,.8); }
+.legacy-card-394:hover .legacy-title-394 { text-decoration: underline; font-size: 16px; }
+.legacy-card-395 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #98c41b; color: #f41edd; box-shadow: 0 3px 15px rgba(0,0,0,.9); }
+.legacy-card-395:hover .legacy-title-395 { text-decoration: underline; font-size: 17px; }
+.legacy-card-396 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #d03dcc; color: #f4bd14; box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+.legacy-card-396:hover .legacy-title-396 { text-decoration: underline; font-size: 18px; }
+.legacy-card-397 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #07b77d; color: #f55b4b; box-shadow: 0 5px 17px rgba(0,0,0,.2); }
+.legacy-card-397:hover .legacy-title-397 { text-decoration: underline; font-size: 19px; }
+.legacy-card-398 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #3f312e; color: #f5f982; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.legacy-card-398:hover .legacy-title-398 { text-decoration: underline; font-size: 20px; }
+.legacy-card-399 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #76aadf; color: #f697b9; box-shadow: 0 7px 19px rgba(0,0,0,.4); }
+.legacy-card-399:hover .legacy-title-399 { text-decoration: underline; font-size: 21px; }
+.legacy-card-400 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #ae2490; color: #f735f0; box-shadow: 0 0px 0px rgba(0,0,0,.5); }
+.legacy-card-400:hover .legacy-title-400 { text-decoration: underline; font-size: 12px; }
+.legacy-card-401 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #e59e41; color: #f7d427; box-shadow: 0 1px 1px rgba(0,0,0,.6); }
+.legacy-card-401:hover .legacy-title-401 { text-decoration: underline; font-size: 13px; }
+.legacy-card-402 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #1d17f2; color: #f8725e; box-shadow: 0 2px 2px rgba(0,0,0,.7); }
+.legacy-card-402:hover .legacy-title-402 { text-decoration: underline; font-size: 14px; }
+.legacy-card-403 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #5491a3; color: #f91095; box-shadow: 0 3px 3px rgba(0,0,0,.8); }
+.legacy-card-403:hover .legacy-title-403 { text-decoration: underline; font-size: 15px; }
+.legacy-card-404 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #8c0b54; color: #f9aecc; box-shadow: 0 4px 4px rgba(0,0,0,.9); }
+.legacy-card-404:hover .legacy-title-404 { text-decoration: underline; font-size: 16px; }
+.legacy-card-405 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #c38505; color: #fa4d03; box-shadow: 0 5px 5px rgba(0,0,0,.1); }
+.legacy-card-405:hover .legacy-title-405 { text-decoration: underline; font-size: 17px; }
+.legacy-card-406 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #fafeb6; color: #faeb3a; box-shadow: 0 6px 6px rgba(0,0,0,.2); }
+.legacy-card-406:hover .legacy-title-406 { text-decoration: underline; font-size: 18px; }
+.legacy-card-407 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #327867; color: #fb8971; box-shadow: 0 7px 7px rgba(0,0,0,.3); }
+.legacy-card-407:hover .legacy-title-407 { text-decoration: underline; font-size: 19px; }
+.legacy-card-408 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #69f218; color: #fc27a8; box-shadow: 0 0px 8px rgba(0,0,0,.4); }
+.legacy-card-408:hover .legacy-title-408 { text-decoration: underline; font-size: 20px; }
+.legacy-card-409 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #a16bc9; color: #fcc5df; box-shadow: 0 1px 9px rgba(0,0,0,.5); }
+.legacy-card-409:hover .legacy-title-409 { text-decoration: underline; font-size: 21px; }
+.legacy-card-410 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #d8e57a; color: #fd6416; box-shadow: 0 2px 10px rgba(0,0,0,.6); }
+.legacy-card-410:hover .legacy-title-410 { text-decoration: underline; font-size: 12px; }
+.legacy-card-411 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #105f2b; color: #fe024d; box-shadow: 0 3px 11px rgba(0,0,0,.7); }
+.legacy-card-411:hover .legacy-title-411 { text-decoration: underline; font-size: 13px; }
+.legacy-card-412 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #47d8dc; color: #fea084; box-shadow: 0 4px 12px rgba(0,0,0,.8); }
+.legacy-card-412:hover .legacy-title-412 { text-decoration: underline; font-size: 14px; }
+.legacy-card-413 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #7f528d; color: #ff3ebb; box-shadow: 0 5px 13px rgba(0,0,0,.9); }
+.legacy-card-413:hover .legacy-title-413 { text-decoration: underline; font-size: 15px; }
+.legacy-card-414 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #b6cc3e; color: #ffdcf2; box-shadow: 0 6px 14px rgba(0,0,0,.1); }
+.legacy-card-414:hover .legacy-title-414 { text-decoration: underline; font-size: 16px; }
+.legacy-card-415 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #ee45ef; color: #007b29; box-shadow: 0 7px 15px rgba(0,0,0,.2); }
+.legacy-card-415:hover .legacy-title-415 { text-decoration: underline; font-size: 17px; }
+.legacy-card-416 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #25bfa0; color: #011960; box-shadow: 0 0px 16px rgba(0,0,0,.3); }
+.legacy-card-416:hover .legacy-title-416 { text-decoration: underline; font-size: 18px; }
+.legacy-card-417 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #5d3951; color: #01b797; box-shadow: 0 1px 17px rgba(0,0,0,.4); }
+.legacy-card-417:hover .legacy-title-417 { text-decoration: underline; font-size: 19px; }
+.legacy-card-418 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #94b302; color: #0255ce; box-shadow: 0 2px 18px rgba(0,0,0,.5); }
+.legacy-card-418:hover .legacy-title-418 { text-decoration: underline; font-size: 20px; }
+.legacy-card-419 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #cc2cb3; color: #02f405; box-shadow: 0 3px 19px rgba(0,0,0,.6); }
+.legacy-card-419:hover .legacy-title-419 { text-decoration: underline; font-size: 21px; }
+.legacy-card-420 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #03a664; color: #03923c; box-shadow: 0 4px 0px rgba(0,0,0,.7); }
+.legacy-card-420:hover .legacy-title-420 { text-decoration: underline; font-size: 12px; }
+.legacy-card-421 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #3b2015; color: #043073; box-shadow: 0 5px 1px rgba(0,0,0,.8); }
+.legacy-card-421:hover .legacy-title-421 { text-decoration: underline; font-size: 13px; }
+.legacy-card-422 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #7299c6; color: #04ceaa; box-shadow: 0 6px 2px rgba(0,0,0,.9); }
+.legacy-card-422:hover .legacy-title-422 { text-decoration: underline; font-size: 14px; }
+.legacy-card-423 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #aa1377; color: #056ce1; box-shadow: 0 7px 3px rgba(0,0,0,.1); }
+.legacy-card-423:hover .legacy-title-423 { text-decoration: underline; font-size: 15px; }
+.legacy-card-424 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #e18d28; color: #060b18; box-shadow: 0 0px 4px rgba(0,0,0,.2); }
+.legacy-card-424:hover .legacy-title-424 { text-decoration: underline; font-size: 16px; }
+.legacy-card-425 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #1906d9; color: #06a94f; box-shadow: 0 1px 5px rgba(0,0,0,.3); }
+.legacy-card-425:hover .legacy-title-425 { text-decoration: underline; font-size: 17px; }
+.legacy-card-426 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #50808a; color: #074786; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.legacy-card-426:hover .legacy-title-426 { text-decoration: underline; font-size: 18px; }
+.legacy-card-427 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #87fa3b; color: #07e5bd; box-shadow: 0 3px 7px rgba(0,0,0,.5); }
+.legacy-card-427:hover .legacy-title-427 { text-decoration: underline; font-size: 19px; }
+.legacy-card-428 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #bf73ec; color: #0883f4; box-shadow: 0 4px 8px rgba(0,0,0,.6); }
+.legacy-card-428:hover .legacy-title-428 { text-decoration: underline; font-size: 20px; }
+.legacy-card-429 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #f6ed9d; color: #09222b; box-shadow: 0 5px 9px rgba(0,0,0,.7); }
+.legacy-card-429:hover .legacy-title-429 { text-decoration: underline; font-size: 21px; }
+.legacy-card-430 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #2e674e; color: #09c062; box-shadow: 0 6px 10px rgba(0,0,0,.8); }
+.legacy-card-430:hover .legacy-title-430 { text-decoration: underline; font-size: 12px; }
+.legacy-card-431 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #65e0ff; color: #0a5e99; box-shadow: 0 7px 11px rgba(0,0,0,.9); }
+.legacy-card-431:hover .legacy-title-431 { text-decoration: underline; font-size: 13px; }
+.legacy-card-432 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #9d5ab0; color: #0afcd0; box-shadow: 0 0px 12px rgba(0,0,0,.1); }
+.legacy-card-432:hover .legacy-title-432 { text-decoration: underline; font-size: 14px; }
+.legacy-card-433 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #d4d461; color: #0b9b07; box-shadow: 0 1px 13px rgba(0,0,0,.2); }
+.legacy-card-433:hover .legacy-title-433 { text-decoration: underline; font-size: 15px; }
+.legacy-card-434 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #0c4e12; color: #0c393e; box-shadow: 0 2px 14px rgba(0,0,0,.3); }
+.legacy-card-434:hover .legacy-title-434 { text-decoration: underline; font-size: 16px; }
+.legacy-card-435 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #43c7c3; color: #0cd775; box-shadow: 0 3px 15px rgba(0,0,0,.4); }
+.legacy-card-435:hover .legacy-title-435 { text-decoration: underline; font-size: 17px; }
+.legacy-card-436 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #7b4174; color: #0d75ac; box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+.legacy-card-436:hover .legacy-title-436 { text-decoration: underline; font-size: 18px; }
+.legacy-card-437 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #b2bb25; color: #0e13e3; box-shadow: 0 5px 17px rgba(0,0,0,.6); }
+.legacy-card-437:hover .legacy-title-437 { text-decoration: underline; font-size: 19px; }
+.legacy-card-438 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #ea34d6; color: #0eb21a; box-shadow: 0 6px 18px rgba(0,0,0,.7); }
+.legacy-card-438:hover .legacy-title-438 { text-decoration: underline; font-size: 20px; }
+.legacy-card-439 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #21ae87; color: #0f5051; box-shadow: 0 7px 19px rgba(0,0,0,.8); }
+.legacy-card-439:hover .legacy-title-439 { text-decoration: underline; font-size: 21px; }
+.legacy-card-440 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #592838; color: #0fee88; box-shadow: 0 0px 0px rgba(0,0,0,.9); }
+.legacy-card-440:hover .legacy-title-440 { text-decoration: underline; font-size: 12px; }
+.legacy-card-441 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #90a1e9; color: #108cbf; box-shadow: 0 1px 1px rgba(0,0,0,.1); }
+.legacy-card-441:hover .legacy-title-441 { text-decoration: underline; font-size: 13px; }
+.legacy-card-442 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #c81b9a; color: #112af6; box-shadow: 0 2px 2px rgba(0,0,0,.2); }
+.legacy-card-442:hover .legacy-title-442 { text-decoration: underline; font-size: 14px; }
+.legacy-card-443 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #ff954b; color: #11c92d; box-shadow: 0 3px 3px rgba(0,0,0,.3); }
+.legacy-card-443:hover .legacy-title-443 { text-decoration: underline; font-size: 15px; }
+.legacy-card-444 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #370efc; color: #126764; box-shadow: 0 4px 4px rgba(0,0,0,.4); }
+.legacy-card-444:hover .legacy-title-444 { text-decoration: underline; font-size: 16px; }
+.legacy-card-445 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #6e88ad; color: #13059b; box-shadow: 0 5px 5px rgba(0,0,0,.5); }
+.legacy-card-445:hover .legacy-title-445 { text-decoration: underline; font-size: 17px; }
+.legacy-card-446 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #a6025e; color: #13a3d2; box-shadow: 0 6px 6px rgba(0,0,0,.6); }
+.legacy-card-446:hover .legacy-title-446 { text-decoration: underline; font-size: 18px; }
+.legacy-card-447 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #dd7c0f; color: #144209; box-shadow: 0 7px 7px rgba(0,0,0,.7); }
+.legacy-card-447:hover .legacy-title-447 { text-decoration: underline; font-size: 19px; }
+.legacy-card-448 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #14f5c0; color: #14e040; box-shadow: 0 0px 8px rgba(0,0,0,.8); }
+.legacy-card-448:hover .legacy-title-448 { text-decoration: underline; font-size: 20px; }
+.legacy-card-449 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #4c6f71; color: #157e77; box-shadow: 0 1px 9px rgba(0,0,0,.9); }
+.legacy-card-449:hover .legacy-title-449 { text-decoration: underline; font-size: 21px; }
+.legacy-card-450 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #83e922; color: #161cae; box-shadow: 0 2px 10px rgba(0,0,0,.1); }
+.legacy-card-450:hover .legacy-title-450 { text-decoration: underline; font-size: 12px; }
+.legacy-card-451 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #bb62d3; color: #16bae5; box-shadow: 0 3px 11px rgba(0,0,0,.2); }
+.legacy-card-451:hover .legacy-title-451 { text-decoration: underline; font-size: 13px; }
+.legacy-card-452 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #f2dc84; color: #17591c; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
+.legacy-card-452:hover .legacy-title-452 { text-decoration: underline; font-size: 14px; }
+.legacy-card-453 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #2a5635; color: #17f753; box-shadow: 0 5px 13px rgba(0,0,0,.4); }
+.legacy-card-453:hover .legacy-title-453 { text-decoration: underline; font-size: 15px; }
+.legacy-card-454 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #61cfe6; color: #18958a; box-shadow: 0 6px 14px rgba(0,0,0,.5); }
+.legacy-card-454:hover .legacy-title-454 { text-decoration: underline; font-size: 16px; }
+.legacy-card-455 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #994997; color: #1933c1; box-shadow: 0 7px 15px rgba(0,0,0,.6); }
+.legacy-card-455:hover .legacy-title-455 { text-decoration: underline; font-size: 17px; }
+.legacy-card-456 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #d0c348; color: #19d1f8; box-shadow: 0 0px 16px rgba(0,0,0,.7); }
+.legacy-card-456:hover .legacy-title-456 { text-decoration: underline; font-size: 18px; }
+.legacy-card-457 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #083cf9; color: #1a702f; box-shadow: 0 1px 17px rgba(0,0,0,.8); }
+.legacy-card-457:hover .legacy-title-457 { text-decoration: underline; font-size: 19px; }
+.legacy-card-458 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #3fb6aa; color: #1b0e66; box-shadow: 0 2px 18px rgba(0,0,0,.9); }
+.legacy-card-458:hover .legacy-title-458 { text-decoration: underline; font-size: 20px; }
+.legacy-card-459 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #77305b; color: #1bac9d; box-shadow: 0 3px 19px rgba(0,0,0,.1); }
+.legacy-card-459:hover .legacy-title-459 { text-decoration: underline; font-size: 21px; }
+.legacy-card-460 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #aeaa0c; color: #1c4ad4; box-shadow: 0 4px 0px rgba(0,0,0,.2); }
+.legacy-card-460:hover .legacy-title-460 { text-decoration: underline; font-size: 12px; }
+.legacy-card-461 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #e623bd; color: #1ce90b; box-shadow: 0 5px 1px rgba(0,0,0,.3); }
+.legacy-card-461:hover .legacy-title-461 { text-decoration: underline; font-size: 13px; }
+.legacy-card-462 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #1d9d6e; color: #1d8742; box-shadow: 0 6px 2px rgba(0,0,0,.4); }
+.legacy-card-462:hover .legacy-title-462 { text-decoration: underline; font-size: 14px; }
+.legacy-card-463 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #55171f; color: #1e2579; box-shadow: 0 7px 3px rgba(0,0,0,.5); }
+.legacy-card-463:hover .legacy-title-463 { text-decoration: underline; font-size: 15px; }
+.legacy-card-464 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #8c90d0; color: #1ec3b0; box-shadow: 0 0px 4px rgba(0,0,0,.6); }
+.legacy-card-464:hover .legacy-title-464 { text-decoration: underline; font-size: 16px; }
+.legacy-card-465 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #c40a81; color: #1f61e7; box-shadow: 0 1px 5px rgba(0,0,0,.7); }
+.legacy-card-465:hover .legacy-title-465 { text-decoration: underline; font-size: 17px; }
+.legacy-card-466 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #fb8432; color: #20001e; box-shadow: 0 2px 6px rgba(0,0,0,.8); }
+.legacy-card-466:hover .legacy-title-466 { text-decoration: underline; font-size: 18px; }
+.legacy-card-467 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #32fde3; color: #209e55; box-shadow: 0 3px 7px rgba(0,0,0,.9); }
+.legacy-card-467:hover .legacy-title-467 { text-decoration: underline; font-size: 19px; }
+.legacy-card-468 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #6a7794; color: #213c8c; box-shadow: 0 4px 8px rgba(0,0,0,.1); }
+.legacy-card-468:hover .legacy-title-468 { text-decoration: underline; font-size: 20px; }
+.legacy-card-469 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #a1f145; color: #21dac3; box-shadow: 0 5px 9px rgba(0,0,0,.2); }
+.legacy-card-469:hover .legacy-title-469 { text-decoration: underline; font-size: 21px; }
+.legacy-card-470 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #d96af6; color: #2278fa; box-shadow: 0 6px 10px rgba(0,0,0,.3); }
+.legacy-card-470:hover .legacy-title-470 { text-decoration: underline; font-size: 12px; }
+.legacy-card-471 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #10e4a7; color: #231731; box-shadow: 0 7px 11px rgba(0,0,0,.4); }
+.legacy-card-471:hover .legacy-title-471 { text-decoration: underline; font-size: 13px; }
+.legacy-card-472 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #485e58; color: #23b568; box-shadow: 0 0px 12px rgba(0,0,0,.5); }
+.legacy-card-472:hover .legacy-title-472 { text-decoration: underline; font-size: 14px; }
+.legacy-card-473 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #7fd809; color: #24539f; box-shadow: 0 1px 13px rgba(0,0,0,.6); }
+.legacy-card-473:hover .legacy-title-473 { text-decoration: underline; font-size: 15px; }
+.legacy-card-474 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #b751ba; color: #24f1d6; box-shadow: 0 2px 14px rgba(0,0,0,.7); }
+.legacy-card-474:hover .legacy-title-474 { text-decoration: underline; font-size: 16px; }
+.legacy-card-475 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #eecb6b; color: #25900d; box-shadow: 0 3px 15px rgba(0,0,0,.8); }
+.legacy-card-475:hover .legacy-title-475 { text-decoration: underline; font-size: 17px; }
+.legacy-card-476 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #26451c; color: #262e44; box-shadow: 0 4px 16px rgba(0,0,0,.9); }
+.legacy-card-476:hover .legacy-title-476 { text-decoration: underline; font-size: 18px; }
+.legacy-card-477 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #5dbecd; color: #26cc7b; box-shadow: 0 5px 17px rgba(0,0,0,.1); }
+.legacy-card-477:hover .legacy-title-477 { text-decoration: underline; font-size: 19px; }
+.legacy-card-478 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #95387e; color: #276ab2; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+.legacy-card-478:hover .legacy-title-478 { text-decoration: underline; font-size: 20px; }
+.legacy-card-479 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #ccb22f; color: #2808e9; box-shadow: 0 7px 19px rgba(0,0,0,.3); }
+.legacy-card-479:hover .legacy-title-479 { text-decoration: underline; font-size: 21px; }
+.legacy-card-480 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #042be0; color: #28a720; box-shadow: 0 0px 0px rgba(0,0,0,.4); }
+.legacy-card-480:hover .legacy-title-480 { text-decoration: underline; font-size: 12px; }
+.legacy-card-481 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #3ba591; color: #294557; box-shadow: 0 1px 1px rgba(0,0,0,.5); }
+.legacy-card-481:hover .legacy-title-481 { text-decoration: underline; font-size: 13px; }
+.legacy-card-482 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #731f42; color: #29e38e; box-shadow: 0 2px 2px rgba(0,0,0,.6); }
+.legacy-card-482:hover .legacy-title-482 { text-decoration: underline; font-size: 14px; }
+.legacy-card-483 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #aa98f3; color: #2a81c5; box-shadow: 0 3px 3px rgba(0,0,0,.7); }
+.legacy-card-483:hover .legacy-title-483 { text-decoration: underline; font-size: 15px; }
+.legacy-card-484 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #e212a4; color: #2b1ffc; box-shadow: 0 4px 4px rgba(0,0,0,.8); }
+.legacy-card-484:hover .legacy-title-484 { text-decoration: underline; font-size: 16px; }
+.legacy-card-485 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #198c55; color: #2bbe33; box-shadow: 0 5px 5px rgba(0,0,0,.9); }
+.legacy-card-485:hover .legacy-title-485 { text-decoration: underline; font-size: 17px; }
+.legacy-card-486 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #510606; color: #2c5c6a; box-shadow: 0 6px 6px rgba(0,0,0,.1); }
+.legacy-card-486:hover .legacy-title-486 { text-decoration: underline; font-size: 18px; }
+.legacy-card-487 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #887fb7; color: #2cfaa1; box-shadow: 0 7px 7px rgba(0,0,0,.2); }
+.legacy-card-487:hover .legacy-title-487 { text-decoration: underline; font-size: 19px; }
+.legacy-card-488 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #bff968; color: #2d98d8; box-shadow: 0 0px 8px rgba(0,0,0,.3); }
+.legacy-card-488:hover .legacy-title-488 { text-decoration: underline; font-size: 20px; }
+.legacy-card-489 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #f77319; color: #2e370f; box-shadow: 0 1px 9px rgba(0,0,0,.4); }
+.legacy-card-489:hover .legacy-title-489 { text-decoration: underline; font-size: 21px; }
+.legacy-card-490 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #2eecca; color: #2ed546; box-shadow: 0 2px 10px rgba(0,0,0,.5); }
+.legacy-card-490:hover .legacy-title-490 { text-decoration: underline; font-size: 12px; }
+.legacy-card-491 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #66667b; color: #2f737d; box-shadow: 0 3px 11px rgba(0,0,0,.6); }
+.legacy-card-491:hover .legacy-title-491 { text-decoration: underline; font-size: 13px; }
+.legacy-card-492 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #9de02c; color: #3011b4; box-shadow: 0 4px 12px rgba(0,0,0,.7); }
+.legacy-card-492:hover .legacy-title-492 { text-decoration: underline; font-size: 14px; }
+.legacy-card-493 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #d559dd; color: #30afeb; box-shadow: 0 5px 13px rgba(0,0,0,.8); }
+.legacy-card-493:hover .legacy-title-493 { text-decoration: underline; font-size: 15px; }
+.legacy-card-494 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #0cd38e; color: #314e22; box-shadow: 0 6px 14px rgba(0,0,0,.9); }
+.legacy-card-494:hover .legacy-title-494 { text-decoration: underline; font-size: 16px; }
+.legacy-card-495 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #444d3f; color: #31ec59; box-shadow: 0 7px 15px rgba(0,0,0,.1); }
+.legacy-card-495:hover .legacy-title-495 { text-decoration: underline; font-size: 17px; }
+.legacy-card-496 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #7bc6f0; color: #328a90; box-shadow: 0 0px 16px rgba(0,0,0,.2); }
+.legacy-card-496:hover .legacy-title-496 { text-decoration: underline; font-size: 18px; }
+.legacy-card-497 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #b340a1; color: #3328c7; box-shadow: 0 1px 17px rgba(0,0,0,.3); }
+.legacy-card-497:hover .legacy-title-497 { text-decoration: underline; font-size: 19px; }
+.legacy-card-498 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #eaba52; color: #33c6fe; box-shadow: 0 2px 18px rgba(0,0,0,.4); }
+.legacy-card-498:hover .legacy-title-498 { text-decoration: underline; font-size: 20px; }
+.legacy-card-499 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #223403; color: #346535; box-shadow: 0 3px 19px rgba(0,0,0,.5); }
+.legacy-card-499:hover .legacy-title-499 { text-decoration: underline; font-size: 21px; }
+.legacy-card-500 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #59adb4; color: #35036c; box-shadow: 0 4px 0px rgba(0,0,0,.6); }
+.legacy-card-500:hover .legacy-title-500 { text-decoration: underline; font-size: 12px; }
+.legacy-card-501 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #912765; color: #35a1a3; box-shadow: 0 5px 1px rgba(0,0,0,.7); }
+.legacy-card-501:hover .legacy-title-501 { text-decoration: underline; font-size: 13px; }
+.legacy-card-502 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #c8a116; color: #363fda; box-shadow: 0 6px 2px rgba(0,0,0,.8); }
+.legacy-card-502:hover .legacy-title-502 { text-decoration: underline; font-size: 14px; }
+.legacy-card-503 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #001ac7; color: #36de11; box-shadow: 0 7px 3px rgba(0,0,0,.9); }
+.legacy-card-503:hover .legacy-title-503 { text-decoration: underline; font-size: 15px; }
+.legacy-card-504 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #379478; color: #377c48; box-shadow: 0 0px 4px rgba(0,0,0,.1); }
+.legacy-card-504:hover .legacy-title-504 { text-decoration: underline; font-size: 16px; }
+.legacy-card-505 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #6f0e29; color: #381a7f; box-shadow: 0 1px 5px rgba(0,0,0,.2); }
+.legacy-card-505:hover .legacy-title-505 { text-decoration: underline; font-size: 17px; }
+.legacy-card-506 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #a687da; color: #38b8b6; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.legacy-card-506:hover .legacy-title-506 { text-decoration: underline; font-size: 18px; }
+.legacy-card-507 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #de018b; color: #3956ed; box-shadow: 0 3px 7px rgba(0,0,0,.4); }
+.legacy-card-507:hover .legacy-title-507 { text-decoration: underline; font-size: 19px; }
+.legacy-card-508 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #157b3c; color: #39f524; box-shadow: 0 4px 8px rgba(0,0,0,.5); }
+.legacy-card-508:hover .legacy-title-508 { text-decoration: underline; font-size: 20px; }
+.legacy-card-509 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #4cf4ed; color: #3a935b; box-shadow: 0 5px 9px rgba(0,0,0,.6); }
+.legacy-card-509:hover .legacy-title-509 { text-decoration: underline; font-size: 21px; }
+.legacy-card-510 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #846e9e; color: #3b3192; box-shadow: 0 6px 10px rgba(0,0,0,.7); }
+.legacy-card-510:hover .legacy-title-510 { text-decoration: underline; font-size: 12px; }
+.legacy-card-511 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #bbe84f; color: #3bcfc9; box-shadow: 0 7px 11px rgba(0,0,0,.8); }
+.legacy-card-511:hover .legacy-title-511 { text-decoration: underline; font-size: 13px; }
+.legacy-card-512 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #f36200; color: #3c6e00; box-shadow: 0 0px 12px rgba(0,0,0,.9); }
+.legacy-card-512:hover .legacy-title-512 { text-decoration: underline; font-size: 14px; }
+.legacy-card-513 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #2adbb1; color: #3d0c37; box-shadow: 0 1px 13px rgba(0,0,0,.1); }
+.legacy-card-513:hover .legacy-title-513 { text-decoration: underline; font-size: 15px; }
+.legacy-card-514 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #625562; color: #3daa6e; box-shadow: 0 2px 14px rgba(0,0,0,.2); }
+.legacy-card-514:hover .legacy-title-514 { text-decoration: underline; font-size: 16px; }
+.legacy-card-515 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #99cf13; color: #3e48a5; box-shadow: 0 3px 15px rgba(0,0,0,.3); }
+.legacy-card-515:hover .legacy-title-515 { text-decoration: underline; font-size: 17px; }
+.legacy-card-516 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #d148c4; color: #3ee6dc; box-shadow: 0 4px 16px rgba(0,0,0,.4); }
+.legacy-card-516:hover .legacy-title-516 { text-decoration: underline; font-size: 18px; }
+.legacy-card-517 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #08c275; color: #3f8513; box-shadow: 0 5px 17px rgba(0,0,0,.5); }
+.legacy-card-517:hover .legacy-title-517 { text-decoration: underline; font-size: 19px; }
+.legacy-card-518 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #403c26; color: #40234a; box-shadow: 0 6px 18px rgba(0,0,0,.6); }
+.legacy-card-518:hover .legacy-title-518 { text-decoration: underline; font-size: 20px; }
+.legacy-card-519 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #77b5d7; color: #40c181; box-shadow: 0 7px 19px rgba(0,0,0,.7); }
+.legacy-card-519:hover .legacy-title-519 { text-decoration: underline; font-size: 21px; }
+.legacy-card-520 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #af2f88; color: #415fb8; box-shadow: 0 0px 0px rgba(0,0,0,.8); }
+.legacy-card-520:hover .legacy-title-520 { text-decoration: underline; font-size: 12px; }
+.legacy-card-521 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #e6a939; color: #41fdef; box-shadow: 0 1px 1px rgba(0,0,0,.9); }
+.legacy-card-521:hover .legacy-title-521 { text-decoration: underline; font-size: 13px; }
+.legacy-card-522 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #1e22ea; color: #429c26; box-shadow: 0 2px 2px rgba(0,0,0,.1); }
+.legacy-card-522:hover .legacy-title-522 { text-decoration: underline; font-size: 14px; }
+.legacy-card-523 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #559c9b; color: #433a5d; box-shadow: 0 3px 3px rgba(0,0,0,.2); }
+.legacy-card-523:hover .legacy-title-523 { text-decoration: underline; font-size: 15px; }
+.legacy-card-524 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #8d164c; color: #43d894; box-shadow: 0 4px 4px rgba(0,0,0,.3); }
+.legacy-card-524:hover .legacy-title-524 { text-decoration: underline; font-size: 16px; }
+.legacy-card-525 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #c48ffd; color: #4476cb; box-shadow: 0 5px 5px rgba(0,0,0,.4); }
+.legacy-card-525:hover .legacy-title-525 { text-decoration: underline; font-size: 17px; }
+.legacy-card-526 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #fc09ae; color: #451502; box-shadow: 0 6px 6px rgba(0,0,0,.5); }
+.legacy-card-526:hover .legacy-title-526 { text-decoration: underline; font-size: 18px; }
+.legacy-card-527 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #33835f; color: #45b339; box-shadow: 0 7px 7px rgba(0,0,0,.6); }
+.legacy-card-527:hover .legacy-title-527 { text-decoration: underline; font-size: 19px; }
+.legacy-card-528 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #6afd10; color: #465170; box-shadow: 0 0px 8px rgba(0,0,0,.7); }
+.legacy-card-528:hover .legacy-title-528 { text-decoration: underline; font-size: 20px; }
+.legacy-card-529 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #a276c1; color: #46efa7; box-shadow: 0 1px 9px rgba(0,0,0,.8); }
+.legacy-card-529:hover .legacy-title-529 { text-decoration: underline; font-size: 21px; }
+.legacy-card-530 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #d9f072; color: #478dde; box-shadow: 0 2px 10px rgba(0,0,0,.9); }
+.legacy-card-530:hover .legacy-title-530 { text-decoration: underline; font-size: 12px; }
+.legacy-card-531 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #116a23; color: #482c15; box-shadow: 0 3px 11px rgba(0,0,0,.1); }
+.legacy-card-531:hover .legacy-title-531 { text-decoration: underline; font-size: 13px; }
+.legacy-card-532 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #48e3d4; color: #48ca4c; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+.legacy-card-532:hover .legacy-title-532 { text-decoration: underline; font-size: 14px; }
+.legacy-card-533 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #805d85; color: #496883; box-shadow: 0 5px 13px rgba(0,0,0,.3); }
+.legacy-card-533:hover .legacy-title-533 { text-decoration: underline; font-size: 15px; }
+.legacy-card-534 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #b7d736; color: #4a06ba; box-shadow: 0 6px 14px rgba(0,0,0,.4); }
+.legacy-card-534:hover .legacy-title-534 { text-decoration: underline; font-size: 16px; }
+.legacy-card-535 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #ef50e7; color: #4aa4f1; box-shadow: 0 7px 15px rgba(0,0,0,.5); }
+.legacy-card-535:hover .legacy-title-535 { text-decoration: underline; font-size: 17px; }
+.legacy-card-536 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #26ca98; color: #4b4328; box-shadow: 0 0px 16px rgba(0,0,0,.6); }
+.legacy-card-536:hover .legacy-title-536 { text-decoration: underline; font-size: 18px; }
+.legacy-card-537 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #5e4449; color: #4be15f; box-shadow: 0 1px 17px rgba(0,0,0,.7); }
+.legacy-card-537:hover .legacy-title-537 { text-decoration: underline; font-size: 19px; }
+.legacy-card-538 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #95bdfa; color: #4c7f96; box-shadow: 0 2px 18px rgba(0,0,0,.8); }
+.legacy-card-538:hover .legacy-title-538 { text-decoration: underline; font-size: 20px; }
+.legacy-card-539 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #cd37ab; color: #4d1dcd; box-shadow: 0 3px 19px rgba(0,0,0,.9); }
+.legacy-card-539:hover .legacy-title-539 { text-decoration: underline; font-size: 21px; }
+.legacy-card-540 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #04b15c; color: #4dbc04; box-shadow: 0 4px 0px rgba(0,0,0,.1); }
+.legacy-card-540:hover .legacy-title-540 { text-decoration: underline; font-size: 12px; }
+.legacy-card-541 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #3c2b0d; color: #4e5a3b; box-shadow: 0 5px 1px rgba(0,0,0,.2); }
+.legacy-card-541:hover .legacy-title-541 { text-decoration: underline; font-size: 13px; }
+.legacy-card-542 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #73a4be; color: #4ef872; box-shadow: 0 6px 2px rgba(0,0,0,.3); }
+.legacy-card-542:hover .legacy-title-542 { text-decoration: underline; font-size: 14px; }
+.legacy-card-543 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #ab1e6f; color: #4f96a9; box-shadow: 0 7px 3px rgba(0,0,0,.4); }
+.legacy-card-543:hover .legacy-title-543 { text-decoration: underline; font-size: 15px; }
+.legacy-card-544 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #e29820; color: #5034e0; box-shadow: 0 0px 4px rgba(0,0,0,.5); }
+.legacy-card-544:hover .legacy-title-544 { text-decoration: underline; font-size: 16px; }
+.legacy-card-545 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #1a11d1; color: #50d317; box-shadow: 0 1px 5px rgba(0,0,0,.6); }
+.legacy-card-545:hover .legacy-title-545 { text-decoration: underline; font-size: 17px; }
+.legacy-card-546 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #518b82; color: #51714e; box-shadow: 0 2px 6px rgba(0,0,0,.7); }
+.legacy-card-546:hover .legacy-title-546 { text-decoration: underline; font-size: 18px; }
+.legacy-card-547 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #890533; color: #520f85; box-shadow: 0 3px 7px rgba(0,0,0,.8); }
+.legacy-card-547:hover .legacy-title-547 { text-decoration: underline; font-size: 19px; }
+.legacy-card-548 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #c07ee4; color: #52adbc; box-shadow: 0 4px 8px rgba(0,0,0,.9); }
+.legacy-card-548:hover .legacy-title-548 { text-decoration: underline; font-size: 20px; }
+.legacy-card-549 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #f7f895; color: #534bf3; box-shadow: 0 5px 9px rgba(0,0,0,.1); }
+.legacy-card-549:hover .legacy-title-549 { text-decoration: underline; font-size: 21px; }
+.legacy-card-550 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #2f7246; color: #53ea2a; box-shadow: 0 6px 10px rgba(0,0,0,.2); }
+.legacy-card-550:hover .legacy-title-550 { text-decoration: underline; font-size: 12px; }
+.legacy-card-551 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #66ebf7; color: #548861; box-shadow: 0 7px 11px rgba(0,0,0,.3); }
+.legacy-card-551:hover .legacy-title-551 { text-decoration: underline; font-size: 13px; }
+.legacy-card-552 { display: flex; padding: 0px; margin: 8px auto; border: 1px solid #9e65a8; color: #552698; box-shadow: 0 0px 12px rgba(0,0,0,.4); }
+.legacy-card-552:hover .legacy-title-552 { text-decoration: underline; font-size: 14px; }
+.legacy-card-553 { display: flex; padding: 1px; margin: 9px auto; border: 1px solid #d5df59; color: #55c4cf; box-shadow: 0 1px 13px rgba(0,0,0,.5); }
+.legacy-card-553:hover .legacy-title-553 { text-decoration: underline; font-size: 15px; }
+.legacy-card-554 { display: flex; padding: 2px; margin: 10px auto; border: 1px solid #0d590a; color: #566306; box-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.legacy-card-554:hover .legacy-title-554 { text-decoration: underline; font-size: 16px; }
+.legacy-card-555 { display: flex; padding: 3px; margin: 11px auto; border: 1px solid #44d2bb; color: #57013d; box-shadow: 0 3px 15px rgba(0,0,0,.7); }
+.legacy-card-555:hover .legacy-title-555 { text-decoration: underline; font-size: 17px; }
+.legacy-card-556 { display: flex; padding: 4px; margin: 12px auto; border: 1px solid #7c4c6c; color: #579f74; box-shadow: 0 4px 16px rgba(0,0,0,.8); }
+.legacy-card-556:hover .legacy-title-556 { text-decoration: underline; font-size: 18px; }
+.legacy-card-557 { display: flex; padding: 5px; margin: 13px auto; border: 1px solid #b3c61d; color: #583dab; box-shadow: 0 5px 17px rgba(0,0,0,.9); }
+.legacy-card-557:hover .legacy-title-557 { text-decoration: underline; font-size: 19px; }
+.legacy-card-558 { display: flex; padding: 6px; margin: 14px auto; border: 1px solid #eb3fce; color: #58dbe2; box-shadow: 0 6px 18px rgba(0,0,0,.1); }
+.legacy-card-558:hover .legacy-title-558 { text-decoration: underline; font-size: 20px; }
+.legacy-card-559 { display: flex; padding: 7px; margin: 15px auto; border: 1px solid #22b97f; color: #597a19; box-shadow: 0 7px 19px rgba(0,0,0,.2); }
+.legacy-card-559:hover .legacy-title-559 { text-decoration: underline; font-size: 21px; }
+.legacy-card-560 { display: flex; padding: 8px; margin: 0px auto; border: 1px solid #5a3330; color: #5a1850; box-shadow: 0 0px 0px rgba(0,0,0,.3); }
+.legacy-card-560:hover .legacy-title-560 { text-decoration: underline; font-size: 12px; }
+.legacy-card-561 { display: flex; padding: 9px; margin: 1px auto; border: 1px solid #91ace1; color: #5ab687; box-shadow: 0 1px 1px rgba(0,0,0,.4); }
+.legacy-card-561:hover .legacy-title-561 { text-decoration: underline; font-size: 13px; }
+.legacy-card-562 { display: flex; padding: 10px; margin: 2px auto; border: 1px solid #c92692; color: #5b54be; box-shadow: 0 2px 2px rgba(0,0,0,.5); }
+.legacy-card-562:hover .legacy-title-562 { text-decoration: underline; font-size: 14px; }
+.legacy-card-563 { display: flex; padding: 11px; margin: 3px auto; border: 1px solid #00a043; color: #5bf2f5; box-shadow: 0 3px 3px rgba(0,0,0,.6); }
+.legacy-card-563:hover .legacy-title-563 { text-decoration: underline; font-size: 15px; }
+.legacy-card-564 { display: flex; padding: 12px; margin: 4px auto; border: 1px solid #3819f4; color: #5c912c; box-shadow: 0 4px 4px rgba(0,0,0,.7); }
+.legacy-card-564:hover .legacy-title-564 { text-decoration: underline; font-size: 16px; }
+.legacy-card-565 { display: flex; padding: 13px; margin: 5px auto; border: 1px solid #6f93a5; color: #5d2f63; box-shadow: 0 5px 5px rgba(0,0,0,.8); }
+.legacy-card-565:hover .legacy-title-565 { text-decoration: underline; font-size: 17px; }
+.legacy-card-566 { display: flex; padding: 14px; margin: 6px auto; border: 1px solid #a70d56; color: #5dcd9a; box-shadow: 0 6px 6px rgba(0,0,0,.9); }
+.legacy-card-566:hover .legacy-title-566 { text-decoration: underline; font-size: 18px; }
+.legacy-card-567 { display: flex; padding: 15px; margin: 7px auto; border: 1px solid #de8707; color: #5e6bd1; box-shadow: 0 7px 7px rgba(0,0,0,.1); }
+.legacy-card-567:hover .legacy-title-567 { text-decoration: underline; font-size: 19px; }
+.legacy-card-568 { display: flex; padding: 16px; margin: 8px auto; border: 1px solid #1600b8; color: #5f0a08; box-shadow: 0 0px 8px rgba(0,0,0,.2); }
+.legacy-card-568:hover .legacy-title-568 { text-decoration: underline; font-size: 20px; }
+.legacy-card-569 { display: flex; padding: 17px; margin: 9px auto; border: 1px solid #4d7a69; color: #5fa83f; box-shadow: 0 1px 9px rgba(0,0,0,.3); }
+.legacy-card-569:hover .legacy-title-569 { text-decoration: underline; font-size: 21px; }
+.legacy-card-570 { display: flex; padding: 18px; margin: 10px auto; border: 1px solid #84f41a; color: #604676; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+.legacy-card-570:hover .legacy-title-570 { text-decoration: underline; font-size: 12px; }
+.legacy-card-571 { display: flex; padding: 19px; margin: 11px auto; border: 1px solid #bc6dcb; color: #60e4ad; box-shadow: 0 3px 11px rgba(0,0,0,.5); }
+.legacy-card-571:hover .legacy-title-571 { text-decoration: underline; font-size: 13px; }
+.legacy-card-572 { display: flex; padding: 20px; margin: 12px auto; border: 1px solid #f3e77c; color: #6182e4; box-shadow: 0 4px 12px rgba(0,0,0,.6); }
+.legacy-card-572:hover .legacy-title-572 { text-decoration: underline; font-size: 14px; }
+.legacy-card-573 { display: flex; padding: 21px; margin: 13px auto; border: 1px solid #2b612d; color: #62211b; box-shadow: 0 5px 13px rgba(0,0,0,.7); }
+.legacy-card-573:hover .legacy-title-573 { text-decoration: underline; font-size: 15px; }
+.legacy-card-574 { display: flex; padding: 22px; margin: 14px auto; border: 1px solid #62dade; color: #62bf52; box-shadow: 0 6px 14px rgba(0,0,0,.8); }
+.legacy-card-574:hover .legacy-title-574 { text-decoration: underline; font-size: 16px; }
+.legacy-card-575 { display: flex; padding: 23px; margin: 15px auto; border: 1px solid #9a548f; color: #635d89; box-shadow: 0 7px 15px rgba(0,0,0,.9); }
+.legacy-card-575:hover .legacy-title-575 { text-decoration: underline; font-size: 17px; }
+.legacy-card-576 { display: flex; padding: 0px; margin: 0px auto; border: 1px solid #d1ce40; color: #63fbc0; box-shadow: 0 0px 16px rgba(0,0,0,.1); }
+.legacy-card-576:hover .legacy-title-576 { text-decoration: underline; font-size: 18px; }
+.legacy-card-577 { display: flex; padding: 1px; margin: 1px auto; border: 1px solid #0947f1; color: #6499f7; box-shadow: 0 1px 17px rgba(0,0,0,.2); }
+.legacy-card-577:hover .legacy-title-577 { text-decoration: underline; font-size: 19px; }
+.legacy-card-578 { display: flex; padding: 2px; margin: 2px auto; border: 1px solid #40c1a2; color: #65382e; box-shadow: 0 2px 18px rgba(0,0,0,.3); }
+.legacy-card-578:hover .legacy-title-578 { text-decoration: underline; font-size: 20px; }
+.legacy-card-579 { display: flex; padding: 3px; margin: 3px auto; border: 1px solid #783b53; color: #65d665; box-shadow: 0 3px 19px rgba(0,0,0,.4); }
+.legacy-card-579:hover .legacy-title-579 { text-decoration: underline; font-size: 21px; }
+.legacy-card-580 { display: flex; padding: 4px; margin: 4px auto; border: 1px solid #afb504; color: #66749c; box-shadow: 0 4px 0px rgba(0,0,0,.5); }
+.legacy-card-580:hover .legacy-title-580 { text-decoration: underline; font-size: 12px; }
+.legacy-card-581 { display: flex; padding: 5px; margin: 5px auto; border: 1px solid #e72eb5; color: #6712d3; box-shadow: 0 5px 1px rgba(0,0,0,.6); }
+.legacy-card-581:hover .legacy-title-581 { text-decoration: underline; font-size: 13px; }
+.legacy-card-582 { display: flex; padding: 6px; margin: 6px auto; border: 1px solid #1ea866; color: #67b10a; box-shadow: 0 6px 2px rgba(0,0,0,.7); }
+.legacy-card-582:hover .legacy-title-582 { text-decoration: underline; font-size: 14px; }
+.legacy-card-583 { display: flex; padding: 7px; margin: 7px auto; border: 1px solid #562217; color: #684f41; box-shadow: 0 7px 3px rgba(0,0,0,.8); }
+.legacy-card-583:hover .legacy-title-583 { text-decoration: underline; font-size: 15px; }
+.legacy-card-584 { display: flex; padding: 8px; margin: 8px auto; border: 1px solid #8d9bc8; color: #68ed78; box-shadow: 0 0px 4px rgba(0,0,0,.9); }
+.legacy-card-584:hover .legacy-title-584 { text-decoration: underline; font-size: 16px; }
+.legacy-card-585 { display: flex; padding: 9px; margin: 9px auto; border: 1px solid #c51579; color: #698baf; box-shadow: 0 1px 5px rgba(0,0,0,.1); }
+.legacy-card-585:hover .legacy-title-585 { text-decoration: underline; font-size: 17px; }
+.legacy-card-586 { display: flex; padding: 10px; margin: 10px auto; border: 1px solid #fc8f2a; color: #6a29e6; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+.legacy-card-586:hover .legacy-title-586 { text-decoration: underline; font-size: 18px; }
+.legacy-card-587 { display: flex; padding: 11px; margin: 11px auto; border: 1px solid #3408db; color: #6ac81d; box-shadow: 0 3px 7px rgba(0,0,0,.3); }
+.legacy-card-587:hover .legacy-title-587 { text-decoration: underline; font-size: 19px; }
+.legacy-card-588 { display: flex; padding: 12px; margin: 12px auto; border: 1px solid #6b828c; color: #6b6654; box-shadow: 0 4px 8px rgba(0,0,0,.4); }
+.legacy-card-588:hover .legacy-title-588 { text-decoration: underline; font-size: 20px; }
+.legacy-card-589 { display: flex; padding: 13px; margin: 13px auto; border: 1px solid #a2fc3d; color: #6c048b; box-shadow: 0 5px 9px rgba(0,0,0,.5); }
+.legacy-card-589:hover .legacy-title-589 { text-decoration: underline; font-size: 21px; }
+.legacy-card-590 { display: flex; padding: 14px; margin: 14px auto; border: 1px solid #da75ee; color: #6ca2c2; box-shadow: 0 6px 10px rgba(0,0,0,.6); }
+.legacy-card-590:hover .legacy-title-590 { text-decoration: underline; font-size: 12px; }
+.legacy-card-591 { display: flex; padding: 15px; margin: 15px auto; border: 1px solid #11ef9f; color: #6d40f9; box-shadow: 0 7px 11px rgba(0,0,0,.7); }
+.legacy-card-591:hover .legacy-title-591 { text-decoration: underline; font-size: 13px; }
+.legacy-card-592 { display: flex; padding: 16px; margin: 0px auto; border: 1px solid #496950; color: #6ddf30; box-shadow: 0 0px 12px rgba(0,0,0,.8); }
+.legacy-card-592:hover .legacy-title-592 { text-decoration: underline; font-size: 14px; }
+.legacy-card-593 { display: flex; padding: 17px; margin: 1px auto; border: 1px solid #80e301; color: #6e7d67; box-shadow: 0 1px 13px rgba(0,0,0,.9); }
+.legacy-card-593:hover .legacy-title-593 { text-decoration: underline; font-size: 15px; }
+.legacy-card-594 { display: flex; padding: 18px; margin: 2px auto; border: 1px solid #b85cb2; color: #6f1b9e; box-shadow: 0 2px 14px rgba(0,0,0,.1); }
+.legacy-card-594:hover .legacy-title-594 { text-decoration: underline; font-size: 16px; }
+.legacy-card-595 { display: flex; padding: 19px; margin: 3px auto; border: 1px solid #efd663; color: #6fb9d5; box-shadow: 0 3px 15px rgba(0,0,0,.2); }
+.legacy-card-595:hover .legacy-title-595 { text-decoration: underline; font-size: 17px; }
+.legacy-card-596 { display: flex; padding: 20px; margin: 4px auto; border: 1px solid #275014; color: #70580c; box-shadow: 0 4px 16px rgba(0,0,0,.3); }
+.legacy-card-596:hover .legacy-title-596 { text-decoration: underline; font-size: 18px; }
+.legacy-card-597 { display: flex; padding: 21px; margin: 5px auto; border: 1px solid #5ec9c5; color: #70f643; box-shadow: 0 5px 17px rgba(0,0,0,.4); }
+.legacy-card-597:hover .legacy-title-597 { text-decoration: underline; font-size: 19px; }
+.legacy-card-598 { display: flex; padding: 22px; margin: 6px auto; border: 1px solid #964376; color: #71947a; box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+.legacy-card-598:hover .legacy-title-598 { text-decoration: underline; font-size: 20px; }
+.legacy-card-599 { display: flex; padding: 23px; margin: 7px auto; border: 1px solid #cdbd27; color: #7232b1; box-shadow: 0 7px 19px rgba(0,0,0,.6); }
+.legacy-card-599:hover .legacy-title-599 { text-decoration: underline; font-size: 21px; }

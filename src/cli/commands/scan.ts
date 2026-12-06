@@ -1,12 +1,17 @@
-import { Command, Option } from 'commander';
+import { Command, InvalidArgumentError, Option } from 'commander';
 import chalk from 'chalk';
 import ora from 'ora';
 import path from 'path';
+import { createRequire } from 'module';
 import { runLighthouse } from '../../utils/lighthouse.js';
 import { analyzeCodebase, analyzeCodebaseWithAgent } from '../../utils/codeAnalysis.js';
 import { saveReport } from '../../utils/output.js';
-import { loadConfig } from '../../utils/config.js';
-import { getCostSummary } from '../../ai/cost.js';
+import { loadConfig, modelSchema } from '../../utils/config.js';
+import { getCostSummary, getUsage } from '../../ai/cost.js';
+import { DEFAULT_MODEL } from '../../ai/client.js';
+import { summarizeLighthouse } from '../../utils/reportEvidence.js';
+
+const PACKAGE_VERSION: string = createRequire(import.meta.url)('../../../package.json').version;
 
 export function createScanCommand(): Command {
   const scanCommand = new Command('scan')
@@ -19,10 +24,15 @@ export function createScanCommand(): Command {
     .option('-s, --max-size <number>', 'Maximum file size in KB to analyze')
     .option('-d, --batch-delay <number>', 'Delay between batches in milliseconds')
     .option('-o, --output <path>', 'Output file path for the report')
-    .option('--format <type>', 'Output format (md or html)')
+    .option('--format <type>', 'Output format (md, html or json)')
     .option('--mobile', 'Enable mobile emulation')
     .option('--cpu-throttle <number>', 'CPU throttle percentage')
     .option('--network-throttle <type>', 'Network throttle type (slow3G, fast3G, 4G, none)')
+    .option('-m, --model <id>', 'Anthropic model ID for this run (overrides ai.model)', id => {
+      // Same check as ai.model in the config file.
+      if (!modelSchema.safeParse(id).success) throw new InvalidArgumentError('Give a model ID.');
+      return id;
+    })
     .option('--agent', 'Agentic analysis: the model investigates the codebase via tools')
     .addOption(
       new Option(
@@ -48,11 +58,12 @@ export function createScanCommand(): Command {
         );
 
         // Override config with CLI options
+        if (options.model) config.ai = { ...config.ai, model: options.model };
         if (options.maxFiles) config.analysis!.maxFiles = parseInt(options.maxFiles);
         if (options.batchSize) config.analysis!.batchSize = parseInt(options.batchSize);
         if (options.maxSize) config.analysis!.maxFileSize = parseInt(options.maxSize) * 1024;
         if (options.batchDelay) config.analysis!.batchDelay = parseInt(options.batchDelay);
-        if (options.format) config.output!.format = options.format as 'md' | 'html';
+        if (options.format) config.output!.format = options.format as 'md' | 'html' | 'json';
         if (options.port) config.lighthouse!.port = parseInt(options.port);
         if (options.target) config.analysis!.targetDir = options.target;
         if (options.verbose) config.verbose = options.verbose;
@@ -168,6 +179,7 @@ export function createScanCommand(): Command {
                 metrics: lhResults.metrics,
                 report: lhResults.report,
                 analysis: lhResults.analysis,
+                summary: summarizeLighthouse(lhResults.fullReport),
               },
               codeAnalysis: {
                 critical: codeAnalysisResults.critical,
@@ -179,6 +191,10 @@ export function createScanCommand(): Command {
                 timestamp: new Date().toISOString(),
                 duration: Date.now() - startTime,
                 config,
+                mode: options.agent ? ('agent' as const) : ('scan' as const),
+                model: config.ai?.model || DEFAULT_MODEL,
+                usage: getUsage(),
+                version: PACKAGE_VERSION,
               },
             };
 

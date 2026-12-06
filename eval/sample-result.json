@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-12-06T00:00:00.000Z",
+  "duration": 0,
+  "mode": "scan",
+  "model": "claude-haiku-5-5",
+  "usage": {
+    "inputTokens": 21000,
+    "outputTokens": 4200,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "calls": 2,
+    "costUsd": 0.0042,
+    "costKnown": true
+  },
+  "findings": [
+    {
+      "file": "src/App.tsx",
+      "startLine": 22,
+      "endLine": 29,
+      "severity": "critical",
+      "title": "Hand-written: lazy, oversized LCP image",
+      "description": "",
+      "impact": "",
+      "solution": ""
+    },
+    {
+      "file": "src/App.tsx",
+      "startLine": 26,
+      "endLine": 26,
+      "severity": "warning",
+      "title": "Hand-written: loading=lazy on hero (duplicate)",
+      "description": "",
+      "impact": "",
+      "solution": ""
+    },
+    {
+      "file": "index.html",
+      "startLine": 7,
+      "endLine": 7,
+      "severity": "warning",
+      "title": "Hand-written: render-blocking stylesheet",
+      "description": "",
+      "impact": "",
+      "solution": ""
+    },
+    {
+      "file": "src/App.tsx",
+      "startLine": 35,
+      "endLine": 35,
+      "severity": "warning",
+      "title": "Hand-written: lodash used for one call",
+      "description": "",
+      "impact": "",
+      "solution": ""
+    },
+    {
+      "file": "src/config.ts",
+      "startLine": 8,
+      "endLine": 8,
+      "severity": "suggestion",
+      "title": "Hand-written: JSON deep clone (decoy)",
+      "description": "",
+      "impact": "",
+      "solution": ""
+    },
+    {
+      "file": "src/Nav.tsx",
+      "startLine": 17,
+      "endLine": 21,
+      "severity": "suggestion",
+      "title": "Hand-written: nav markup (no planted problem)",
+      "description": "",
+      "impact": "",
+      "solution": ""
+    }
+  ]
+}

@@ -148,10 +148,12 @@ describe('runAgentAnalysis', () => {
     expect(blocks[0].content).toContain('Invalid findings');
   });
 
-  it('forces report_findings on the final turn', async () => {
+  it('asks for report_findings on the final turn without forcing tool_choice', async () => {
     const { client, calls } = mockClient([[toolUse('report_findings', { findings: [] })]]);
     await runAgentAnalysis(client, { ...options, maxTurns: 1 });
-    expect(calls[0].tool_choice).toEqual({ type: 'tool', name: 'report_findings' });
+    expect(calls[0].tool_choice).toBeUndefined();
+    const last = calls[0].messages.at(-1)!.content as Anthropic.TextBlockParam[];
+    expect(last.at(-1)!.text).toContain('last turn');
   });
 
   it('nudges the model when it stops without reporting', async () => {

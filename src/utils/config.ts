@@ -113,6 +113,9 @@ export const DEFAULT_CONFIG: PerflensConfig = {
   },
 };
 
+/** Model ID check, shared by `ai.model` and the `scan --model` flag. */
+export const modelSchema = z.string().min(1);
+
 // Zod schema for config validation
 const configSchema = z
   .object({
@@ -123,7 +126,7 @@ const configSchema = z
     ai: z
       .object({
         provider: z.literal('anthropic').optional(),
-        model: z.string().optional(),
+        model: modelSchema.optional(),
         maxTokens: z.number().positive().optional(),
         apiKey: z.string().optional(),
       })
@@ -202,7 +205,7 @@ const configSchema = z
       .object({
         directory: z.string().optional(),
         filename: z.string().optional(),
-        format: z.enum(['md', 'html']).optional(),
+        format: z.enum(['md', 'html', 'json']).optional(),
         includeTimestamp: z.boolean().optional(),
       })
       .strict()
@@ -280,7 +283,15 @@ export async function loadConfig(configPath?: string): Promise<PerflensConfig> {
       // Deep merge specific sections
       thresholds: { ...DEFAULT_CONFIG.thresholds, ...actualConfig.thresholds },
       bundleThresholds: { ...DEFAULT_CONFIG.bundleThresholds, ...actualConfig.bundleThresholds },
-      analysis: { ...DEFAULT_CONFIG.analysis, ...actualConfig.analysis },
+      analysis: {
+        ...DEFAULT_CONFIG.analysis,
+        ...actualConfig.analysis,
+        // User and .perflensignore entries add to the defaults instead of replacing them.
+        ignore: [
+          ...(DEFAULT_CONFIG.analysis?.ignore ?? []),
+          ...(actualConfig.analysis?.ignore ?? []),
+        ],
+      },
       output: { ...DEFAULT_CONFIG.output, ...actualConfig.output },
       // Special handling for nested lighthouse config
       lighthouse: {

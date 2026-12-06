@@ -19,14 +19,26 @@ describe('cost tracking', () => {
   });
 
   it('prices opus input and output tokens', () => {
-    recordUsage('claude-opus-4-8', usage());
+    recordUsage('claude-opus-5-5', usage());
+    // 1M input at $4 + 1M output at $20
+    expect(getCostSummary()).toContain('$24.0000');
+  });
+
+  it('prices claude-opus-5 at its own rate, not as claude-opus-5-5', () => {
+    recordUsage('claude-opus-5', usage());
     // 1M input at $5 + 1M output at $25
     expect(getCostSummary()).toContain('$30.0000');
   });
 
-  it('prices cache reads at 0.1x and writes at 1.25x input', () => {
+  it('matches the longest model ID, not a shorter prefix', () => {
+    recordUsage('claude-sonnet-5-5', usage({ cache_read_input_tokens: 1_000_000 }));
+    // $2 + $10 + 1M cache-read at sonnet-5-5's $0.10 (sonnet-5 would be $0.20)
+    expect(getCostSummary()).toContain('$12.1000');
+  });
+
+  it('prices cache reads at the model rate and writes at 1.25x input', () => {
     recordUsage(
-      'claude-opus-4-8',
+      'claude-opus-5-5',
       usage({
         input_tokens: 0,
         output_tokens: 0,
@@ -34,16 +46,16 @@ describe('cost tracking', () => {
         cache_creation_input_tokens: 1_000_000,
       })
     );
-    // 1M cache-read at $0.50 + 1M cache-write at $6.25
-    expect(getCostSummary()).toContain('$6.7500');
+    // 1M cache-read at $0.20 + 1M cache-write at $5.00
+    expect(getCostSummary()).toContain('$5.2000');
     expect(getCostSummary()).toContain('1,000,000 cached');
   });
 
   it('accumulates across calls', () => {
-    recordUsage('claude-haiku-4-5', usage()); // $1 + $5
-    recordUsage('claude-haiku-4-5', usage()); // again
+    recordUsage('claude-haiku-5-5', usage()); // $0.10 + $0.50
+    recordUsage('claude-haiku-5-5', usage()); // again
     expect(getCostSummary()).toContain('2 calls');
-    expect(getCostSummary()).toContain('$12.0000');
+    expect(getCostSummary()).toContain('$1.2000');
   });
 
   it('reports unknown cost for unrecognized models', () => {

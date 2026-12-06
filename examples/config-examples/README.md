@@ -1,33 +1,17 @@
 # PerfLens Configuration Examples
 
-This directory contains examples demonstrating how to use the PerfLens configuration system:
+This directory holds a sample configuration and two TypeScript files that show the `PerflensConfig` type:
 
-1. **Basic Usage** (`basic-usage.ts`)
-   - Shows how to load and use configuration
-   - Demonstrates type-safe configuration access
-   - Simple configuration overrides
+1. **`config.json`**: a complete configuration file. Every field passes the strict config schema.
+2. **`basic-usage.ts`**: loads `config.json` with `loadConfig` and overrides a few settings.
+3. **`advanced-usage.ts`**: merges environment-based overrides into the loaded configuration.
 
-2. **Advanced Usage** (`advanced-usage.ts`)
-   - Shows configuration merging
-   - Demonstrates environment-based overrides
-   - Error handling and validation
+For a project that runs PerfLens through npm scripts, see [`../with-react`](../with-react).
 
-3. **React Project Example** (`react-project/`)
-   - Shows how to integrate PerfLens into a React project
-   - Includes npm scripts for running performance analysis
-   - Demonstrates configuration in a real project context
-
-## Running the Examples
+## Using the configuration
 
 ```bash
-# Run basic example
-npx tsx basic-usage.ts
-
-# Run advanced example
-npx tsx advanced-usage.ts
-
-# Run React project example
-cd react-project
-npm install
-npm run analyze:perf
+perf-lens scan --config examples/config-examples/config.json
 ```
+
+See the [Configuration Reference](../../docs/configuration/README.md) for every option.

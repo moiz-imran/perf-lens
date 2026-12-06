@@ -15,7 +15,7 @@ with-react/
 
 ## Features
 
-- React 18 with TypeScript
+- React 19 with TypeScript
 - Vite for fast development
 - Performance analysis configuration
 - Example of a component that could benefit from optimization

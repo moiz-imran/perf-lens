@@ -1,134 +1,60 @@
 # API Reference
 
-## Programmatic Usage
+PerfLens is a command-line tool. Run it with `perf-lens scan`, and read the [Configuration Reference](../configuration/README.md) for its options.
 
-You can use PerfLens programmatically in your Node.js applications:
+The package exports only two things, for working with config files: `loadConfig` and the `PerflensConfig` type. There is no programmatic API for running a scan.
+
+## `loadConfig`
+
+`loadConfig(path?)` loads a PerfLens config file and returns it merged with the defaults. Without a path, it searches the current directory the way the CLI does. A config that fails the schema prints its errors and returns the defaults.
 
 ```typescript
-import { runLighthouse, analyzeCodebase } from 'perf-lens';
+import { loadConfig } from 'perf-lens';
 
-// Run Lighthouse analysis
-const lhResults = await runLighthouse({
-  port: 3000,
-  bundleThresholds: {
-    maxInitialSize: '250kb',
-    maxChunkSize: '50kb',
-  },
-  performanceThresholds: {
-    fcp: 2000,
-    lcp: 2500,
-  },
-});
-
-// Analyze codebase
-const analysisResults = await analyzeCodebase({
-  targetDir: 'src',
-  maxFiles: 200,
-  lighthouseContext: {
-    metrics: lhResults.metrics,
-    analysis: lhResults.analysis,
-  },
-});
-
-console.log('Performance Score:', lhResults.metrics);
-console.log('Critical Issues:', analysisResults.critical);
+const config = await loadConfig('./perflens.config.json');
+console.log(config.analysis?.targetDir);
 ```
 
-## Core APIs
+## Types
 
-### runLighthouse(config)
+The `PerflensConfig` type lets an editor check a JavaScript config file:
 
-Runs Lighthouse performance analysis on your development server.
-
-```typescript
-interface LighthouseConfig {
-  port?: number;
-  mobileEmulation?: boolean;
-  throttling?: {
-    cpu?: number;
-    network?: 'slow3G' | 'fast3G' | '4G' | 'none';
-  };
-  timeout?: number;
-  retries?: number;
-}
-
-interface LighthouseResult {
-  metrics: string;
-  report: string;
-  analysis: string;
-  fullReport: Result;
-}
-
-function runLighthouse(config?: LighthouseConfig): Promise<LighthouseResult>;
+```javascript
+// perflens.config.js
+/** @type {import('perf-lens').PerflensConfig} */
+export default {
+  analysis: { targetDir: 'src' },
+};
 ```
 
-### analyzeCodebase(config)
+## Scripts and CI
 
-Analyzes your codebase for performance issues.
+To use the results in a script, write a JSON report and read it:
 
-```typescript
-interface AnalysisConfig {
-  targetDir?: string;
-  maxFiles?: number;
-  batchSize?: number;
-  maxFileSize?: number;
-  batchDelay?: number;
-  ignore?: string[];
-  include?: string[];
-  lighthouseContext?: {
-    metrics: string;
-    analysis: string;
-  };
-}
-
-interface AnalysisResult {
-  critical: string[];
-  warnings: string[];
-  suggestions: string[];
-}
-
-function analyzeCodebase(config: AnalysisConfig): Promise<AnalysisResult>;
+```bash
+perf-lens scan --format json --output reports/perf.json
 ```
 
-### Configuration Types
+The file name gets a timestamp unless `output.includeTimestamp` is `false`.
+
+The JSON report holds `timestamp`, `duration`, `mode` (`scan` or `agent`), `model`, `usage` (tokens and estimated cost) and `findings`. It does not hold the configuration, because the configuration can hold the API key. Each finding has this shape:
 
 ```typescript
-interface PerformanceThresholds {
-  fcp?: number;
-  lcp?: number;
-  fid?: number;
-  cls?: number;
-  tti?: number;
-  tbt?: number;
-  speedIndex?: number;
-  performance?: number;
+interface Finding {
+  severity: 'critical' | 'warning' | 'suggestion';
+  title: string;
+  file: string;
+  startLine: number;
+  endLine: number;
+  description: string;
+  impact: string;
+  solution: string;
+  codeExample?: string;
 }
-
-interface BundleThresholds {
-  maxInitialSize?: string;
-  maxChunkSize?: string;
-  maxAsyncChunks?: number;
-  maxTotalSize?: string;
-}
-
-type AIProvider = 'openai' | 'anthropic' | 'gemini';
-type NetworkThrottle = 'slow3G' | 'fast3G' | '4G' | 'none';
 ```
 
-## Error Handling
+To fail a CI job on findings, use `--fail-on`:
 
-PerfLens uses Zod for configuration validation and throws standard errors:
-
-```typescript
-try {
-  const results = await runLighthouse(config);
-} catch (error) {
-  if (error instanceof z.ZodError) {
-    // Configuration validation error
-    console.error('Invalid configuration:', error.errors);
-  } else {
-    // Other errors (network, timeout, etc.)
-    console.error('Analysis failed:', error);
-  }
-}
+```bash
+perf-lens scan --fail-on critical   # exit 1 if any critical finding
 ```

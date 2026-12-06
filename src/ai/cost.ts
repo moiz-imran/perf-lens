@@ -1,10 +1,19 @@
 import type Anthropic from '@anthropic-ai/sdk';
 
-// USD per million tokens. Cache read = 0.1x input, cache write (5m TTL) = 1.25x input.
-const PRICING: Record<string, { input: number; output: number }> = {
-  'claude-opus-4-8': { input: 5, output: 25 },
-  'claude-sonnet-5': { input: 3, output: 15 },
-  'claude-haiku-4-5': { input: 1, output: 5 },
+// USD per million tokens. Cache write (5m TTL) = 1.25x input. Cache read differs by model.
+// Matched by prefix in insertion order, so list longer IDs (claude-sonnet-5-5) before their
+// prefixes (claude-sonnet-5).
+// shortcut: Haiku 5.5 is priced at its <=100K-token-prompt tier ($0.50/$2.50 above), and its
+// cache-read rate is assumed at 0.1x input; update both if PerfLens prompts grow past 100K.
+// shortcut: Opus 5 and Sonnet 5 cache reads are also assumed at 0.1x input (not in the price list).
+const PRICING: Record<string, { input: number; output: number; cacheRead: number }> = {
+  'claude-opus-5-5': { input: 4, output: 20, cacheRead: 0.2 },
+  'claude-sonnet-5-5': { input: 2, output: 10, cacheRead: 0.1 },
+  'claude-haiku-5-5': { input: 0.1, output: 0.5, cacheRead: 0.01 },
+  'claude-opus-5': { input: 5, output: 25, cacheRead: 0.5 },
+  'claude-opus-4-8': { input: 5, output: 25, cacheRead: 0.5 },
+  'claude-sonnet-5': { input: 2, output: 10, cacheRead: 0.2 },
+  'claude-haiku-4-5': { input: 1, output: 5, cacheRead: 0.1 },
 };
 
 // ponytail: module-level accumulator; fine for a single-run CLI process
@@ -41,7 +50,7 @@ export function recordUsage(model: string, usage: Anthropic.Usage): void {
   totals.costUsd +=
     (input * pricing.input +
       output * pricing.output +
-      cacheRead * pricing.input * 0.1 +
+      cacheRead * pricing.cacheRead +
       cacheWrite * pricing.input * 1.25) /
     1_000_000;
 }
@@ -56,6 +65,11 @@ export function getCostSummary(): string {
     totals.cacheReadTokens > 0 ? `, ${totals.cacheReadTokens.toLocaleString()} cached` : '';
   const cost = totals.costKnown ? `$${totals.costUsd.toFixed(4)}` : 'unknown (unrecognized model)';
   return `AI usage: ${totals.calls} calls, ${tokens}${cache} tokens — estimated cost ${cost}`;
+}
+
+/** Raw usage totals, written to JSON results for the eval harness. */
+export function getUsage(): Readonly<typeof totals> {
+  return { ...totals };
 }
 
 /** Test hook. */

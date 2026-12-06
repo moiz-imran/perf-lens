@@ -1,0 +1,326 @@
+{
+  "_note": "Sample data for the HTML report. The Lighthouse part is a summary of a real run on examples/slow-app. The findings are hand-written examples, not model output. Render it with `npm run report:sample`.",
+  "lighthouse": {
+    "metrics": "Performance Score: 44%\nFirst Contentful Paint: 0.4 s\nLargest Contentful Paint: 4.8 s\nTotal Blocking Time: 2,200 ms\nCumulative Layout Shift: 0.216\nSpeed Index: 0.7 s",
+    "report": "# Performance Score: 44%\n\n## Core Web Vitals\n* First Contentful Paint: 0.4 s\n* First Input Delay: N/A\n* Largest Contentful Paint: 4.8 s\n* Total Blocking Time: 2,200 ms\n* Cumulative Layout Shift: 0.216\n* Speed Index: 0.7 s\n* Time to Interactive: 4.8 s\n\n## Bundle Size Analysis\n\n### Resource Size Summary:\n* Total JavaScript: 96.3KB\n* Total Images: 5549.6KB\n* Total Fonts: 23.4KB\n\n## JavaScript Issues\n### Unused JavaScript\n* http://localhost:4173/assets/index-BQvmfuqR.js: 57038 bytes unused\n\n## CSS Issues\n### Unused CSS Rules\n* http://localhost:4173/legacy-theme.css: 15499 bytes unused\n\n## Network Analysis\nTotal Transfer Size: 5686.27KB\n\n### Resource Breakdown\n* Document: 0.74KB\n* Stylesheet: 16.12KB\n* Script: 96.25KB\n* Font: 23.42KB\n* Other: 0.15KB\n* Image: 5549.58KB\n\n",
+    "summary": {
+      "url": "http://localhost:4173/",
+      "fetchTime": "2026-12-06T04:42:10.285Z",
+      "lighthouseVersion": "13.4.0",
+      "device": {
+        "formFactor": "mobile",
+        "width": 375,
+        "height": 667,
+        "throttlingMethod": "simulate",
+        "cpuSlowdown": 4,
+        "rttMs": 40,
+        "throughputKbps": 10240
+      },
+      "score": 44,
+      "metrics": [
+        {
+          "id": "first-contentful-paint",
+          "label": "First Contentful Paint",
+          "displayValue": "0.4 s",
+          "numericValue": 373.0123,
+          "score": 1
+        },
+        {
+          "id": "largest-contentful-paint",
+          "label": "Largest Contentful Paint",
+          "displayValue": "4.8 s",
+          "numericValue": 4813.0123,
+          "score": 0.3
+        },
+        {
+          "id": "total-blocking-time",
+          "label": "Total Blocking Time",
+          "displayValue": "2,200 ms",
+          "numericValue": 2199,
+          "score": 0.06
+        },
+        {
+          "id": "cumulative-layout-shift",
+          "label": "Cumulative Layout Shift",
+          "displayValue": "0.216",
+          "numericValue": 0.21604856698337485,
+          "score": 0.58
+        },
+        {
+          "id": "speed-index",
+          "label": "Speed Index",
+          "displayValue": "0.7 s",
+          "numericValue": 688.1006752048985,
+          "score": 1
+        }
+      ],
+      "audits": [
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimize main-thread work",
+          "score": 0,
+          "displayValue": "2.4 s",
+          "metricSavings": {
+            "TBT": 2200
+          },
+          "resources": []
+        },
+        {
+          "id": "bootup-time",
+          "title": "Reduce JavaScript execution time",
+          "score": 0,
+          "displayValue": "2.1 s",
+          "metricSavings": {
+            "TBT": 2000
+          },
+          "resources": [
+            {
+              "name": "index-BQvmfuqR.js"
+            }
+          ]
+        },
+        {
+          "id": "layout-shifts",
+          "title": "Avoid large layout shifts",
+          "score": 0,
+          "displayValue": "3 layout shifts found",
+          "metricSavings": {
+            "CLS": 0.216
+          },
+          "resources": [
+            {
+              "name": "ad-banner.jpg"
+            },
+            {
+              "name": "hero.jpg"
+            }
+          ]
+        },
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5,
+          "metricSavings": {},
+          "resources": [
+            {
+              "name": "ad-banner.jpg"
+            }
+          ]
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0.5,
+          "displayValue": "Est savings of 15 KiB",
+          "metricSavings": {},
+          "resources": [
+            {
+              "name": "legacy-theme.css",
+              "wastedBytes": 15499
+            }
+          ]
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0,
+          "displayValue": "Est savings of 56 KiB",
+          "metricSavings": {
+            "FCP": 50,
+            "LCP": 50
+          },
+          "resources": [
+            {
+              "name": "index-BQvmfuqR.js",
+              "wastedBytes": 57038
+            },
+            {
+              "name": "react-dom",
+              "wastedBytes": 36387
+            },
+            {
+              "name": "lodash",
+              "wastedBytes": 17172
+            },
+            {
+              "name": "react",
+              "wastedBytes": 2033
+            }
+          ]
+        },
+        {
+          "id": "cls-culprits-insight",
+          "title": "Layout shift culprits",
+          "score": 0,
+          "metricSavings": {},
+          "resources": [
+            {
+              "name": "ad-banner.jpg"
+            },
+            {
+              "name": "hero.jpg"
+            }
+          ]
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0.5,
+          "displayValue": "Est savings of 10 ms",
+          "metricSavings": {},
+          "resources": [
+            {
+              "name": "inter-latin-400-normal-C38fXH4l.woff2"
+            }
+          ]
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 5,468 KiB",
+          "metricSavings": {
+            "LCP": 4300
+          },
+          "resources": [
+            {
+              "name": "hero.jpg",
+              "wastedBytes": 5535056
+            },
+            {
+              "name": "ad-banner.jpg",
+              "wastedBytes": 63874
+            }
+          ]
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "metricSavings": {},
+          "resources": [
+            {
+              "name": "hero.jpg"
+            }
+          ]
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 40 ms",
+          "metricSavings": {
+            "FCP": 50
+          },
+          "resources": [
+            {
+              "name": "legacy-theme.css"
+            },
+            {
+              "name": "analytics.js"
+            },
+            {
+              "name": "index-CvXz4mHm.css"
+            }
+          ]
+        }
+      ]
+    },
+    "analysis": {
+      "coreWebVitals": "",
+      "performanceOpportunities": "",
+      "diagnostics": ""
+    }
+  },
+  "codeAnalysis": {
+    "critical": [],
+    "warnings": [],
+    "suggestions": [],
+    "findings": [
+      {
+        "file": "src/App.tsx",
+        "startLine": 22,
+        "endLine": 29,
+        "severity": "critical",
+        "title": "Hero image is lazy-loaded and 4000px wide",
+        "description": "The above-the-fold hero.jpg is the LCP element but has loading=\"lazy\", so the browser waits for layout before it starts the download. The file is a 4000x2667 JPEG shown at about 343px wide.",
+        "impact": "Delays Largest Contentful Paint and downloads several megabytes the page never shows.",
+        "solution": "Load the hero eagerly with high fetch priority, and serve resized WebP or AVIF variants through srcset.",
+        "codeExample": "<img\n  src=\"/hero-800.webp\"\n  srcSet=\"/hero-800.webp 800w, /hero-1600.webp 1600w\"\n  sizes=\"(max-width: 960px) 100vw, 960px\"\n  width={1600}\n  height={1067}\n  fetchPriority=\"high\"\n  alt=\"Hikers on a ridge at sunrise\"\n  className=\"hero-img\"\n/>"
+      },
+      {
+        "file": "src/App.tsx",
+        "startLine": 11,
+        "endLine": 20,
+        "severity": "critical",
+        "title": "Promo banner appears late without reserved space",
+        "description": "The ad-banner.jpg image renders 500 ms after mount and has no width or height, so everything below it moves down when it appears.",
+        "impact": "Causes a large layout shift above the hero and raises Cumulative Layout Shift.",
+        "solution": "Reserve the banner slot from the first render and give the image explicit dimensions.",
+        "codeExample": "<div className=\"ad-slot\" style={{ aspectRatio: \"343 / 172\" }}>\n  {promo && (\n    <img src=\"/ad-banner.jpg\" width={686} height={344} alt=\"Winter sale: 30% off\" className=\"ad\" />\n  )}\n</div>"
+      },
+      {
+        "file": "src/main.tsx",
+        "startLine": 7,
+        "endLine": 7,
+        "severity": "critical",
+        "title": "Search index is built synchronously before the first render",
+        "description": "buildSearchIndex() loops over 1,000,000 generated descriptions on the main thread before createRoot().render() runs.",
+        "impact": "Blocks the main thread for seconds during startup, which raises Total Blocking Time and delays interactivity.",
+        "solution": "Render first and build the index lazily when the user focuses the search box, or move it to a Web Worker.",
+        "codeExample": "createRoot(document.getElementById('root')!).render(<App />);\n\n// Build on first use instead of at startup.\nlet index: SearchIndex | undefined;\nexport const getSearchIndex = () => (index ??= buildSearchIndex());"
+      },
+      {
+        "file": "index.html",
+        "startLine": 8,
+        "endLine": 8,
+        "severity": "critical",
+        "title": "Analytics script blocks rendering",
+        "description": "vendor/analytics.js is a classic script in the head with no async or defer, so parsing stops until it downloads and runs.",
+        "impact": "Delays First Contentful Paint on every page load.",
+        "solution": "Load the analytics script with defer, or inject it after the page has loaded.",
+        "codeExample": "<script src=\"/vendor/analytics.js\" defer></script>"
+      },
+      {
+        "file": "index.html",
+        "startLine": 7,
+        "endLine": 7,
+        "severity": "warning",
+        "title": "Unused legacy stylesheet blocks rendering",
+        "description": "legacy-theme.css is linked in the head and almost none of its rules match the page.",
+        "impact": "Adds a render-blocking request and about 15 KiB of CSS the page does not use.",
+        "solution": "Remove the stylesheet, or move the few rules the page needs into styles.css.",
+        "codeExample": "<!-- Remove: <link rel=\"stylesheet\" href=\"/legacy-theme.css\" /> -->"
+      },
+      {
+        "file": "src/App.tsx",
+        "startLine": 2,
+        "endLine": 2,
+        "severity": "warning",
+        "title": "Full lodash bundle imported for one helper",
+        "description": "import _ from 'lodash' pulls the whole library into the main bundle to call _.startCase once.",
+        "impact": "Adds unused JavaScript that the browser must download, parse and compile.",
+        "solution": "Import the single function, or replace it with a small local helper.",
+        "codeExample": "import startCase from 'lodash/startCase';\n\n<li key={name}>{startCase(name)}</li>"
+      },
+      {
+        "file": "src/styles.css",
+        "startLine": 1,
+        "endLine": 4,
+        "severity": "suggestion",
+        "title": "Web font has no font-display rule",
+        "description": "The @font-face rule for Trail Sans sets no font-display, so text can stay invisible while the font loads.",
+        "impact": "Can delay visible text on slow connections.",
+        "solution": "Add font-display: swap to the @font-face rule.",
+        "codeExample": "@font-face {\n  font-family: 'Trail Sans';\n  src: url('@fontsource/inter/files/inter-latin-400-normal.woff2') format('woff2');\n  font-display: swap;\n}"
+      }
+    ]
+  },
+  "metadata": {
+    "timestamp": "2026-12-06T04:42:10.285Z",
+    "duration": 0,
+    "config": {},
+    "mode": "scan",
+    "sample": true
+  }
+}

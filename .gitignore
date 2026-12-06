@@ -36,6 +36,7 @@ test-local/
 
 performance-report-*
 examples/**/package-lock.json
+!examples/slow-app/package-lock.json
 
 # PerfLens local state
 .perflens-cache*
@@ -44,3 +45,5 @@ examples/**/package-lock.json
 
 # Private planning docs
 private_docs/
+# PerfLens eval run output
+eval/results/

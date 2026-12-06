@@ -7,7 +7,7 @@ import prettier from 'eslint-config-prettier';
 export default [
   { files: ['**/*.{js,mjs,cjs,ts}'] },
   { languageOptions: { globals: globals.browser } },
-  { ignores: ['node_modules', 'dist', 'build', 'coverage', '**/*.test.ts'] },
+  { ignores: ['node_modules', '**/dist', 'build', 'coverage', '**/*.test.ts'] },
   pluginJs.configs.recommended,
   ...tseslint.configs.recommended,
   prettier,
