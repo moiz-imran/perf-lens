@@ -154,7 +154,7 @@ PerfLens is measured against [`examples/slow-app`](examples/slow-app), a small R
 
 **Method**
 
-1. The fixture is served as a production build. With PerfLens's default mobile settings (4x CPU, fast 3G, simulated throttling) Lighthouse scores it 44–45 out of 100.
+1. The fixture is served as a production build. With PerfLens's default mobile settings (4x CPU, fast 3G, simulated throttling) Lighthouse scored it between 44 and 52 out of 100 across runs.
 2. It has 7 planted problems that Lighthouse reports: a lazy, oversized LCP image, a render-blocking stylesheet, a render-blocking script, a full lodash import, a late promo image without dimensions, a long startup task and a `@font-face` without `font-display`. It also has 2 decoys: code that looks slow but costs microseconds.
 3. [`expected.json`](examples/slow-app/expected.json) lists each problem's file, line range and Lighthouse audits.
 4. Each run scans the fixture with `--format json`. A finding counts for a problem when its file is the same and its line range overlaps. A finding that overlaps several problems counts only for the one it overlaps most (a tie goes to the problem listed first), even when that problem is already found. Several findings on one problem count once. Findings on a decoy and findings that match nothing are counted separately.
@@ -163,20 +163,22 @@ PerfLens is measured against [`examples/slow-app`](examples/slow-app), a small R
 
 **Results**
 
-> **Not yet run.** The table below is a placeholder with no measured values.
+Measured on 2026-12-06 with PerfLens 3.0.0 and `@anthropic-ai/sdk` 1.17. Each row is one run.
 
-| Mode  | Model             | Found | Decoy hits | Unmatched | Cost |
-| ----- | ----------------- | ----- | ---------- | --------- | ---- |
-| scan  | claude-haiku-5-5  | – / 7 | –          | –         | –    |
-| scan  | claude-sonnet-5-5 | – / 7 | –          | –         | –    |
-| scan  | claude-opus-5-5   | – / 7 | –          | –         | –    |
-| agent | claude-haiku-5-5  | – / 7 | –          | –         | –    |
-| agent | claude-sonnet-5-5 | – / 7 | –          | –         | –    |
-| agent | claude-opus-5-5   | – / 7 | –          | –         | –    |
+| Mode  | Model             | Found | Missed                                         | Decoy hits | Unmatched | Cost  |
+| ----- | ----------------- | ----- | ---------------------------------------------- | ---------- | --------- | ----- |
+| scan  | claude-haiku-5-5  | 7 / 7 | –                                              | 0          | 1         | $0.02 |
+| scan  | claude-sonnet-5-5 | 7 / 7 | –                                              | 0          | 1         | $0.37 |
+| scan  | claude-opus-5-5   | 7 / 7 | –                                              | 0          | 3         | $0.99 |
+| agent | claude-haiku-5-5  | 6 / 7 | `font-no-display`                              | 0          | 0         | $0.02 |
+| agent | claude-sonnet-5-5 | 6 / 7 | `render-blocking-script`                       | 1          | 0         | $0.40 |
+| agent | claude-opus-5-5   | 5 / 7 | `render-blocking-script`, `lodash-full-import` | 0          | 0         | $0.91 |
+
+Every batch scan found all 7 problems. The agent runs missed 1 or 2, and one agent run flagged a decoy. Results change between runs: an earlier Haiku agent run on the same day found 5 of 7, not 6. Treat one run per row as a sample, not an average.
 
 **Run it yourself.** `bash eval/run.sh` builds and serves the fixture, makes the six billed runs and prints the scored table. Results go to `eval/results/`. To score saved results without any API call, run `npx tsx eval/report.ts examples/slow-app/expected.json <result.json>...`. To see the fixture's Lighthouse result alone, serve it and run `npx tsx eval/lighthouse.ts`.
 
-**Expected cost: about $1.60 for all six runs.** This is an estimate, not a measurement. The fixture is 7 small files (about 1K tokens of code). With the prompt and the Lighthouse context, one batch scan is assumed to send about 15K input tokens and return about 5K output tokens, over 2 calls. One agent run is assumed to send about 150K input tokens in total, over about 15 tool turns, and return about 15K output tokens. At the prices above: scan $0.004 (Haiku), $0.08 (Sonnet), $0.16 (Opus). Agent $0.02 (Haiku), $0.45 (Sonnet), $0.90 (Opus). Prompt caching lowers the agent input cost. The worst case is an Opus agent run that uses all 25 turns at the 16K output limit, which costs about $8 in output tokens alone.
+**Measured cost: $2.71 for all six runs.** Each run made 6 or 7 calls and returned 22K to 38K output tokens. Batch scans sent about 21K uncached input tokens and agent runs 71K to 81K, with prompt caching on the rest. The worst case is an Opus agent run that uses all 25 turns at the 16K output limit, which costs about $8 in output tokens alone.
 
 ## FAQ
 
