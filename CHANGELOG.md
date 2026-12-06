@@ -1,3 +1,10 @@
+## [2.1.1](https://github.com/moiz-imran/perf-lens/compare/v2.1.0...v2.1.1) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies to close Dependabot alerts ([#19](https://github.com/moiz-imran/perf-lens/issues/19)) ([657a0af](https://github.com/moiz-imran/perf-lens/commit/657a0af6fd555058d9a0edbbb524d017bcd0edef))
+
 # [2.1.0](https://github.com/moiz-imran/perf-lens/compare/v2.0.2...v2.1.0) (2026-12-06)
 
 
