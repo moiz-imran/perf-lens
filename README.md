@@ -1,31 +1,18 @@
 # PerfLens 🔍
 
+PerfLens is a Node.js CLI that runs Lighthouse on your running frontend app, then uses Claude to find the source code behind each problem and propose a fix.
+
 **Lighthouse finds the slow pages. PerfLens finds the slow code.**
 
 [![CI](https://github.com/moiz-imran/perf-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/moiz-imran/perf-lens/actions/workflows/ci.yml)
 [![npm version](https://badge.fury.io/js/perf-lens.svg)](https://badge.fury.io/js/perf-lens)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node Version](https://img.shields.io/node/v/perf-lens)](https://nodejs.org)
-
-PerfLens runs Lighthouse against your dev server, then puts Claude to work on your _source code_ with those results as evidence. The report reads like a code review: "this `useEffect` in `ProductGrid.tsx:47` refetches on every render," with severity, impact, and corrected code for each finding. Every file/line location is checked against the actual file before it reaches the report, and `--fail-on critical` turns the scan into a CI gate.
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/moiz-imran/perf-lens/badge)](https://scorecard.dev/viewer/?uri=github.com/moiz-imran/perf-lens)
 
 ![perf-lens HTML report](https://raw.githubusercontent.com/moiz-imran/perf-lens/main/docs/report.png)
 
-## How it works
-
-Two analysis modes share the same finding schema and report pipeline:
-
-**Scan mode (default)** — files are prioritized, batched, and sent to Claude with the Lighthouse context. Findings come back through [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) (a zod schema enforced by the API), so results are typed and validated rather than scraped out of prose. Every reported file/line location is verified against the actual file before it reaches the report.
-
-**Agent mode (`--agent`)** — instead of being handed files, the model investigates the codebase itself through a hand-rolled tool-use loop (`list_files`, `read_file`, `grep`), forms hypotheses from the Lighthouse data, reads the relevant code, and submits findings via a final `report_findings` tool call. Tool access is sandboxed to the target directory.
-
-Under the hood:
-
-- **Structured outputs** via `messages.parse()` + zod — schema-guaranteed JSON findings
-- **Agentic tool use** — multi-turn investigation loop with strict tool schemas, ending in a `report_findings` call
-- **Prompt caching** — the stable system prefix (expert prompt + Lighthouse context) is cached across batch calls
-- **Result caching** — unchanged file batches are never re-analyzed (`.perflens-cache.json`, content-hash keyed)
-- **Cost tracking** — every scan ends with a token + estimated cost summary
+PerfLens runs Lighthouse against your dev server, then puts Claude to work on your _source code_ with those results as evidence. The report reads like a code review: "this `useEffect` in `ProductGrid.tsx:47` refetches on every render," with severity, impact, and corrected code for each finding. Every file/line location is checked against the actual file before it reaches the report, and `--fail-on critical` turns the scan into a CI gate.
 
 ## Installation
 
@@ -148,6 +135,31 @@ The default model is `claude-opus-5-5` (deepest analysis, $4 / $20 per million i
 - **HTML** — one self-contained file with no network requests. It shows the score and core metrics with their thresholds, a fix-first list, and each finding with the Lighthouse audits that name its files (or a source-only label). Findings filter by severity and file. It has light and dark themes and a print style. Run `npm run report:sample` in a clone to render a sample.
 - **JSON** (`--format json`) — findings, mode, model and token usage with cost, for scripts and the eval harness. The config is left out because it can hold the API key.
 
+## How it works
+
+Two analysis modes share the same finding schema and report pipeline:
+
+**Scan mode (default)** — files are prioritized, batched, and sent to Claude with the Lighthouse context. Findings come back through [structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) (a zod schema enforced by the API), so results are typed and validated rather than scraped out of prose. Every reported file/line location is verified against the actual file before it reaches the report.
+
+**Agent mode (`--agent`)** — instead of being handed files, the model investigates the codebase itself through a hand-rolled tool-use loop (`list_files`, `read_file`, `grep`), forms hypotheses from the Lighthouse data, reads the relevant code, and submits findings via a final `report_findings` tool call. Tool access is sandboxed to the target directory.
+
+Under the hood:
+
+- **Structured outputs** via `messages.parse()` + zod — schema-guaranteed JSON findings
+- **Agentic tool use** — multi-turn investigation loop with strict tool schemas, ending in a `report_findings` call
+- **Prompt caching** — the stable system prefix (expert prompt + Lighthouse context) is cached across batch calls
+- **Result caching** — unchanged file batches are never re-analyzed (`.perflens-cache.json`, content-hash keyed)
+- **Cost tracking** — every scan ends with a token + estimated cost summary
+
+### Known limits
+
+- Lighthouse audits one page: `http://localhost:<port>/`. Other routes are not measured.
+- It needs a running dev or preview server, Chrome, and an Anthropic API key. Every scan is a paid API call.
+- Anthropic is the only AI provider.
+- Results change between runs, more so in agent mode (see [Evaluation](#evaluation)). Findings are suggestions to review, not verified fixes.
+- Scan mode skips files over 100KB by default (`--max-size`). Agent mode stops after 25 turns.
+- In agent mode, ignore patterns filter `list_files` and `grep`, but `read_file` can still open an ignored file if the model names its path.
+
 ## Evaluation
 
 PerfLens is measured against [`examples/slow-app`](examples/slow-app), a small React + Vite shop page with known problems.
@@ -192,21 +204,27 @@ Lighthouse measures and points at _resources_ (bundles, requests, images). PerfL
 You bring your own Anthropic API key and pay per scan; there's no service in the middle. Exact token usage and estimated cost are printed after every scan. In scan mode, result caching means re-scans only pay for changed files, and you can set `ai.model` to `claude-haiku-5-5` for cheap scans.
 
 **Where does my code go?**
-Directly to the Anthropic API, nowhere else. In agent mode, the model's file access is sandboxed to the target directory. Use `.perflensignore` to exclude anything you don't want analyzed.
+Directly to the Anthropic API, nowhere else. In agent mode, the model's file access is sandboxed to the target directory. Use `.perflensignore` to exclude anything you don't want analyzed. In agent mode this is not a hard boundary (see [Known limits](#known-limits)).
 
 ## Development
 
 AI coding agents should read [`AGENTS.md`](AGENTS.md) first.
 
 ```bash
-npm install
-npm run build      # tsc + prompt templates
-npm test           # vitest
-npm run typecheck
+npm ci
 npm run lint
+npm run format:check
+npm run typecheck
+npm test               # vitest
+npm run build          # tsc + prompt templates
+npm run report:sample  # render a sample HTML report, no API call
 ```
 
 Releases are automated with semantic-release on `main`.
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to send a change. Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
