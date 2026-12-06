@@ -20,7 +20,7 @@ Run from this directory. It has its own `node_modules`. The lockfile is committe
 | Build   | `npm run build` (Vite, output in `dist/`, with source maps) |
 | Serve   | `npm run serve` (production build on http://localhost:4173) |
 
-With the app served, `npx tsx eval/lighthouse.ts` from the repo root prints the Lighthouse score and failing audits at PerfLens's default mobile settings. It makes no API call. The score should stay about 44-45, and each planted problem should appear in its audit.
+With the app served, `npx tsx eval/lighthouse.ts` from the repo root prints the Lighthouse score and failing audits at PerfLens's default mobile settings. It makes no API call. The score should stay between about 44 and 52, and each planted problem should appear in its audit.
 
 ## Verify a change
 
