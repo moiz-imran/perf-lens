@@ -137,7 +137,7 @@ The release process is automated through GitHub Actions and will:
 ### Style Guide
 
 - TypeScript for all new code
-- Use ESLint and Prettier for code formatting
+- Use oxlint and oxfmt for linting and formatting
 - Follow existing code style and patterns
 - Add appropriate comments for complex logic
 - Use meaningful variable and function names

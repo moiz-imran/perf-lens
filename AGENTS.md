@@ -53,7 +53,7 @@ The API key comes from `PERF_LENS_ANTHROPIC_API_KEY`, then `ANTHROPIC_API_KEY`, 
 
 - TypeScript, `strict`, target ES2020. ES modules (`"type": "module"`, NodeNext resolution).
 - Relative imports end in `.js` even from `.ts` files (`import { x } from './cost.js'`).
-- Prettier: single quotes, semicolons, width 100, `trailingComma: es5`, `arrowParens: avoid`.
+- oxfmt (`.oxfmtrc.json`): single quotes, semicolons, width 100, `trailingComma: es5`, `arrowParens: avoid`.
 - camelCase files and functions, PascalCase types, UPPER_SNAKE_CASE constants.
 - Tests sit next to the code as `*.test.ts` and use vitest.
 - Config is validated with zod in `src/utils/config.ts`. A new config field needs the type in `src/types/config.ts` and the schema entry.
