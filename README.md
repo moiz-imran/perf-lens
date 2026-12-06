@@ -35,7 +35,7 @@ npm install --save-dev perf-lens
 npm install -g perf-lens
 ```
 
-Requires Node.js ≥ 20 and Chrome (for Lighthouse).
+Requires Node.js 22.19 or later on the 22.x line, or Node.js 24 or later, and Chrome (for Lighthouse).
 
 ## Quick start
 
