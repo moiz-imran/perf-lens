@@ -26,7 +26,7 @@ export function createScanCommand(): Command {
     .option('-o, --output <path>', 'Output file path for the report')
     .option('--format <type>', 'Output format (md, html or json)')
     .option('--mobile', 'Enable mobile emulation')
-    .option('--cpu-throttle <number>', 'CPU throttle percentage')
+    .option('--cpu-throttle <number>', 'CPU slowdown multiplier')
     .option('--network-throttle <type>', 'Network throttle type (slow3G, fast3G, 4G, none)')
     .option('-m, --model <id>', 'Anthropic model ID for this run (overrides ai.model)', id => {
       // Same check as ai.model in the config file.
