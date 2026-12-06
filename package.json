@@ -22,7 +22,6 @@
     "format:check": "oxfmt --check",
     "typecheck": "tsc --noEmit && tsc --noEmit -p eval/tsconfig.json",
     "prepare": "husky",
-    "semantic-release": "semantic-release",
     "test": "vitest run",
     "test:watch": "vitest",
     "report:sample": "tsx scripts/render-sample-report.ts"
@@ -77,15 +76,10 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/git": "^10.0.1",
-    "@semantic-release/github": "^12.0.9",
-    "@semantic-release/npm": "^13.1.5",
     "@types/node": "^24.3.0",
     "husky": "^9.1.7",
     "oxfmt": "0.81.0",
     "oxlint": "^1.96.0",
-    "semantic-release": "^25.0.5",
     "tsx": "^4.20.5",
     "typescript": "^5.9.2",
     "vitest": "^4.1.12"
@@ -108,27 +102,5 @@
     "lodash-es": "^4.18.1",
     "handlebars": "^4.7.10",
     "flatted": "^3.4.2"
-  },
-  "release": {
-    "branches": [
-      "main"
-    ],
-    "plugins": [
-      "@semantic-release/commit-analyzer",
-      "@semantic-release/release-notes-generator",
-      "@semantic-release/changelog",
-      "@semantic-release/npm",
-      "@semantic-release/github",
-      [
-        "@semantic-release/git",
-        {
-          "assets": [
-            "package.json",
-            "CHANGELOG.md"
-          ],
-          "message": "chore(release): ${nextRelease.version} [skip ci]\n\n${nextRelease.notes}"
-        }
-      ]
-    ]
   }
 }
