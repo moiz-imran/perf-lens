@@ -1,3 +1,10 @@
+# [3.1.0](https://github.com/moiz-imran/perf-lens/compare/v3.0.0...v3.1.0) (2026-12-06)
+
+
+### Features
+
+* **deps:** move to @anthropic-ai/sdk 1.x and publish measured eval results ([#28](https://github.com/moiz-imran/perf-lens/issues/28)) ([16f2184](https://github.com/moiz-imran/perf-lens/commit/16f2184b60ee29c8aab3d07d298d5a6384c89687))
+
 # [3.0.0](https://github.com/moiz-imran/perf-lens/compare/v2.1.1...v3.0.0) (2026-12-06)
 
 
