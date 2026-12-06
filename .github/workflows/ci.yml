@@ -2,14 +2,12 @@ name: CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 permissions:
   contents: read
-  pull-requests: read
-  checks: write
 
 jobs:
   build:
@@ -20,32 +18,34 @@ jobs:
         node-version: [22.x, 24.x]
 
     steps:
-    - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-    - name: Use Node.js ${{ matrix.node-version }}
-      uses: actions/setup-node@v7
-      with:
-        node-version: ${{ matrix.node-version }}
-        cache: 'npm'
-        cache-dependency-path: package-lock.json
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: 'npm'
+          cache-dependency-path: package-lock.json
 
-    - name: Install dependencies
-      run: npm ci
+      - name: Install dependencies
+        run: npm ci
 
-    # Shipped dependencies only. Dev tooling findings are left to Dependabot.
-    - name: Audit runtime dependencies
-      run: npm audit --omit=dev --audit-level=high
+      # Shipped dependencies only. Dev tooling findings are left to Dependabot.
+      - name: Audit runtime dependencies
+        run: npm audit --omit=dev --audit-level=high
 
-    - name: Lint
-      run: |
-        npm run lint
-        npm run format:check
+      - name: Lint
+        run: |
+          npm run lint
+          npm run format:check
 
-    - name: Type check
-      run: npm run typecheck
+      - name: Type check
+        run: npm run typecheck
 
-    - name: Test
-      run: npm test
+      - name: Test
+        run: npm test
 
-    - name: Build
-      run: npm run build
+      - name: Build
+        run: npm run build

@@ -1,32 +1,14 @@
-## Description
+## What changed
 
-<!-- Please include a summary of the changes and which issue is fixed. -->
+<!-- What this PR changes and why. Link the issue if there is one: Fixes #123 -->
 
-Fixes # (issue)
+## How it was tested
 
-## Type of change
+<!-- Tests you added or ran, and any manual check. Do not run paid API scans for a PR. -->
 
-<!-- Please delete options that are not relevant. -->
+## Checklist
 
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] Documentation update
-
-## How Has This Been Tested?
-
-<!-- Please describe the tests that you ran to verify your changes. -->
-
-- [ ] Unit Tests
-- [ ] Integration Tests
-- [ ] Manual Testing
-
-## Checklist:
-
-- [ ] My code follows the style guidelines of this project
-- [ ] I have performed a self-review of my code
-- [ ] I have commented my code, particularly in hard-to-understand areas
-- [ ] I have made corresponding changes to the documentation
-- [ ] My changes generate no new warnings
-- [ ] I have added tests that prove my fix is effective or that my feature works
-- [ ] New and existing unit tests pass locally with my changes
+- [ ] The PR title is a Conventional Commit (`feat:`, `fix(scope):`, `docs:` ...)
+- [ ] `npm run lint`, `npm run format:check`, `npm run typecheck`, `npm test` and `npm run build` pass
+- [ ] Tests cover the change, or it needs none
+- [ ] Docs are updated if behavior or options changed
