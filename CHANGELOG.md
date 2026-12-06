@@ -1,3 +1,15 @@
+# [3.0.0](https://github.com/moiz-imran/perf-lens/compare/v2.1.1...v3.0.0) (2026-12-06)
+
+
+### Features
+
+* require Node 22.19 or later ([#26](https://github.com/moiz-imran/perf-lens/issues/26)) ([73adaa9](https://github.com/moiz-imran/perf-lens/commit/73adaa9babbbb67bb7a9662f80589fc446f43997))
+
+
+### BREAKING CHANGES
+
+* perf-lens now requires Node ^22.19 or >=24.
+
 ## [2.1.1](https://github.com/moiz-imran/perf-lens/compare/v2.1.0...v2.1.1) (2026-12-06)
 
 
