@@ -1,3 +1,10 @@
+# [2.1.0](https://github.com/moiz-imran/perf-lens/compare/v2.0.2...v2.1.0) (2026-12-06)
+
+
+### Features
+
+* add eval harness, --model flag and a redesigned HTML report ([#17](https://github.com/moiz-imran/perf-lens/issues/17)) ([f637512](https://github.com/moiz-imran/perf-lens/commit/f637512dbca2ecb811ab27c254338f40b6590003))
+
 ## [2.0.2](https://github.com/moiz-imran/perf-lens/compare/v2.0.1...v2.0.2) (2026-07-03)
 
 
