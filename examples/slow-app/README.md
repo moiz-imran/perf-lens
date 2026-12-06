@@ -10,7 +10,7 @@ npm run build
 npm run serve   # http://localhost:4173
 ```
 
-With PerfLens's default mobile settings, Lighthouse scores the production build 44–45.
+With PerfLens's default mobile settings, Lighthouse scored the production build between 44 and 52 across runs.
 
 ## Planted problems
 

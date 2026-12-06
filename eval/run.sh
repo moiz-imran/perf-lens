@@ -3,7 +3,7 @@
 # against examples/slow-app, then scores the six results.
 #
 # This makes six real, billed Anthropic API runs. See "Evaluation" in README.md
-# for the cost estimate. Needs ANTHROPIC_API_KEY (or `perf-lens config set-key`).
+# for the measured cost. Needs PERF_LENS_ANTHROPIC_API_KEY, ANTHROPIC_API_KEY or `perf-lens config set-key`.
 #
 #   bash eval/run.sh [out-dir]          # default out-dir: eval/results/<timestamp>
 set -euo pipefail
