@@ -79,10 +79,7 @@ export function createScanCommand(): Command {
         if (options.cpuThrottle) config.lighthouse!.throttling!.cpu = parseInt(options.cpuThrottle);
         if (options.networkThrottle)
           config.lighthouse!.throttling!.network = options.networkThrottle as
-            | 'slow3G'
-            | 'fast3G'
-            | '4G'
-            | 'none';
+            'slow3G' | 'fast3G' | '4G' | 'none';
         if (options.timeout) config.lighthouse!.timeout = parseInt(options.timeout);
         if (options.retries) config.lighthouse!.retries = parseInt(options.retries);
 
