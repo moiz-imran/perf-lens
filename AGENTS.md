@@ -30,7 +30,7 @@ PerfLens (`perf-lens` on npm) is a Node.js CLI that runs a Lighthouse audit on a
 
 ## Commands
 
-Node 20 or later (`engines` in `package.json`). npm is the package manager.
+Node 22.19 or later on the 22.x line, or Node 24 or later (`engines` in `package.json`). npm is the package manager.
 
 | Task                                        | Command                                                                                                         |
 | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |

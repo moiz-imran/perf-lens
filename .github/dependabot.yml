@@ -7,6 +7,10 @@ updates:
     commit-message:
       prefix: fix(deps)
       prefix-development: chore(deps)
+    # Major bumps are done on purpose. Security updates still open their own PRs.
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
     groups:
       minor-and-patch:
         update-types: [minor, patch]

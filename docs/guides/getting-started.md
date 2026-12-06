@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Node.js 20 or later
+- Node.js 22.19 or later on the 22.x line, or Node.js 24 or later
 - Chrome, which Lighthouse uses
 - A running development server
 - An Anthropic API key. PerfLens supports only Anthropic.
