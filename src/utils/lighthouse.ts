@@ -664,49 +664,14 @@ function parseSizeString(size: string): number {
 }
 
 /**
- * Runs Lighthouse performance analysis on the development server
- * @param {LighthouseConfig & { bundleThresholds?: BundleThresholds, performanceThresholds?: PerformanceThresholds, ai?: AIModelConfig } & GlobalConfig} config - Configuration options for Lighthouse analysis
- * @returns {Promise<{ metrics: string, report: string, analysis: { coreWebVitals: string, performanceOpportunities: string, diagnostics: string }, fullReport: Result }>} Object containing formatted metrics, report, AI analysis, and full Lighthouse result
+ * Lighthouse flags for PerfLens's emulation and throttling settings. Exported so the
+ * eval harness can run the same audit without the AI step.
  */
-export async function runLighthouse(
-  config?: LighthouseConfig & {
-    bundleThresholds?: BundleThresholds;
-    performanceThresholds?: PerformanceThresholds;
-    ai?: AIModelConfig;
-  } & GlobalConfig
-): Promise<{
-  metrics: string;
-  report: string;
-  analysis: {
-    coreWebVitals: string;
-    performanceOpportunities: string;
-    diagnostics: string;
-  };
-  fullReport: Result;
-}> {
-  // Check for running dev server
-  const port = config?.port || (await findDevServer());
-  if (!port) {
-    throw new Error(
-      chalk.red('\nNo development server detected!') +
-        '\nPlease ensure your development server is running.' +
-        '\nTypical commands to start a dev server:' +
-        '\n- npm run dev' +
-        '\n- yarn dev' +
-        '\n- pnpm dev'
-    );
-  }
-
-  const chrome = await chromeLauncher.launch({ chromeFlags: ['--headless'] });
-  let retryCount = 0;
-  const maxRetries = config?.retries || 3;
-  const timeout = config?.timeout || 30000; // 30 seconds default timeout
-
-  const options: Flags = {
+export function lighthouseFlags(config?: LighthouseConfig): Flags {
+  return {
     logLevel: 'error' as const,
     output: 'json' as const,
     onlyCategories: ['performance'],
-    port: chrome.port,
     formFactor: config?.mobileEmulation ? 'mobile' : ('desktop' as const),
     screenEmulation: config?.mobileEmulation
       ? {
@@ -759,6 +724,48 @@ export async function runLighthouse(
               }),
     },
   };
+}
+
+/**
+ * Runs Lighthouse performance analysis on the development server
+ * @param {LighthouseConfig & { bundleThresholds?: BundleThresholds, performanceThresholds?: PerformanceThresholds, ai?: AIModelConfig } & GlobalConfig} config - Configuration options for Lighthouse analysis
+ * @returns {Promise<{ metrics: string, report: string, analysis: { coreWebVitals: string, performanceOpportunities: string, diagnostics: string }, fullReport: Result }>} Object containing formatted metrics, report, AI analysis, and full Lighthouse result
+ */
+export async function runLighthouse(
+  config?: LighthouseConfig & {
+    bundleThresholds?: BundleThresholds;
+    performanceThresholds?: PerformanceThresholds;
+    ai?: AIModelConfig;
+  } & GlobalConfig
+): Promise<{
+  metrics: string;
+  report: string;
+  analysis: {
+    coreWebVitals: string;
+    performanceOpportunities: string;
+    diagnostics: string;
+  };
+  fullReport: Result;
+}> {
+  // Check for running dev server
+  const port = config?.port || (await findDevServer());
+  if (!port) {
+    throw new Error(
+      chalk.red('\nNo development server detected!') +
+        '\nPlease ensure your development server is running.' +
+        '\nTypical commands to start a dev server:' +
+        '\n- npm run dev' +
+        '\n- yarn dev' +
+        '\n- pnpm dev'
+    );
+  }
+
+  const chrome = await chromeLauncher.launch({ chromeFlags: ['--headless'] });
+  let retryCount = 0;
+  const maxRetries = config?.retries || 3;
+  const timeout = config?.timeout || 30000; // 30 seconds default timeout
+
+  const options: Flags = { ...lighthouseFlags(config), port: chrome.port };
 
   const model = createModel(config?.ai);
 

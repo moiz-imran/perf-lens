@@ -1,0 +1,94 @@
+{
+  "fixture": "examples/slow-app",
+  "problems": [
+    {
+      "id": "hero-lazy-oversized",
+      "file": "src/App.tsx",
+      "lineStart": 22,
+      "lineEnd": 29,
+      "audits": [
+        "largest-contentful-paint",
+        "lcp-discovery-insight",
+        "image-delivery-insight",
+        "total-byte-weight"
+      ],
+      "description": "The LCP hero image is lazy-loaded and is a 5.5 MB 4000x2667 JPEG shown at about 343 px wide."
+    },
+    {
+      "id": "render-blocking-css",
+      "file": "index.html",
+      "lineStart": 7,
+      "lineEnd": 7,
+      "audits": ["render-blocking-insight", "unused-css-rules"],
+      "description": "A 144 KB legacy stylesheet that the page barely uses blocks first render."
+    },
+    {
+      "id": "render-blocking-script",
+      "file": "index.html",
+      "lineStart": 8,
+      "lineEnd": 8,
+      "audits": ["render-blocking-insight"],
+      "description": "A synchronous third-party analytics script in <head> blocks parsing and first render."
+    },
+    {
+      "id": "lodash-full-import",
+      "file": "src/App.tsx",
+      "lineStart": 2,
+      "lineEnd": 2,
+      "alsoAt": [{ "file": "src/App.tsx", "lineStart": 35, "lineEnd": 35 }],
+      "audits": ["unused-javascript"],
+      "description": "The whole lodash library is bundled to call _.startCase once."
+    },
+    {
+      "id": "unsized-late-promo",
+      "file": "src/App.tsx",
+      "lineStart": 11,
+      "lineEnd": 20,
+      "audits": [
+        "cumulative-layout-shift",
+        "layout-shifts",
+        "cls-culprits-insight",
+        "unsized-images"
+      ],
+      "description": "A promo image without width or height is inserted above the hero after load and pushes the page down."
+    },
+    {
+      "id": "startup-long-task",
+      "file": "src/main.tsx",
+      "lineStart": 7,
+      "lineEnd": 7,
+      "alsoAt": [{ "file": "src/search.ts", "lineStart": 8, "lineEnd": 19 }],
+      "audits": [
+        "total-blocking-time",
+        "max-potential-fid",
+        "bootup-time",
+        "mainthread-work-breakdown"
+      ],
+      "description": "A search index over 1,000,000 items is built synchronously before the first render."
+    },
+    {
+      "id": "font-no-display",
+      "file": "src/styles.css",
+      "lineStart": 1,
+      "lineEnd": 4,
+      "audits": ["font-display-insight"],
+      "description": "The @font-face rule has no font-display, so text stays invisible while the font loads."
+    }
+  ],
+  "decoys": [
+    {
+      "id": "decoy-json-clone",
+      "file": "src/config.ts",
+      "lineStart": 8,
+      "lineEnd": 8,
+      "description": "JSON.parse(JSON.stringify()) on a 3-key object, once at startup. Costs microseconds."
+    },
+    {
+      "id": "decoy-nested-loop",
+      "file": "src/Nav.tsx",
+      "lineStart": 6,
+      "lineEnd": 10,
+      "description": "A nested loop over 5 links x 2 names. Ten comparisons per render."
+    }
+  ]
+}

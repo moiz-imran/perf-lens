@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'Trail Sans';
+  src: url('@fontsource/inter/files/inter-latin-400-normal.woff2') format('woff2');
+}
+
+body {
+  font-family: 'Trail Sans', sans-serif;
+  color: #1d2a22;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.nav-hot {
+  color: #b3261e;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+}
+
+.ad {
+  width: 100%;
+}
+
+.products li {
+  padding: 8px 0;
+  font-size: 18px;
+}
+
+.note {
+  color: #5c6b62;
+}

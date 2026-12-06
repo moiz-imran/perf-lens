@@ -82,7 +82,7 @@ export interface LighthouseConfig {
 export interface OutputConfig {
   directory?: string;
   filename?: string;
-  format?: 'md' | 'html';
+  format?: 'md' | 'html' | 'json';
   includeTimestamp?: boolean;
 }
 

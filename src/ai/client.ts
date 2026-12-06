@@ -5,15 +5,17 @@ import { recordUsage } from './cost.js';
 import type { AIModelConfig } from '../types/config.js';
 
 /** Single source of truth for the default model. Override via config `ai.model`. */
-export const DEFAULT_MODEL = 'claude-opus-4-8';
+export const DEFAULT_MODEL = 'claude-opus-5-5';
 
 const DEFAULT_MAX_TOKENS = 16000;
 
-// Adaptive thinking is only supported on Claude 4.6+ models; older/smaller models reject it.
+// Adaptive thinking exists on Claude 4.6+ models. Older models reject it, so they get no field.
+// The 5.x models (Opus 5/5.5, Sonnet 5/5.5, Haiku 5.5, Fable) take it, and on 5.5 it is the
+// default, so sending it there changes nothing but makes the intent explicit.
 export function thinkingFor(
   model: string
 ): { thinking: Anthropic.ThinkingConfigParam } | undefined {
-  return /opus-4-[678]|sonnet-4-6|sonnet-5|fable/.test(model)
+  return /opus-4-[678]|sonnet-4-6|opus-5|sonnet-5|haiku-5-5|fable/.test(model)
     ? { thinking: { type: 'adaptive' } }
     : undefined;
 }

@@ -5,6 +5,7 @@ import chalk from 'chalk';
 import fg from 'fast-glob';
 import { z } from 'zod';
 import type Anthropic from '@anthropic-ai/sdk';
+import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 import { FindingsSchema, type Finding } from './schema.js';
 import { recordUsage } from './cost.js';
 import { thinkingFor, type AIClient } from './client.js';
@@ -265,20 +266,53 @@ export async function runAgentAnalysis(
   ];
 
   for (let turn = 0; turn < maxTurns; turn++) {
-    const finalTurn = turn === maxTurns - 1;
+    const lastTurn = turn === maxTurns - 1;
+    if (lastTurn) {
+      // Out of turns: no more tools, and the reply must be the findings JSON. Forced tool_choice
+      // returns a 400 on the 5.5 models, so tool_choice none plus a JSON output format does it.
+      const last = messages[messages.length - 1];
+      const note: Anthropic.TextBlockParam = {
+        type: 'text',
+        text: 'This is your last turn. Tools are now off. Reply with the findings you have.',
+      };
+      last.content =
+        typeof last.content === 'string'
+          ? [{ type: 'text', text: last.content }, note]
+          : [...last.content, note];
+    }
     const stream = anthropic.messages.stream({
       model,
       max_tokens: AGENT_MAX_TOKENS,
       ...thinkingFor(model),
       system,
       tools,
-      // Out of turns: force the report so the run always ends with findings
-      ...(finalTurn ? { tool_choice: { type: 'tool' as const, name: 'report_findings' } } : {}),
       messages,
+      ...(lastTurn
+        ? {
+            tool_choice: { type: 'none' as const },
+            output_config: { format: zodOutputFormat(FindingsSchema) },
+          }
+        : {}),
     });
     const response = await stream.finalMessage();
     recordUsage(model, response.usage);
     messages.push({ role: 'assistant', content: response.content });
+
+    if (lastTurn) {
+      const text = response.content.map(b => (b.type === 'text' ? b.text : '')).join('');
+      let json: unknown;
+      try {
+        json = JSON.parse(text);
+      } catch {
+        json = undefined;
+      }
+      const parsed = FindingsSchema.safeParse(json);
+      if (parsed.success) {
+        console.log(chalk.gray(`  📋 final report (${parsed.data.findings.length} findings)`));
+        return parsed.data.findings;
+      }
+      break;
+    }
 
     if (options.verbose) {
       for (const block of response.content) {

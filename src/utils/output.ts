@@ -5,6 +5,8 @@ import { Marked } from 'marked';
 import type { PerflensConfig } from '../types/index.js';
 import type { Finding } from '../ai/schema.js';
 import { generateHtmlReport } from './htmlReport.js';
+import type { getUsage } from '../ai/cost.js';
+import type { LighthouseSummary } from './reportEvidence.js';
 
 /** Escapes text before it lands in HTML. */
 function escapeHtml(text: string): string {
@@ -15,15 +17,42 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;');
 }
 
-// Markdown → HTML for AI-generated report prose. Two deliberate overrides:
+const NAMED_REFS: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
+
+/**
+ * Decodes HTML character references. marked keeps them as written in link hrefs, so
+ * `&amp;` must become `&` before the href is escaped once for the attribute.
+ * shortcut: only the five XML named references are decoded, add more if reports need them.
+ */
+function decodeCharRefs(text: string): string {
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (ref, body: string) => {
+    if (body[0] !== '#') return NAMED_REFS[body.toLowerCase()] ?? ref;
+    const code =
+      body[1].toLowerCase() === 'x' ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10);
+    return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : ref;
+  });
+}
+
+// Markdown → HTML for AI-generated report prose. Deliberate overrides:
 // - `html`: escape raw HTML tokens instead of passing them through, so model
 //   output can't inject markup into the report (secure-by-construction).
+// - `image`: render only the alt text, so the report never loads a remote image.
+// - `link`: keep only http(s) and `#` hrefs. Other schemes (`javascript:`) render as text.
 // - `heading`: shift levels down one (# → h2) to match the report's `.prose`
 //   CSS, which only styles h2–h6.
 const markdown = new Marked({
   renderer: {
     html(token) {
       return escapeHtml(token.text);
+    },
+    image(token) {
+      return escapeHtml(token.text);
+    },
+    link(token) {
+      const text = this.parser.parseInline(token.tokens);
+      const href = decodeCharRefs(token.href);
+      if (!/^(https?:\/\/|#)/i.test(href)) return text;
+      return `<a href="${escapeHtml(href)}" rel="noopener noreferrer">${text}</a>`;
     },
     heading(token) {
       const level = Math.min(token.depth + 1, 6);
@@ -36,6 +65,8 @@ export interface PerformanceReport {
   lighthouse: {
     metrics: string;
     report: string;
+    /** Structured run data for the HTML report: device, metrics and failing audits. */
+    summary?: LighthouseSummary;
     analysis: {
       coreWebVitals: string;
       performanceOpportunities: string;
@@ -53,6 +84,13 @@ export interface PerformanceReport {
     timestamp: string;
     duration: number;
     config: PerflensConfig;
+    mode?: 'scan' | 'agent';
+    model?: string;
+    usage?: ReturnType<typeof getUsage>;
+    /** PerfLens version that wrote the report. */
+    version?: string;
+    /** Set on the hand-written sample data, so the HTML report says it is not a real run. */
+    sample?: boolean;
   };
 }
 
@@ -127,15 +165,28 @@ export function formatMarkdownToHtml(text: string): string {
 }
 
 /**
+ * Machine-readable result: the structured findings plus run metadata, for CI and
+ * the eval harness. Leaves out `config`, which can hold the API key.
+ */
+export function generateJsonReport(data: PerformanceReport): string {
+  const { timestamp, duration, mode, model, usage } = data.metadata;
+  return JSON.stringify(
+    { timestamp, duration, mode, model, usage, findings: data.codeAnalysis.findings ?? [] },
+    null,
+    2
+  );
+}
+
+/**
  * Saves a performance report in the specified format
  * @param {PerformanceReport} data - The performance analysis data to save
- * @param {'md' | 'html'} format - The output format (markdown or HTML)
+ * @param {'md' | 'html' | 'json'} format - The output format
  * @param {string} [outputPath] - Optional path to save the report
  * @returns {string} The path where the report was saved
  */
 export function saveReport(
   data: PerformanceReport,
-  format: 'md' | 'html' = 'html',
+  format: 'md' | 'html' | 'json' = 'html',
   outputPath?: string
 ): string {
   const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
@@ -148,7 +199,12 @@ export function saveReport(
     fs.mkdirSync(outputDir, { recursive: true });
   }
 
-  const content = format === 'md' ? generateMarkdownReport(data) : generateHtmlReport(data);
+  const content =
+    format === 'md'
+      ? generateMarkdownReport(data)
+      : format === 'json'
+        ? generateJsonReport(data)
+        : generateHtmlReport(data);
 
   try {
     fs.writeFileSync(filePath, content);
