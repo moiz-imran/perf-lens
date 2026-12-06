@@ -52,10 +52,25 @@ describe('cost tracking', () => {
   });
 
   it('accumulates across calls', () => {
-    recordUsage('claude-haiku-5-5', usage()); // $0.10 + $0.50
+    recordUsage('claude-haiku-5-5', usage()); // 1M-token prompt: $0.50 + $2.50
     recordUsage('claude-haiku-5-5', usage()); // again
     expect(getCostSummary()).toContain('2 calls');
-    expect(getCostSummary()).toContain('$1.2000');
+    expect(getCostSummary()).toContain('$6.0000');
+  });
+
+  it('prices haiku 5.5 prompts up to 100K tokens at the lower rate card', () => {
+    recordUsage('claude-haiku-5-5', usage({ input_tokens: 100_000, output_tokens: 10_000 }));
+    // 100K at $0.10 + 10K at $0.50
+    expect(getCostSummary()).toContain('$0.0150');
+  });
+
+  it('prices haiku 5.5 prompts above 100K tokens, cache included, at the higher rate card', () => {
+    recordUsage(
+      'claude-haiku-5-5',
+      usage({ input_tokens: 20_000, output_tokens: 10_000, cache_read_input_tokens: 100_000 })
+    );
+    // 20K at $0.50 + 10K at $2.50 + 100K cache read at $0.05
+    expect(getCostSummary()).toContain('$0.0400');
   });
 
   it('reports unknown cost for unrecognized models', () => {

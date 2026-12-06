@@ -3,13 +3,20 @@ import type Anthropic from '@anthropic-ai/sdk';
 // USD per million tokens. Cache write (5m TTL) = 1.25x input. Cache read differs by model.
 // Matched by prefix in insertion order, so list longer IDs (claude-sonnet-5-5) before their
 // prefixes (claude-sonnet-5).
-// shortcut: Haiku 5.5 is priced at its <=100K-token-prompt tier ($0.50/$2.50 above), and its
-// cache-read rate is assumed at 0.1x input; update both if PerfLens prompts grow past 100K.
+// Haiku 5.5 has two rate cards: a prompt (input + cache read + cache write tokens) above 100K
+// tokens is billed at `longContext` rates. Its cache reads are 0.1x input on both cards.
 // shortcut: Opus 5 and Sonnet 5 cache reads are also assumed at 0.1x input (not in the price list).
-const PRICING: Record<string, { input: number; output: number; cacheRead: number }> = {
+type Rates = { input: number; output: number; cacheRead: number };
+const LONG_CONTEXT_THRESHOLD = 100_000;
+const PRICING: Record<string, Rates & { longContext?: Rates }> = {
   'claude-opus-5-5': { input: 4, output: 20, cacheRead: 0.2 },
   'claude-sonnet-5-5': { input: 2, output: 10, cacheRead: 0.1 },
-  'claude-haiku-5-5': { input: 0.1, output: 0.5, cacheRead: 0.01 },
+  'claude-haiku-5-5': {
+    input: 0.1,
+    output: 0.5,
+    cacheRead: 0.01,
+    longContext: { input: 0.5, output: 2.5, cacheRead: 0.05 },
+  },
   'claude-opus-5': { input: 5, output: 25, cacheRead: 0.5 },
   'claude-opus-4-8': { input: 5, output: 25, cacheRead: 0.5 },
   'claude-sonnet-5': { input: 2, output: 10, cacheRead: 0.2 },
@@ -42,11 +49,15 @@ export function recordUsage(model: string, usage: Anthropic.Usage): void {
   totals.cacheWriteTokens += cacheWrite;
   totals.calls += 1;
 
-  const pricing = PRICING[Object.keys(PRICING).find(id => model.startsWith(id)) ?? ''];
-  if (!pricing) {
+  const card = PRICING[Object.keys(PRICING).find(id => model.startsWith(id)) ?? ''];
+  if (!card) {
     totals.costKnown = false;
     return;
   }
+  const pricing =
+    card.longContext && input + cacheRead + cacheWrite > LONG_CONTEXT_THRESHOLD
+      ? card.longContext
+      : card;
   totals.costUsd +=
     (input * pricing.input +
       output * pricing.output +

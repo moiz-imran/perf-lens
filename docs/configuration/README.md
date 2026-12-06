@@ -60,7 +60,7 @@ export default {
       network: 'fast3G', // slow3G | fast3G | 4G | none
     },
     timeout: 30000, // ms
-    retries: 3, // 0-5
+    retries: 3, // Lighthouse attempts in total, 0-5 (0 means 3)
   },
 
   // Output configuration
@@ -86,7 +86,7 @@ A `.perflensignore` file in the same directory as the config file also adds to i
 
 ## Environment Variables
 
-Only the Anthropic API key comes from the environment. PerfLens reads the first one that is set:
+Only the Anthropic API key comes from the environment. If the config file sets `ai.apiKey`, PerfLens uses it and ignores the sources below. Otherwise PerfLens reads the first one that is set:
 
 1. `PERF_LENS_ANTHROPIC_API_KEY`
 2. `ANTHROPIC_API_KEY`
@@ -100,24 +100,24 @@ PerfLens also loads a `.env` file from the current directory.
 
 ## CLI Options
 
-| Option               | Description                          | Default                   |
-| -------------------- | ------------------------------------ | ------------------------- |
-| `-c, --config`       | Path to config file                  | search                    |
-| `-p, --port`         | Development server port              | auto-detect               |
-| `-t, --target`       | Target directory to scan             | current directory         |
-| `-f, --max-files`    | Maximum files to analyze             | 200                       |
-| `-b, --batch-size`   | Files per batch                      | 20                        |
-| `-s, --max-size`     | Maximum file size (KB)               | 100                       |
-| `-d, --batch-delay`  | Delay between batches (ms)           | 1000                      |
-| `-o, --output`       | Report output path                   | current directory         |
-| `--format`           | Output format (md/html/json)         | md                        |
-| `-m, --model`        | Model ID for this run                | `ai.model`                |
-| `--agent`            | Agent mode: the model reads the code | off                       |
-| `--fail-on`          | Exit 1 at or above this severity     | off                       |
-| `--no-cache`         | Skip the analysis result cache       | cache on                  |
-| `--mobile`           | Enable mobile emulation              | on (`lighthouse` default) |
-| `--cpu-throttle`     | CPU slowdown multiplier              | 4                         |
-| `--network-throttle` | Network throttle type                | fast3G                    |
-| `--timeout`          | Lighthouse timeout (ms)              | 30000                     |
-| `--retries`          | Lighthouse retries                   | 3                         |
-| `--verbose`          | Verbose output                       | on (`verbose` default)    |
+| Option               | Description                              | Default                   |
+| -------------------- | ---------------------------------------- | ------------------------- |
+| `-c, --config`       | Path to config file                      | search                    |
+| `-p, --port`         | Development server port                  | auto-detect               |
+| `-t, --target`       | Target directory to scan                 | current directory         |
+| `-f, --max-files`    | Maximum files to analyze                 | 200                       |
+| `-b, --batch-size`   | Files per batch                          | 20                        |
+| `-s, --max-size`     | Maximum file size (KB)                   | 100                       |
+| `-d, --batch-delay`  | Delay between batches (ms)               | 1000                      |
+| `-o, --output`       | Report output path                       | current directory         |
+| `--format`           | Output format (md/html/json)             | md                        |
+| `-m, --model`        | Model ID for this run                    | `ai.model`                |
+| `--agent`            | Agent mode: the model reads the code     | off                       |
+| `--fail-on`          | Exit 1 at or above this severity         | off                       |
+| `--no-cache`         | Skip the analysis result cache           | cache on                  |
+| `--mobile`           | Enable mobile emulation                  | on (`lighthouse` default) |
+| `--cpu-throttle`     | CPU slowdown multiplier                  | 4                         |
+| `--network-throttle` | Network throttle type                    | fast3G                    |
+| `--timeout`          | Lighthouse timeout (ms)                  | 30000                     |
+| `--retries`          | Lighthouse attempts in total (0 means 3) | 3                         |
+| `--verbose`          | Verbose output                           | on (`verbose` default)    |

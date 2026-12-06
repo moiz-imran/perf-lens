@@ -54,11 +54,13 @@ for model in "${MODELS[@]}"; do
     flag=$([ "$mode" = agent ] && echo --agent || true)
     echo "== $mode / $model"
     # One failed run must not stop the rest. report.ts scores only the JSON files that exist.
+    rm -f "$OUT/$mode-$model.json" # a failed run must not leave an older result behind
     node "$ROOT/dist/cli.js" scan -c "$cfg" --model "$model" --no-cache $flag \
       --output "$OUT/$mode-$model.json" | tee "$OUT/$mode-$model.log" ||
       echo "$mode / $model failed. See $OUT/$mode-$model.log." >&2
   done
 done
 
+shopt -s nullglob # a mode with no results adds no arguments
 npx --prefix "$ROOT" tsx "$ROOT/eval/report.ts" "$FIXTURE/expected.json" "$OUT"/scan-*.json "$OUT"/agent-*.json \
   | tee "$OUT/results.md"

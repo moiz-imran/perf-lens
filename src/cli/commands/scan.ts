@@ -43,7 +43,7 @@ export function createScanCommand(): Command {
     .option('--no-cache', 'Skip the analysis result cache')
     .option('--verbose', 'Enable verbose output')
     .option('--timeout <number>', 'Timeout in milliseconds for Lighthouse analysis')
-    .option('--retries <number>', 'Number of retries for failed operations')
+    .option('--retries <number>', 'Lighthouse attempts in total (default 3, 0 also means 3)')
     .action(async options => {
       const startTime = Date.now();
 

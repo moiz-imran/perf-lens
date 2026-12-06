@@ -28,6 +28,15 @@ describe('loadConfig ignore list', () => {
     expect(config.analysis!.ignore).toContain('**/node_modules/**');
   });
 
+  it('rejects a string ignore value instead of splitting it into characters', async () => {
+    for (const ignoreFile of [undefined, '**/legacy/**\n']) {
+      const config = await loadConfig(
+        writeConfig({ analysis: { ignore: '**/generated/**', maxFiles: 5 } }, ignoreFile)
+      );
+      expect(config).toEqual(DEFAULT_CONFIG);
+    }
+  });
+
   it('keeps the defaults when the config sets no ignore list', async () => {
     const config = await loadConfig(writeConfig({ analysis: { maxFiles: 5 } }));
     expect(config.analysis!.ignore).toEqual(DEFAULT_CONFIG.analysis!.ignore);

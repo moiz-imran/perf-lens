@@ -13,7 +13,9 @@ import { DEFAULT_CONFIG } from '../src/utils/config.js';
 const args = process.argv.slice(2);
 const jsonAt = args.indexOf('--json');
 const jsonOut = jsonAt >= 0 ? args[jsonAt + 1] : undefined;
-const url = args.find((a, i) => !a.startsWith('--') && i !== jsonAt + 1) ?? 'http://localhost:4173';
+const url =
+  args.find((a, i) => !a.startsWith('--') && (jsonAt < 0 || i !== jsonAt + 1)) ??
+  'http://localhost:4173';
 
 const chrome = await chromeLauncher.launch({ chromeFlags: ['--headless'] });
 try {

@@ -31,7 +31,7 @@ function mockClient(turns: Anthropic.ContentBlock[][]) {
     anthropic: {
       messages: {
         stream: (params: Anthropic.MessageCreateParams) => {
-          calls.push(structuredClone(params));
+          calls.push(JSON.parse(JSON.stringify(params)));
           const content = turns[Math.min(turn++, turns.length - 1)];
           return {
             finalMessage: async () =>
@@ -148,12 +148,36 @@ describe('runAgentAnalysis', () => {
     expect(blocks[0].content).toContain('Invalid findings');
   });
 
-  it('asks for report_findings on the final turn without forcing tool_choice', async () => {
-    const { client, calls } = mockClient([[toolUse('report_findings', { findings: [] })]]);
-    await runAgentAnalysis(client, { ...options, maxTurns: 1 });
-    expect(calls[0].tool_choice).toBeUndefined();
+  it('turns tools off on the final turn and reads the findings JSON from the reply', async () => {
+    const { client, calls } = mockClient([
+      [{ type: 'text', text: JSON.stringify({ findings: [FINDING] }) } as Anthropic.ContentBlock],
+    ]);
+    const findings = await runAgentAnalysis(client, { ...options, maxTurns: 1 });
+    expect(findings).toEqual([FINDING]);
+    expect(calls[0].tool_choice).toEqual({ type: 'none' });
+    expect(calls[0].output_config?.format).toBeDefined();
     const last = calls[0].messages.at(-1)!.content as Anthropic.TextBlockParam[];
     expect(last.at(-1)!.text).toContain('last turn');
+  });
+
+  it('forces a report on the final turn when the model never calls report_findings', async () => {
+    const { client, calls } = mockClient([
+      [toolUse('list_files', { pattern: '**/*' })],
+      [toolUse('list_files', { pattern: '**/*' })],
+      [{ type: 'text', text: JSON.stringify({ findings: [FINDING] }) } as Anthropic.ContentBlock],
+    ]);
+    const findings = await runAgentAnalysis(client, { ...options, maxTurns: 3 });
+    expect(findings).toEqual([FINDING]);
+    expect(calls).toHaveLength(3);
+    expect(calls[0].tool_choice).toBeUndefined();
+    expect(calls[2].tool_choice).toEqual({ type: 'none' });
+  });
+
+  it('throws when the final reply is not valid findings JSON', async () => {
+    const { client } = mockClient([[{ type: 'text', text: 'no json' } as Anthropic.ContentBlock]]);
+    await expect(runAgentAnalysis(client, { ...options, maxTurns: 1 })).rejects.toThrow(
+      'turn limit'
+    );
   });
 
   it('nudges the model when it stops without reporting', async () => {

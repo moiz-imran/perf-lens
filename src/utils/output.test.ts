@@ -19,6 +19,20 @@ describe('formatMarkdownToHtml', () => {
     expect(html).toContain('&lt;script&gt;alert(1)&lt;/script&gt;');
   });
 
+  it('encodes & in link hrefs exactly once, from &amp; or a bare &', () => {
+    for (const src of ['https://x.test/?a=1&amp;b=2', 'https://x.test/?a=1&b=2']) {
+      expect(formatMarkdownToHtml(`[docs](${src})`)).toContain(
+        '<a href="https://x.test/?a=1&amp;b=2" rel="noopener noreferrer">docs</a>'
+      );
+    }
+  });
+
+  it('keeps only http(s) and # links, also after decoding character references', () => {
+    expect(formatMarkdownToHtml('[x](javascript:alert(1))')).not.toContain('<a');
+    expect(formatMarkdownToHtml('[x](&#106;avascript:alert(1))')).not.toContain('<a');
+    expect(formatMarkdownToHtml('[x](#top)')).toContain('<a href="#top"');
+  });
+
   it('escapes HTML inside fenced code blocks', () => {
     const html = formatMarkdownToHtml('```js\nconst x = a < b && c > d;\n```');
     expect(html).toContain('<pre>');

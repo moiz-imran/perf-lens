@@ -17,6 +17,22 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;');
 }
 
+const NAMED_REFS: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
+
+/**
+ * Decodes HTML character references. marked keeps them as written in link hrefs, so
+ * `&amp;` must become `&` before the href is escaped once for the attribute.
+ * shortcut: only the five XML named references are decoded, add more if reports need them.
+ */
+function decodeCharRefs(text: string): string {
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (ref, body: string) => {
+    if (body[0] !== '#') return NAMED_REFS[body.toLowerCase()] ?? ref;
+    const code =
+      body[1].toLowerCase() === 'x' ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10);
+    return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : ref;
+  });
+}
+
 // Markdown → HTML for AI-generated report prose. Deliberate overrides:
 // - `html`: escape raw HTML tokens instead of passing them through, so model
 //   output can't inject markup into the report (secure-by-construction).
@@ -34,8 +50,9 @@ const markdown = new Marked({
     },
     link(token) {
       const text = this.parser.parseInline(token.tokens);
-      if (!/^(https?:\/\/|#)/i.test(token.href)) return text;
-      return `<a href="${escapeHtml(token.href)}" rel="noopener noreferrer">${text}</a>`;
+      const href = decodeCharRefs(token.href);
+      if (!/^(https?:\/\/|#)/i.test(href)) return text;
+      return `<a href="${escapeHtml(href)}" rel="noopener noreferrer">${text}</a>`;
     },
     heading(token) {
       const level = Math.min(token.depth + 1, 6);

@@ -472,6 +472,7 @@ export function generateHtmlReport(data: PerformanceReport): string {
   .loc { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
   .finding h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.35; letter-spacing: -0.01em; }
   .desc { margin: 0 0 14px; }
+  .finding h3, .desc, .finding-meta dd { overflow-wrap: anywhere; }
   .evidence { background: var(--surface2); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 14px; font-size: 14px; }
   .evidence p { margin: 0; }
   .evidence .evidence-label { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }

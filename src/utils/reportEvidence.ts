@@ -201,7 +201,7 @@ export function evidenceFor(finding: Finding, summary?: LighthouseSummary): Find
     const hits = audit.resources.filter(r => {
       const name = escapeRegExp(r.name);
       const pattern = r.name.includes('.')
-        ? new RegExp(`(^|[^\\w.-])${name}(?![\\w])`, 'i')
+        ? new RegExp(`(^|[^\\w.-])${name}(?![\\w-]|\\.\\w)`, 'i')
         : new RegExp(`['"\`]${name}(/[^'"\`]*)?['"\`]`);
       return pattern.test(text);
     });

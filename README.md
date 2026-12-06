@@ -92,7 +92,7 @@ perf-lens scan [options]
   --cpu-throttle <number>      CPU throttle multiplier
   --network-throttle <type>    slow3G | fast3G | 4G | none
   --timeout <number>           Lighthouse timeout (ms)
-  --retries <number>           Lighthouse retries
+  --retries <number>           Lighthouse attempts in total (default 3, 0 also means 3)
   --verbose                    Verbose output
 
 perf-lens config set-key <key>   Save your Anthropic API key
@@ -136,11 +136,11 @@ A `.perflensignore` file next to the config file is also read: one glob pattern 
 
 ### Model selection
 
-The default model is `claude-opus-5-5` (deepest analysis, $4 / $20 per million input/output tokens). For faster and much cheaper scans set `ai.model` to `claude-haiku-5-5` ($0.10 / $0.50), or pass `--model claude-haiku-5-5` for one run. `claude-sonnet-5-5` ($2 / $10) sits in between. Cost is printed after every scan so you can decide with real numbers.
+The default model is `claude-opus-5-5` (deepest analysis, $4 / $20 per million input/output tokens). For faster and much cheaper scans set `ai.model` to `claude-haiku-5-5` ($0.10 / $0.50, or $0.50 / $2.50 for a prompt above 100K tokens), or pass `--model claude-haiku-5-5` for one run. `claude-sonnet-5-5` ($2 / $10) sits in between. Cost is printed after every scan so you can decide with real numbers.
 
 ### API key resolution
 
-`PERF_LENS_ANTHROPIC_API_KEY` → `ANTHROPIC_API_KEY` → `~/.perf-lens/config.json` (written by `config set-key`).
+`ai.apiKey` in the config file, if set, wins over everything else. Without it: `PERF_LENS_ANTHROPIC_API_KEY` → `ANTHROPIC_API_KEY` → `~/.perf-lens/config.json` (written by `config set-key`).
 
 ## Reports
 

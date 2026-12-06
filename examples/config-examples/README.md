@@ -10,8 +10,10 @@ For a project that runs PerfLens through npm scripts, see [`../with-react`](../w
 
 ## Using the configuration
 
+`config.json` sets `analysis.targetDir` to `./app`. Point `--target` at your app's source folder, or edit `targetDir` first:
+
 ```bash
-perf-lens scan --config examples/config-examples/config.json
+perf-lens scan --config examples/config-examples/config.json --target path/to/your/src
 ```
 
 See the [Configuration Reference](../../docs/configuration/README.md) for every option.

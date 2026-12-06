@@ -273,7 +273,10 @@ export async function loadConfig(configPath?: string): Promise<PerflensConfig> {
       actualConfig.analysis = actualConfig.analysis || {};
 
       // Merge ignore patterns into analysis.ignore
-      actualConfig.analysis.ignore = [...(actualConfig.analysis.ignore || []), ...ignorePatterns];
+      const ignore = actualConfig.analysis.ignore;
+      actualConfig.analysis.ignore = Array.isArray(ignore)
+        ? [...ignore, ...ignorePatterns]
+        : (ignore ?? ignorePatterns);
     }
 
     // Merge with defaults
@@ -287,10 +290,11 @@ export async function loadConfig(configPath?: string): Promise<PerflensConfig> {
         ...DEFAULT_CONFIG.analysis,
         ...actualConfig.analysis,
         // User and .perflensignore entries add to the defaults instead of replacing them.
-        ignore: [
-          ...(DEFAULT_CONFIG.analysis?.ignore ?? []),
-          ...(actualConfig.analysis?.ignore ?? []),
-        ],
+        // A non-array value is passed through so the schema rejects it.
+        ignore:
+          actualConfig.analysis?.ignore === undefined || Array.isArray(actualConfig.analysis.ignore)
+            ? [...(DEFAULT_CONFIG.analysis?.ignore ?? []), ...(actualConfig.analysis?.ignore ?? [])]
+            : actualConfig.analysis.ignore,
       },
       output: { ...DEFAULT_CONFIG.output, ...actualConfig.output },
       // Special handling for nested lighthouse config

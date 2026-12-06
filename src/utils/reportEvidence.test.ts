@@ -111,6 +111,9 @@ describe('evidenceFor', () => {
   it('links a file name only as a whole word', () => {
     expect(evidenceFor(finding('see index-abc.js'), s)[0].matched).toEqual(['index-abc.js']);
     expect(evidenceFor(finding('see xindex-abc.jsx'), s)).toEqual([]);
+    expect(evidenceFor(finding('see index-abc.js.map'), s)).toEqual([]);
+    expect(evidenceFor(finding('Split index-abc.js.'), s)).toHaveLength(1);
+    expect(evidenceFor(finding('(index-abc.js)'), s)).toHaveLength(1);
   });
 
   it('marks savings as shared when the finding names a smaller resource', () => {
