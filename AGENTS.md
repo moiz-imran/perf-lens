@@ -26,7 +26,7 @@ PerfLens (`perf-lens` on npm) is a Node.js CLI that runs a Lighthouse audit on a
 | `examples/config-examples/`, `examples/with-react/` | Usage examples.                                                                           |
 | `examples/slow-app/`                                | Eval fixture with deliberate performance problems. Has its own `AGENTS.md`.               |
 | `eval/`                                             | Eval harness: matcher, report script, runner. Not in the npm package.                     |
-| `.github/workflows/`                                | `ci.yml` (checks) and `release.yml` (semantic-release on `main`).                         |
+| `.github/workflows/`                                | `ci.yml` (checks), `pr-title.yml`, `release.yml` (release-please, npm publish).           |
 
 ## Commands
 
@@ -58,14 +58,14 @@ The API key comes from `PERF_LENS_ANTHROPIC_API_KEY`, then `ANTHROPIC_API_KEY`, 
 - Tests sit next to the code as `*.test.ts` and use vitest.
 - Config is validated with zod in `src/utils/config.ts`. A new config field needs the type in `src/types/config.ts` and the schema entry.
 - Anthropic is the only AI provider.
-- Commit messages follow Conventional Commits (`feat:`, `fix(scope):`, `refactor(scope):`, `docs(readme):`, `chore(deps):`). semantic-release derives the version from them.
+- Commit messages follow Conventional Commits (`feat:`, `fix(scope):`, `refactor(scope):`, `docs(readme):`, `chore(deps):`). PR titles too: the squash commit takes the PR title, and release-please reads it to pick the next version. `fix:` releases a patch, `feat:` a minor version, and `feat!:` or a `BREAKING CHANGE:` footer a major version. Other types start no release. CI (`.github/workflows/pr-title.yml`) fails a PR whose title is not a Conventional Commit.
 - The husky pre-commit hook runs `npm run lint` and `npm run format:check`.
 
 ## Rules
 
 - Do not run `perf-lens scan` against the real API or `bash eval/run.sh`. Both make paid calls. Only the owner runs them.
 - Do not edit `private_docs/`, and do not link to it or describe it. It is private and gitignored.
-- Do not edit `CHANGELOG.md` or bump `version` in `package.json`. semantic-release writes both on `main`.
+- Do not edit `CHANGELOG.md` or bump `version` in `package.json` or `package-lock.json`. The release PR from release-please updates them. Merging it tags the version, publishes the GitHub release and publishes to npm with provenance.
 - Do not publish to npm or push to `main`. Release is automated and owner-controlled.
 - Do not commit secrets. `.env` files and `~/.perf-lens/config.json` hold API keys.
 - Do not edit `dist/`. It is build output.

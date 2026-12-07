@@ -41,13 +41,14 @@ Add or update tests next to the code you change (`*.test.ts`, vitest). If you ch
 
 ## Commit messages
 
-Use [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix(scope):`, `docs:`, `refactor:`, `test:`, `chore:`. semantic-release reads them to pick the next version and write the changelog:
+Use [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix(scope):`, `docs:`, `refactor:`, `test:`, `chore:`. [release-please](https://github.com/googleapis/release-please) reads them to pick the next version and write the changelog:
 
 - `fix:` makes a patch release.
 - `feat:` makes a minor release.
-- `BREAKING CHANGE:` in the commit body makes a major release.
+- `feat!:` or `BREAKING CHANGE:` in the commit body makes a major release.
+- Other types make no release.
 
-Do not edit `CHANGELOG.md` or the `version` in `package.json`.
+release-please keeps a release PR open with the version bump and the changelog. Merging it tags the version, publishes the GitHub release and publishes to npm. Do not edit `CHANGELOG.md` or the `version` in `package.json`.
 
 ## Pull requests
 
