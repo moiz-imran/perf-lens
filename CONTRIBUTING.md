@@ -50,6 +50,8 @@ Use [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix(
 
 release-please keeps a release PR open with the version bump and the changelog. Merging it tags the version, publishes the GitHub release and publishes to npm. Do not edit `CHANGELOG.md` or the `version` in `package.json`.
 
+release-please opens the release PR with a one-hour token from a GitHub App, so CI runs on it like on any other PR. The app is installed only on the repositories that use release-please, with read and write access to Contents, Issues and Pull requests. Its Client ID is the `RELEASE_APP_CLIENT_ID` Actions variable, and its private key is the `RELEASE_APP_PRIVATE_KEY` Actions secret. Without the variable, release-please falls back to `GITHUB_TOKEN`, and the required checks do not run on the release PR.
+
 ## Pull requests
 
 1. Fork the repo and branch from `main`.
