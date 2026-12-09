@@ -17,20 +17,25 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-      # Starts CI on the release PR. A PR opened with GITHUB_TOKEN triggers no pull_request runs.
-      actions: write
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
     steps:
+      # A PR opened with GITHUB_TOKEN starts no pull_request runs, so the required checks never run
+      # on the release PR. A token from the release GitHub App lasts one hour and starts CI.
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app-token
+        if: ${{ vars.RELEASE_APP_CLIENT_ID != '' }}
+        with:
+          client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-issues: write
+          permission-pull-requests: write
       - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
         id: release
-      - name: Run CI on the release PR
-        if: ${{ steps.release.outputs.prs_created == 'true' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          # Parsed in the shell: GitHub evaluates step env even when the step is skipped.
-          PR: ${{ steps.release.outputs.pr }}
-        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$(jq -r .headBranchName <<<"$PR")"
+        with:
+          # Falls back to GITHUB_TOKEN until the app is set up.
+          token: ${{ steps.app-token.outputs.token || github.token }}
 
   # npm trusted publishing: npm exchanges the OIDC token (id-token) for a publish token and adds provenance.
   # Keep this file name. The npm trusted publisher for perf-lens names release.yml.
