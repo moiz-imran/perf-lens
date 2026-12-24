@@ -57,4 +57,5 @@ jobs:
           package-manager-cache: false
       - run: npm ci
       # prepublishOnly builds dist/. publishConfig.provenance is true.
-      - run: npm publish
+      # The trusted publisher allows staging only. The version goes live after the maintainer approves it on npm with 2FA.
+      - run: npm stage publish
