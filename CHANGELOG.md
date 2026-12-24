@@ -17,6 +17,13 @@
 
 * perf-lens now requires Node ^22.19 or >=24.
 
+## [3.1.1](https://github.com/moiz-imran/perf-lens/compare/v3.1.0...v3.1.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump the minor-and-patch group across 1 directory with 6 updates ([#38](https://github.com/moiz-imran/perf-lens/issues/38)) ([4363962](https://github.com/moiz-imran/perf-lens/commit/436396226c57382ff4d576b9518f3d045cf2cf2a))
+
 ## [2.1.1](https://github.com/moiz-imran/perf-lens/compare/v2.1.0...v2.1.1) (2026-12-06)
 
 
