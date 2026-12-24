@@ -220,7 +220,7 @@ npm run build          # tsc + prompt templates
 npm run report:sample  # render a sample HTML report, no API call
 ```
 
-Releases are automated with release-please. Merging its release PR tags the version and publishes to npm with provenance.
+Releases are automated with release-please. Merging its release PR tags the version and stages it on npm with provenance. It goes live after the maintainer approves it on npm.
 
 ## Contributing and security
 

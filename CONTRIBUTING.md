@@ -48,7 +48,7 @@ Use [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix(
 - `feat!:` or `BREAKING CHANGE:` in the commit body makes a major release.
 - Other types make no release.
 
-release-please keeps a release PR open with the version bump and the changelog. Merging it tags the version, publishes the GitHub release and publishes to npm. Do not edit `CHANGELOG.md` or the `version` in `package.json`.
+release-please keeps a release PR open with the version bump and the changelog. Merging it tags the version, publishes the GitHub release and stages the version on npm. The version goes live when the maintainer approves it on npm with two-factor authentication. Do not edit `CHANGELOG.md` or the `version` in `package.json`.
 
 release-please opens the release PR with a one-hour token from a GitHub App, so CI runs on it like on any other PR. The app is installed only on the repositories that use release-please, with read and write access to Contents, Issues and Pull requests. Its Client ID is the `RELEASE_APP_CLIENT_ID` Actions variable, and its private key is the `RELEASE_APP_PRIVATE_KEY` Actions secret. Without the variable, release-please falls back to `GITHUB_TOKEN`, and the required checks do not run on the release PR.
 
